@@ -1,0 +1,90 @@
+@if (verification) {
+  <h1>Перевірка бейджа</h1>
+} @else {
+  <h1>Основи демонології</h1>
+}
+@let badgeState = state();
+@if (badgeState.status === 'loading') {
+  <p role="status">Завантажуємо…</p>
+} @else if (badgeState.status === 'error' || auth?.error()) {
+  <p role="alert">Не вдалося завантажити дані. Спробуйте ще раз.</p>
+  <button type="button" (click)="retryLoad()">Оновити</button>
+} @else if (badgeState.status === 'ready') {
+  <article class="badge" aria-labelledby="badge-title" aria-live="polite">
+    <p class="issuer">Neteru Theurgy</p>
+    <h2 id="badge-title">Основи демонології</h2>
+    <p class="holder">{{ badgeState.badge.badge_name }}</p>
+    <p>Тест з Ars Goetia складено · {{ badgeState.badge.score }} з {{ questions.length }}</p>
+    <p>Видано {{ issuedDate(badgeState.badge.issued_at) }}</p>
+  </article>
+  @if (!verification) {
+    <div class="share">
+      <label for="badge-link">Посилання для перевірки бейджа</label>
+      <div class="share-controls">
+        <input #shareField id="badge-link" type="text" readonly [value]="shareUrl()" />
+        <button type="button" (click)="copyLink(shareField)">Копіювати</button>
+      </div>
+      <p role="status">{{ shareMessage() }}</p>
+    </div>
+  }
+} @else if (verification) {
+  <p role="status">Бейдж за цим посиланням не знайдено.</p>
+} @else {
+  <p class="intro">
+    10 запитань про Ars Goetia, сигіли та джерела каталогу. Для бейджа потрібно щонайменше 8
+    правильних відповідей. Тест можна перескладати.
+  </p>
+  @if (!auth?.user()) {
+    <p>Увійдіть або створіть акаунт на форумі, щоб скласти тест і зберегти бейдж.</p>
+    <a class="action" routerLink="/forum" [queryParams]="{ from: 'demonology-quiz' }">
+      Увійти або зареєструватися
+    </a>
+  } @else {
+    <form #assessment (submit)="submit($event, assessment)">
+      @for (question of questions; track question.prompt; let questionIndex = $index) {
+        <fieldset class="question">
+          <legend>{{ questionIndex + 1 }}. {{ question.prompt }}</legend>
+          @for (option of question.options; track option; let optionIndex = $index) {
+            <label class="choice">
+              <input
+                type="radio"
+                [name]="'question-' + questionIndex"
+                [value]="optionIndex"
+                required
+              />
+              {{ option }}
+            </label>
+          }
+        </fieldset>
+      }
+      <div class="submission">
+        <label for="badge-name">Ім’я або псевдонім для бейджа</label>
+        <input
+          id="badge-name"
+          name="badge-name"
+          type="text"
+          maxlength="60"
+          required
+          aria-describedby="badge-privacy"
+        />
+        <p id="badge-privacy">Ім’я, результат і дата будуть видимі кожному, хто має посилання.</p>
+        <button class="action" type="submit" [disabled]="submitting()">
+          {{ submitting() ? 'Перевіряємо…' : 'Перевірити відповіді' }}
+        </button>
+        @if (score() !== null) {
+          <p role="status">
+            Результат {{ score() }} з {{ questions.length }}. Для бейджа потрібно 8. Можете змінити
+            відповіді й спробувати ще раз.
+          </p>
+        }
+        @if (error()) {
+          <p class="error" role="alert">{{ error() }}</p>
+        }
+      </div>
+    </form>
+  }
+}
+<a class="back-link" routerLink="/demonology">До каталогу демонології</a>
+@if (verification) {
+  <a class="back-link" routerLink="/demonology/quiz">Пройти тест</a>
+}

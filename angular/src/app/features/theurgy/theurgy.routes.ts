@@ -33,6 +33,16 @@ export const theurgyRoutes: Routes = [
     loadComponent: () => import('./pages/catalog/catalog.component'),
   },
   {
+    path: 'demonology/quiz',
+    title: 'Основи демонології — Neteru Theurgy',
+    loadComponent: () => import('./pages/demonology-quiz/demonology-quiz.component'),
+  },
+  {
+    path: 'demonology/badge/:badgeId',
+    title: 'Перевірка бейджа — Neteru Theurgy',
+    loadComponent: () => import('./pages/demonology-quiz/demonology-quiz.component'),
+  },
+  {
     path: 'demonology/:id',
     data: { kind: 'demons' },
     loadComponent: () => import('./pages/detail/detail.component'),

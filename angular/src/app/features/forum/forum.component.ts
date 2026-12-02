@@ -1,5 +1,5 @@
-import { Component, ChangeDetectionStrategy, inject, effect } from '@angular/core';
-import { Router, RouterOutlet, ActivatedRoute } from '@angular/router';
+import { Component, ChangeDetectionStrategy, inject, effect, computed } from '@angular/core';
+import { Router, RouterLink, RouterOutlet, ActivatedRoute } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ForumStore } from './data/forum.store';
 import { categories } from './data/forum.models';
@@ -12,6 +12,7 @@ import { ModerationComponent } from './moderation/moderation.component';
   providers: [ForumStore],
   imports: [
     RouterOutlet,
+    RouterLink,
     AuthDialogComponent,
     ComposerComponent,
     AccountDialogComponent,
@@ -26,6 +27,7 @@ export default class ForumComponent {
   private readonly router = inject(Router);
   readonly categories = Object.entries(categories);
   private readonly params = toSignal(inject(ActivatedRoute).queryParamMap);
+  readonly fromDemonologyQuiz = computed(() => this.params()?.get('from') === 'demonology-quiz');
   constructor() {
     effect(() => {
       const params = this.params();

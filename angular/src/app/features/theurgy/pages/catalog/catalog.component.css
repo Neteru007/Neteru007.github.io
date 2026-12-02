@@ -1,6 +1,16 @@
 :host {
   display: block;
 }
+.quiz-link {
+  display: inline-block;
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--red);
+  color: var(--red);
+  font-weight: bold;
+}
+.quiz-link:hover {
+  background: var(--panel);
+}
 .catalog-about {
   max-width: 900px;
   margin: 22px 0;

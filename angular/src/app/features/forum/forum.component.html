@@ -2,6 +2,9 @@
 <h1>Коло спілкування</h1>
 <p class="intro">Запитуйте, діліться досвідом і досліджуйте разом.</p>
 <p role="status" aria-live="polite">{{ store.notice() || store.auth.error() }}</p>
+@if (fromDemonologyQuiz()) {
+  <a class="back-link" routerLink="/demonology/quiz">Повернутися до тесту з демонології</a>
+}
 <div class="identity">
   @if (store.auth.loading()) {
     <span>Завантажуємо акаунт…</span>

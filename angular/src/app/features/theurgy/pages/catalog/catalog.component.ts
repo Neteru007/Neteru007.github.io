@@ -1,5 +1,5 @@
 import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { catchError, map, of, startWith, Subject, switchMap } from 'rxjs';
 import { CatalogService } from '../../data/catalog.service';
@@ -8,7 +8,7 @@ import { EntryCardComponent } from '../../components/entry-card/entry-card.compo
 import { CatalogFilterComponent } from '../../components/catalog-filter/catalog-filter.component';
 @Component({
   standalone: true,
-  imports: [EntryCardComponent, CatalogFilterComponent],
+  imports: [EntryCardComponent, CatalogFilterComponent, RouterLink],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './catalog.component.html',
   styleUrl: './catalog.component.css',

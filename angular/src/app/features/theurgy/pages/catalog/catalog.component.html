@@ -7,6 +7,9 @@
       : 'Імена, образи печатей, описи за Лененом, стихійні й планетарні відповідності та біблійні вірші.'
   }}
 </p>
+@if (kind === 'demons') {
+  <a class="quiz-link" routerLink="/demonology/quiz">Пройти тест «Основи демонології»</a>
+}
 <details class="catalog-about">
   <summary>Про джерела, зображення та традиції</summary>
   @if (kind === 'demons') {
