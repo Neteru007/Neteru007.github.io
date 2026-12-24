@@ -10,10 +10,10 @@
   padding: 0;
   width: 100%;
   aspect-ratio: 3/5;
-  border: 1px solid #baa97e;
+  border: 1px solid var(--mat-sys-outline);
   border-radius: 10px;
   overflow: hidden;
-  background: #e5dfce;
+  background: var(--mat-sys-surface-container-high);
   box-shadow: 0 12px 25px #292a231a;
 }
 .card img {

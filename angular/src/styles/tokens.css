@@ -1,10 +1,9 @@
 :root {
-  color-scheme: only light;
-  --paper: var(--mat-sys-surface, #fff1f6);
-  --panel: var(--mat-sys-surface-container-low, #fff9fc);
-  --ink: var(--mat-sys-on-surface, #432d3c);
-  --muted: var(--mat-sys-on-surface-variant, #725966);
-  --red: var(--mat-sys-primary, #a52b69);
-  --line: var(--mat-sys-outline-variant, #e6ccd9);
-  --olive: var(--mat-sys-secondary, #79516b);
+  --paper: var(--mat-sys-surface);
+  --panel: var(--mat-sys-surface-container-low);
+  --ink: var(--mat-sys-on-surface);
+  --muted: var(--mat-sys-on-surface-variant);
+  --red: var(--mat-sys-primary);
+  --line: var(--mat-sys-outline-variant);
+  --olive: var(--mat-sys-secondary);
 }

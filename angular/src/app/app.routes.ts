@@ -19,6 +19,11 @@ export const routes: Routes = [
     loadComponent: () => import('./features/natal-chart/natal-chart.component'),
   },
   {
+    path: 'planetary-calendar',
+    title: 'Планетарний календар — Neteru Theurgy',
+    loadComponent: () => import('./features/planetary-calendar/planetary-calendar.component'),
+  },
+  {
     path: 'human-design',
     title: 'Дизайн людини — magic_gallery',
     loadComponent: () => import('./features/human-design/human-design.component'),

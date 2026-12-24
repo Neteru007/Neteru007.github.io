@@ -1,0 +1,19 @@
+:host {
+  display: block;
+  padding-top: 16px;
+}
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0 12px;
+}
+.label {
+  color: var(--mat-sys-on-surface-variant);
+  font: var(--mat-sys-body-medium);
+}
+mat-card {
+  margin-bottom: 12px;
+}
+mat-card p {
+  margin: 4px 0;
+}

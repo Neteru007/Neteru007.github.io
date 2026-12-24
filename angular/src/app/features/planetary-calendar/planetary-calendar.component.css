@@ -1,0 +1,179 @@
+:host {
+  display: block;
+  font: var(--mat-sys-body-large);
+}
+.calendar {
+  max-width: 880px;
+  margin: auto;
+}
+.title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+h1 {
+  font: var(--mat-sys-headline-medium);
+  margin: 0;
+}
+h2 {
+  font: var(--mat-sys-title-medium);
+  margin: 20px 0 8px;
+}
+.controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 0 12px;
+  align-items: start;
+}
+.controls button {
+  margin-top: 8px;
+}
+.label,
+dt,
+.number,
+.when {
+  color: var(--mat-sys-on-surface-variant);
+  font: var(--mat-sys-body-medium);
+}
+.error {
+  color: var(--mat-sys-error);
+  margin-top: 0;
+}
+.hero p {
+  margin: 0 0 8px;
+}
+.ruler {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.ruler > span:last-child {
+  display: grid;
+}
+.ruler strong {
+  font: var(--mat-sys-display-small);
+}
+.ruler .glyph {
+  font-size: 56px;
+  width: 64px;
+  line-height: 1;
+}
+.range {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 8px;
+}
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+  margin: 12px 0;
+}
+.facts div {
+  border: 1px solid var(--mat-sys-outline-variant);
+  border-radius: 12px;
+  padding: 8px 12px;
+}
+dd {
+  margin: 0;
+}
+.columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 0 24px;
+  align-items: start;
+}
+ol,
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.hour,
+.row {
+  display: grid;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--mat-sys-outline-variant);
+}
+.hour {
+  grid-template-columns: auto 28px 1fr auto;
+}
+ul .hour {
+  grid-template-columns: 28px 1fr auto;
+}
+.row {
+  grid-template-columns: 28px 1fr auto;
+  width: 100%;
+  background: none;
+  border-width: 0 0 1px;
+  text-align: left;
+}
+.hour.current,
+.row.current {
+  background: var(--mat-sys-primary-container);
+  color: var(--mat-sys-on-primary-container);
+  border-radius: 12px;
+}
+.current .number,
+.current .when {
+  color: inherit;
+}
+.number {
+  min-width: 2ch;
+}
+.glyph {
+  font-size: 22px;
+  text-align: center;
+}
+.glyph[data-planet='Sun'] {
+  color: light-dark(#8a5a00, #ffc94d);
+}
+.glyph[data-planet='Moon'] {
+  color: light-dark(#4f6275, #cfe0f5);
+}
+.glyph[data-planet='Mars'] {
+  color: light-dark(#b3261e, #ff8a80);
+}
+.glyph[data-planet='Mercury'] {
+  color: light-dark(#00696b, #6fd8d9);
+}
+.glyph[data-planet='Jupiter'] {
+  color: light-dark(#1a5cc2, #9ec1ff);
+}
+.glyph[data-planet='Venus'] {
+  color: light-dark(#2e6b30, #9ad69c);
+}
+.glyph[data-planet='Saturn'] {
+  color: light-dark(#5c5750, #d0c5b4);
+}
+.focus {
+  font: var(--mat-sys-title-medium);
+}
+.moon {
+  margin-top: 16px;
+}
+.emoji {
+  font-size: 72px;
+  line-height: 1.2;
+}
+.moon dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 16px;
+}
+.note {
+  margin-top: 24px;
+}
+@media (max-width: 600px) {
+  .controls {
+    grid-template-columns: 1fr;
+  }
+  .controls button {
+    margin: 0 0 16px;
+  }
+}

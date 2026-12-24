@@ -65,3 +65,25 @@
     top: 22px;
   }
 }
+.theme-toggle {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+}
+@media (max-width: 1000px) {
+  .site-header {
+    position: relative;
+  }
+  .theme-toggle {
+    position: absolute;
+    right: 40px;
+    top: 24px;
+  }
+}
+@media (max-width: 650px) {
+  .theme-toggle {
+    right: 76px;
+    top: 22px;
+  }
+}

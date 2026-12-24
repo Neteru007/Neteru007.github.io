@@ -1,0 +1,59 @@
+<p class="label">
+  Коли планета буде в обраному знаку. З градусом знайдемо точні проходження, без нього періоди.
+</p>
+<div class="fields">
+  <mat-form-field appearance="outline">
+    <mat-label>Планета</mat-label>
+    <mat-select [value]="body()" (selectionChange)="body.set($event.value)">
+      @for (p of planets; track p.id) {
+        <mat-option [value]="p.id">{{ p.symbol }} {{ p.label }}</mat-option>
+      }
+    </mat-select>
+  </mat-form-field>
+  <mat-form-field appearance="outline">
+    <mat-label>Знак</mat-label>
+    <mat-select [value]="sign()" (selectionChange)="sign.set($event.value)">
+      @for (s of signs; track s.label) {
+        <mat-option [value]="$index">{{ s.symbol }} {{ s.label }}</mat-option>
+      }
+    </mat-select>
+  </mat-form-field>
+  <mat-form-field appearance="outline">
+    <mat-label>Градус (необов’язково)</mat-label>
+    <input
+      matInput
+      inputmode="decimal"
+      [value]="degree()"
+      (input)="degree.set($any($event.target).value)"
+    />
+  </mat-form-field>
+  <mat-form-field appearance="outline">
+    <mat-label>Період</mat-label>
+    <mat-select [value]="years()" (selectionChange)="years.set($event.value)">
+      <mat-option [value]="1">1 рік</mat-option>
+      <mat-option [value]="3">3 роки</mat-option>
+      <mat-option [value]="10">10 років</mat-option>
+      <mat-option [value]="30">30 років</mat-option>
+    </mat-select>
+  </mat-form-field>
+</div>
+<button matButton="filled" type="button" [disabled]="busy()" (click)="search()">Знайти</button>
+@if (busy()) {
+  <mat-progress-bar mode="indeterminate" aria-label="Триває пошук" />
+}
+<p role="status">{{ status() }}</p>
+@for (result of results().slice(0, limit()); track result.at.getTime()) {
+  <mat-card appearance="outlined">
+    <mat-card-content>
+      <strong>{{ result.title }}</strong>
+      <p>{{ result.details }}</p>
+      @for (aspect of result.aspects; track aspect) {
+        <p class="label">{{ aspect }}</p>
+      }
+      <button matButton="tonal" type="button" (click)="open(result)">Показати на цю мить</button>
+    </mat-card-content>
+  </mat-card>
+}
+@if (results().length > limit()) {
+  <button matButton="outlined" type="button" (click)="limit.set(limit() + 20)">Показати ще</button>
+}
