@@ -6,6 +6,13 @@
 figure {
   margin: 0;
 }
+.paper {
+  color-scheme: light;
+  padding: 12px 8px;
+  border-radius: 14px;
+  background: var(--mat-sys-surface);
+  color: var(--mat-sys-on-surface);
+}
 svg {
   display: block;
   width: 100%;
@@ -53,13 +60,81 @@ polygon.defined[data-center='solar'],
 polygon.defined[data-center='root'] {
   fill: light-dark(#d3ac83, #75553a);
 }
+g.channel,
+polygon,
+.gate {
+  cursor: pointer;
+}
+path.hit {
+  stroke: transparent;
+  stroke-width: 14;
+}
+/* Invisible, larger target for a fingertip; must win over the source colors. */
+.gate circle.hit {
+  fill: transparent !important;
+  stroke: none !important;
+}
+.guide h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+.guide ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.hint {
+  margin: 10px 0 14px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: var(--mat-sys-primary-container);
+  color: var(--mat-sys-on-primary-container);
+  font-size: 14px;
+}
+.columns-note {
+  max-width: 440px;
+  margin: 18px auto 0;
+  font-size: 13px;
+  color: var(--mat-sys-on-surface-variant);
+}
+.value {
+  border: 0 !important;
+  padding: 4px 0 4px 8px !important;
+  background: transparent;
+  color: inherit !important;
+  font: inherit !important;
+  text-decoration: underline dotted;
+}
+tr {
+  cursor: pointer;
+}
+.glossary {
+  margin-top: 14px;
+}
+.glossary summary {
+  cursor: pointer;
+  font-weight: 500;
+  padding: 8px 0;
+}
+.glossary dt {
+  margin-top: 10px;
+  color: inherit;
+  font-size: 14px;
+  font-weight: 700;
+}
+.glossary dd {
+  margin: 2px 0 0;
+  font-size: 14px;
+  font-weight: 400;
+}
 .gate circle {
   fill: var(--mat-sys-surface);
   stroke: var(--mat-sys-outline-variant);
 }
 .gate text {
   font:
-    9.5px Roboto,
+    10.5px Roboto,
     system-ui,
     sans-serif;
   fill: var(--mat-sys-on-surface-variant);
@@ -145,7 +220,10 @@ figcaption {
   background: linear-gradient(90deg, var(--ink-p) 50%, var(--ink-d) 50%);
 }
 @media print {
-  figure {
+  .screen-only {
+    display: none;
+  }
+  svg {
     break-inside: avoid;
   }
   svg {

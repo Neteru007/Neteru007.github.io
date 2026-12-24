@@ -82,6 +82,23 @@ export const GATE_POINTS: Record<number, Point> = {
   41: [228, 613],
 };
 
+/** The center each gate belongs to. */
+export const GATE_CENTERS: Record<number, Center> = Object.fromEntries(
+  (
+    [
+      ['head', [64, 61, 63]],
+      ['ajna', [47, 24, 4, 17, 43, 11]],
+      ['throat', [62, 23, 56, 16, 20, 35, 12, 45, 31, 8, 33]],
+      ['g', [1, 7, 13, 10, 25, 15, 46, 2]],
+      ['ego', [21, 51, 26, 40]],
+      ['spleen', [48, 57, 44, 50, 32, 28, 18]],
+      ['solar', [36, 22, 37, 6, 49, 55, 30]],
+      ['sacral', [5, 14, 29, 34, 27, 59, 42, 3, 9]],
+      ['root', [53, 60, 52, 54, 38, 58, 19, 39, 41]],
+    ] as [Center, number[]][]
+  ).flatMap(([center, gates]) => gates.map((gate) => [gate, center])),
+);
+
 // Control points for channels that would otherwise cross other centers or lie on each other.
 const BENDS: Record<string, Point> = {
   '16-48': [52, 268],

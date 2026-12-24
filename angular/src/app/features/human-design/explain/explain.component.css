@@ -1,0 +1,96 @@
+.sheet {
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  max-width: 640px;
+  max-height: 70vh;
+  max-height: 70dvh;
+  margin: auto;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 16px 18px 28px;
+  border-radius: 20px 20px 0 0;
+  background: var(--mat-sys-surface-container-high);
+  color: var(--mat-sys-on-surface);
+  box-shadow: 0 -6px 30px #0006;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.close {
+  position: sticky;
+  top: 0;
+  float: right;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--mat-sys-surface-container-highest);
+  color: inherit;
+  font-size: 16px;
+}
+h3 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+h4 {
+  margin: 18px 0 8px;
+  font-size: 15px;
+}
+p {
+  margin: 8px 0;
+}
+.kind {
+  margin: 0;
+  font-size: 12px;
+  color: var(--mat-sys-on-surface-variant);
+}
+.lead {
+  font-size: 17px;
+}
+.note {
+  font-size: 12px;
+  color: var(--mat-sys-on-surface-variant);
+}
+.item {
+  border-left: 3px solid var(--mat-sys-primary);
+  padding-left: 12px;
+  margin: 12px 0;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chips button,
+.pair {
+  padding: 8px 12px;
+  border: 1px solid var(--mat-sys-outline-variant);
+  border-radius: 12px;
+  background: transparent;
+  color: inherit;
+  font-size: 13px;
+  text-align: left;
+}
+.chips button.has {
+  background: var(--mat-sys-primary);
+  border-color: var(--mat-sys-primary);
+  color: var(--mat-sys-on-primary);
+}
+.pair {
+  display: block;
+  width: 100%;
+  margin-bottom: 8px;
+}
+summary {
+  cursor: pointer;
+  font-weight: 500;
+  padding: 8px 0;
+}
+@media print {
+  :host {
+    display: none;
+  }
+}

@@ -190,6 +190,7 @@
     @for (c of chart().channels; track c.name) {
       <div class="entry">
         <h3>{{ c.gates.join('–') }} · {{ c.name }}</h3>
+        <p>{{ story(c.gates) }}</p>
         <p>{{ c.text }}</p>
         @if (challenge(c.gates); as difficulty) {
           <p><strong>Що може заважати:</strong> {{ difficulty }}</p>
@@ -214,6 +215,7 @@
         <p>
           <strong>{{ keynotes[g] }}</strong>
         </p>
+        <p>{{ about[g] }}</p>
         <p>{{ gateInfo[g][1] }}</p>
         <p class="small">
           {{ sourceOf(g) }} · {{ isHanging(g) ? 'Висячі ворота' : 'У визначеному каналі' }}

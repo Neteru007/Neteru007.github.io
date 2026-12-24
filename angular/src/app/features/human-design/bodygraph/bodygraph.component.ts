@@ -1,6 +1,8 @@
-import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, input, signal } from '@angular/core';
+import { GLOSSARY, PLANETS } from '../data/beginner';
 import { CENTER_INFO, CHANNELS } from '../data/channels';
 import { Activation, Center, Chart } from '../domain/models';
+import ExplainComponent, { Selection } from '../explain/explain.component';
 import { CENTER_SHAPES, GATE_POINTS, channelHalves } from './geometry';
 
 type Source = 'both' | 'personality' | 'design' | 'inactive';
@@ -23,12 +25,16 @@ const SYMBOLS: Record<string, string> = {
 
 @Component({
   selector: 'mg-bodygraph',
+  imports: [ExplainComponent],
   templateUrl: './bodygraph.component.html',
   styleUrl: './bodygraph.component.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export default class BodygraphComponent {
   chart = input.required<Chart>();
+  selected = signal<Selection | null>(null);
+  glossary = GLOSSARY;
+  planets = PLANETS;
   private readonly source = computed(() => {
     const p = new Set(this.chart().personality.map((a) => a.gate));
     const d = new Set(this.chart().design.map((a) => a.gate));
@@ -58,6 +64,7 @@ export default class BodygraphComponent {
       return channelHalves(a, b).map((path, i) => ({
         key: `${a}-${b}-${i}`,
         label,
+        gates: channel.gates,
         path,
         source: this.source()(channel.gates[i]),
       }));

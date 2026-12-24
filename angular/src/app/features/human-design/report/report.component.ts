@@ -8,6 +8,7 @@ import { GATES } from '../data/gates';
 import { TYPES, AUTHORITIES, LINES, PROFILES, DEFINITIONS } from '../data/interpretations';
 import { CENTER_GUIDE, CHANNEL_CHALLENGES, GATE_KEYNOTES } from '../data/details';
 import { GATE_BIRTHDAYS } from '../data/gate-birthdays';
+import { CHANNEL_PLAIN, GATE_PLAIN } from '../data/plain';
 import BodygraphComponent from '../bodygraph/bodygraph.component';
 @Component({
   selector: 'mg-design-report',
@@ -49,6 +50,10 @@ export default class ReportComponent {
     return !this.chart().channels.some((c) => c.gates.includes(gate));
   }
   keynotes = GATE_KEYNOTES;
+  about = GATE_PLAIN;
+  story(gates: readonly number[]) {
+    return CHANNEL_PLAIN[[...gates].sort((a, b) => a - b).join('-')];
+  }
   birthdays = GATE_BIRTHDAYS;
   guide = CENTER_GUIDE;
   challenge(gates: readonly number[]) {

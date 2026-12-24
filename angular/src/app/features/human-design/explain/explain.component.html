@@ -1,0 +1,129 @@
+<div class="sheet" role="dialog" aria-label="Пояснення">
+  <button type="button" class="close" (click)="closed.emit()" aria-label="Закрити">✕</button>
+
+  @if (center(); as c) {
+    <p class="kind">Центр</p>
+    <h3>{{ c.info.name }}</h3>
+    <p class="lead">{{ plain[c.id] }}</p>
+    <p>
+      <strong>
+        @if (c.defined) {
+          У вас визначений (зафарбований).
+        } @else if (c.open) {
+          У вас повністю відкритий (білий, без жодних воріт).
+        } @else {
+          У вас невизначений (білий), але має окремі ворота.
+        }
+      </strong>
+    </p>
+    <p>{{ c.defined ? c.info.defined : c.info.open }}</p>
+    @if (c.defined) {
+      <p><strong>Що робити:</strong> спирайтеся на цю сферу, вона у вас стала.</p>
+      <p>
+        <strong>Чого уникати:</strong> не чекайте, що інші переживають це так само. Люди з білим
+        центром поруч із вами переймають і підсилюють вашу енергію.
+      </p>
+    } @else {
+      <p><strong>Запитайте себе:</strong> {{ guide[c.id].question }}</p>
+      <p><strong>Що робити:</strong> {{ guide[c.id].action }}</p>
+      <p><strong>Чого уникати:</strong> {{ guide[c.id].avoid }}</p>
+    }
+    <h4>Ворота цього центру</h4>
+    <div class="chips">
+      @for (g of c.gates; track g) {
+        <button type="button" [class.has]="has(g)" (click)="picked.emit({ kind: 'gate', id: g })">
+          {{ g }} · {{ gates[g][0] }}
+        </button>
+      }
+    </div>
+    <p class="note">Зафарбовані кнопки — ворота, які є у вашій карті.</p>
+  }
+
+  @if (gate(); as g) {
+    <p class="kind">Ворота · {{ centers[g.center].name }} центр</p>
+    <h3>{{ g.id }} · {{ gates[g.id][0] }}</h3>
+    <p class="lead">{{ keynotes[g.id] }}.</p>
+    <p>{{ about[g.id] }}</p>
+    <p><strong>Порада:</strong> {{ gates[g.id][1] }}</p>
+    @if (g.activations.length) {
+      <p><strong>Ці ворота у вас є.</strong> Ось звідки:</p>
+      @for (a of g.activations; track a.side + a.planet) {
+        <div class="item">
+          <p>
+            <strong>{{ a.planet }}, {{ a.side }}</strong> ({{
+              a.side === 'Дизайн' ? 'червоний, несвідоме' : 'чорний, свідоме'
+            }}). {{ a.meaning }}
+          </p>
+          <p>
+            <strong>Лінія {{ a.line }} · {{ a.reading.name }}.</strong> {{ a.reading.text }}
+          </p>
+        </div>
+      }
+    } @else {
+      <p>
+        <strong>Цих воріт у вашій карті немає.</strong> Це не вада: цю тему ви сприймаєте через
+        людей, які її мають.
+      </p>
+      <details>
+        <summary>У кого є ворота {{ g.id }}: дати народження й знаки</summary>
+        <ul>
+          @for (r of birthdays[g.id]; track $index) {
+            <li>{{ r[0] }} · {{ r[1] }}</li>
+          }
+        </ul>
+        <p class="note">Дати приблизні на межах (±1 день).</p>
+      </details>
+    }
+    <h4>Пара цих воріт</h4>
+    @for (c of g.channels; track c.partner) {
+      <button
+        type="button"
+        class="pair"
+        (click)="picked.emit({ kind: 'channel', gates: c.channel.gates })"
+      >
+        Канал {{ c.channel.gates.join('–') }} «{{ c.channel.name }}» з воротами {{ c.partner }}:
+        {{
+          filled(c.channel) === 2
+            ? 'увімкнений'
+            : has(c.partner)
+              ? 'у вас є тільки ворота ' + c.partner
+              : has(g.id)
+                ? 'бракує воріт ' + c.partner
+                : 'не активований'
+        }}
+        →
+      </button>
+    }
+  }
+
+  @if (channel(); as c) {
+    <p class="kind">Канал</p>
+    <h3>{{ c.gates.join('–') }} · {{ c.name }}</h3>
+    <p class="lead">
+      З’єднує центри «{{ centers[c.centers[0]].name }}» та «{{ centers[c.centers[1]].name }}».
+    </p>
+    <p>{{ story(c.gates) }}</p>
+    <p><strong>Порада:</strong> {{ c.text }}</p>
+    <p>
+      <strong>
+        @if (filled(c) === 2) {
+          У вас увімкнений: ця риса працює постійно.
+        } @else if (filled(c) === 1) {
+          У вас є лише половина. Повністю канал вмикається поруч із людиною, яка має другі ворота.
+        } @else {
+          У вас не активований: ця риса не є сталою, ви бачите її в інших.
+        }
+      </strong>
+    </p>
+    @if (challenge(c.gates); as difficulty) {
+      <p><strong>Що може заважати:</strong> {{ difficulty }}</p>
+    }
+    <div class="chips">
+      @for (g of c.gates; track g) {
+        <button type="button" [class.has]="has(g)" (click)="picked.emit({ kind: 'gate', id: g })">
+          Ворота {{ g }} · {{ gates[g][0] }}
+        </button>
+      }
+    </div>
+  }
+</div>

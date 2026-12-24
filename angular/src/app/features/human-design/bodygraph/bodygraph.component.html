@@ -1,59 +1,145 @@
 <figure>
-  <svg viewBox="0 0 400 636" role="img" aria-labelledby="bodygraph-title bodygraph-desc">
-    <title id="bodygraph-title">Ваш бодіграф — схема дев’яти центрів</title>
-    <desc id="bodygraph-desc">
-      Кольорові центри визначені завершеними каналами. Темні ворота й половини каналів належать
-      Особистості, червоні — Дизайну, смугасті — обом. Повний текстовий перелік наведено у звіті.
-    </desc>
-    @for (p of halves(); track p.key) {
-      <g [attr.class]="p.source">
-        <title>{{ p.label }}</title>
-        <path class="track" [attr.d]="p.path" />
-        @if (p.source !== 'inactive') {
-          <path class="active" [attr.d]="p.path" />
-        }
-        @if (p.source === 'both') {
-          <path class="stripe" [attr.d]="p.path" />
-        }
-      </g>
-    }
-    @for (c of centers(); track c.id) {
-      <polygon [attr.points]="c.shape" [attr.data-center]="c.id" [class.defined]="c.defined">
-        <title>{{ c.name }}: {{ c.defined ? 'визначений' : 'невизначений' }}</title>
-      </polygon>
-    }
-    @for (g of gates(); track g.gate) {
-      <g class="gate" [class]="'gate ' + g.source">
-        <circle [attr.cx]="g.x" [attr.cy]="g.y" r="8" />
-        <text [attr.x]="g.x" [attr.y]="g.y + 3.4">{{ g.gate }}</text>
-      </g>
-    }
-  </svg>
-  <div class="columns">
-    @for (column of columns(); track column.key) {
-      <table [class]="column.key">
-        <caption>
-          {{
-            column.title
-          }}
-        </caption>
-        <tbody>
-          @for (a of column.rows; track a.planet) {
-            <tr>
-              <th scope="row">
-                <span aria-hidden="true">{{ a.symbol }}</span> {{ a.planet }}
-              </th>
-              <td>{{ a.gate }}.{{ a.line }}</td>
-            </tr>
-          }
-        </tbody>
-      </table>
-    }
+  <div class="guide">
+    <h3>Як читати цю схему</h3>
+    <ul>
+      <li>
+        <strong>Фігури</strong> — 9 центрів. Зафарбована працює у вас стало, біла залежить від
+        оточення.
+      </li>
+      <li>
+        <strong>Числа в кружечках</strong> — 64 ворота, тобто окремі якості. Зафарбовані є у вас.
+      </li>
+      <li>
+        <strong>Лінії</strong> — канали. Повністю зафарбована — увімкнена риса, наполовину — чекає
+        на пару.
+      </li>
+      <li>
+        <strong>Чорний</strong> колір — те, що ви усвідомлюєте; <strong>червоний</strong> — те, що
+        частіше помічають інші; <strong>смугастий</strong> — і те, і те.
+      </li>
+    </ul>
+    <p class="hint screen-only">
+      👆 Натисніть на будь-яку фігуру, число чи лінію — з’явиться пояснення.
+    </p>
   </div>
-  <figcaption>
-    <span class="key personality">Особистість</span>
-    <span class="key design">Дизайн</span>
-    <span class="key both">обидва</span>
-    <span>Кольоровий центр — визначений, білий — невизначений.</span>
-  </figcaption>
+  <div class="paper">
+    <svg viewBox="0 0 400 636" role="group" aria-labelledby="bodygraph-title bodygraph-desc">
+      <title id="bodygraph-title">Ваш бодіграф — схема дев’яти центрів</title>
+      <desc id="bodygraph-desc">
+        Кольорові центри визначені завершеними каналами. Темні ворота й половини каналів належать
+        Особистості, червоні — Дизайну, смугасті — обом. Повний текстовий перелік наведено у звіті.
+      </desc>
+      @for (p of halves(); track p.key) {
+        <g
+          class="channel"
+          [class]="'channel ' + p.source"
+          (click)="selected.set({ kind: 'channel', gates: p.gates })"
+        >
+          <title>{{ p.label }}</title>
+          <path class="hit" [attr.d]="p.path" />
+          <path class="track" [attr.d]="p.path" />
+          @if (p.source !== 'inactive') {
+            <path class="active" [attr.d]="p.path" />
+          }
+          @if (p.source === 'both') {
+            <path class="stripe" [attr.d]="p.path" />
+          }
+        </g>
+      }
+      @for (c of centers(); track c.id) {
+        <polygon
+          [attr.points]="c.shape"
+          [attr.data-center]="c.id"
+          [class.defined]="c.defined"
+          role="button"
+          tabindex="0"
+          (click)="selected.set({ kind: 'center', id: c.id })"
+          (keydown.enter)="selected.set({ kind: 'center', id: c.id })"
+        >
+          <title>{{ c.name }}: {{ c.defined ? 'визначений' : 'невизначений' }}</title>
+        </polygon>
+      }
+      @for (g of gates(); track g.gate) {
+        <g
+          class="gate"
+          [class]="'gate ' + g.source"
+          role="button"
+          tabindex="0"
+          [attr.aria-label]="'Ворота ' + g.gate"
+          (click)="selected.set({ kind: 'gate', id: g.gate })"
+          (keydown.enter)="selected.set({ kind: 'gate', id: g.gate })"
+        >
+          <circle class="hit" [attr.cx]="g.x" [attr.cy]="g.y" r="10" />
+          <circle [attr.cx]="g.x" [attr.cy]="g.y" r="9" />
+          <text [attr.x]="g.x" [attr.y]="g.y + 3.7">{{ g.gate }}</text>
+        </g>
+      }
+    </svg>
+    <p class="columns-note">
+      Нижче — які планети дали вам ці ворота. «23.6» означає ворота 23, лінію 6. Натисніть на рядок,
+      щоб прочитати пояснення.
+    </p>
+    <div class="columns">
+      @for (column of columns(); track column.key) {
+        <table [class]="column.key">
+          <caption>
+            {{
+              column.title
+            }}
+          </caption>
+          <tbody>
+            @for (a of column.rows; track a.planet) {
+              <tr (click)="selected.set({ kind: 'gate', id: a.gate })">
+                <th scope="row">
+                  <span aria-hidden="true">{{ a.symbol }}</span> {{ a.planet }}
+                </th>
+                <td>
+                  <button
+                    type="button"
+                    class="value"
+                    [title]="planets[a.planet]"
+                    (click)="selected.set({ kind: 'gate', id: a.gate })"
+                  >
+                    {{ a.gate }}.{{ a.line }}
+                  </button>
+                </td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      }
+    </div>
+    <figcaption>
+      <span class="key personality">Особистість</span>
+      <span class="key design">Дизайн</span>
+      <span class="key both">обидва</span>
+      <span>Кольоровий центр — визначений, білий — невизначений.</span>
+    </figcaption>
+  </div>
+  <details class="glossary">
+    <summary>Словничок для початківців</summary>
+    <dl>
+      @for (item of glossary; track item[0]) {
+        <dt>{{ item[0] }}</dt>
+        <dd>{{ item[1] }}</dd>
+      }
+    </dl>
+  </details>
+  <details class="glossary">
+    <summary>Що означають планети в таблиці</summary>
+    <dl>
+      @for (a of chart().personality; track a.planet) {
+        <dt>{{ a.planet }}</dt>
+        <dd>{{ planets[a.planet] }}</dd>
+      }
+    </dl>
+  </details>
 </figure>
+@if (selected(); as selection) {
+  <mg-explain
+    [chart]="chart()"
+    [selection]="selection"
+    (picked)="selected.set($event)"
+    (closed)="selected.set(null)"
+  />
+}
