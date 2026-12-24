@@ -1,0 +1,17 @@
+<mat-form-field appearance="outline" subscriptSizing="dynamic" floatLabel="always">
+  <mat-label>{{ label() }}</mat-label>
+  <input
+    matInput
+    readonly
+    placeholder="дд.мм.рррр"
+    [matDatepicker]="picker"
+    [value]="date()"
+    [min]="minDate()"
+    [max]="maxDate()"
+    (dateChange)="pick($event.value)"
+    (click)="picker.open()"
+    (keydown.enter)="$event.preventDefault(); picker.open()"
+  />
+  <mat-datepicker-toggle matIconSuffix [for]="picker" />
+  <mat-datepicker #picker touchUi startView="multi-year" [startAt]="date()" />
+</mat-form-field>

@@ -1,0 +1,75 @@
+<svg
+  viewBox="-6 -6 612 612"
+  role="img"
+  aria-label="Коло натальної карти: знаки, доми, планети та аспекти"
+>
+  <circle class="ring" cx="300" cy="300" r="290" />
+  <circle class="ring" cx="300" cy="300" r="250" />
+  <circle class="ring" cx="300" cy="300" r="134" />
+  <circle class="ring" cx="300" cy="300" r="110" />
+  @for (s of signs(); track s.name) {
+    <line
+      class="ring"
+      [attr.x1]="s.border.x1"
+      [attr.y1]="s.border.y1"
+      [attr.x2]="s.border.x2"
+      [attr.y2]="s.border.y2"
+    />
+    <text class="sign" [attr.data-element]="s.element" [attr.x]="s.at.x" [attr.y]="s.at.y">
+      <title>{{ s.name }}</title>
+      {{ s.symbol }}
+    </text>
+  }
+  @for (t of ticks(); track $index) {
+    <line class="tick" [attr.x1]="t.x1" [attr.y1]="t.y1" [attr.x2]="t.x2" [attr.y2]="t.y2" />
+  }
+  @for (h of houses(); track h.number) {
+    <line
+      [class]="h.axis ? 'axis' : 'cusp'"
+      [attr.x1]="h.line.x1"
+      [attr.y1]="h.line.y1"
+      [attr.x2]="h.line.x2"
+      [attr.y2]="h.line.y2"
+    />
+    <text class="house" [attr.x]="h.at.x" [attr.y]="h.at.y">{{ h.number }}</text>
+  }
+  @for (a of axes(); track a.name) {
+    <text class="angle" [attr.x]="a.at.x" [attr.y]="a.at.y">{{ a.name }}</text>
+  }
+  @for (a of aspects(); track a.key) {
+    <line
+      [class]="'aspect ' + a.tone"
+      [attr.x1]="a.line.x1"
+      [attr.y1]="a.line.y1"
+      [attr.x2]="a.line.x2"
+      [attr.y2]="a.line.y2"
+    />
+  }
+  @for (p of planets(); track p.name) {
+    <line
+      class="pointer"
+      [attr.x1]="p.tick.x1"
+      [attr.y1]="p.tick.y1"
+      [attr.x2]="p.tick.x2"
+      [attr.y2]="p.tick.y2"
+    />
+    <line
+      class="tick"
+      [attr.x1]="p.leader.x1"
+      [attr.y1]="p.leader.y1"
+      [attr.x2]="p.leader.x2"
+      [attr.y2]="p.leader.y2"
+    />
+    <circle class="dot" [attr.cx]="p.dot.x" [attr.cy]="p.dot.y" r="2.5" />
+    <text class="planet" [attr.x]="p.at.x" [attr.y]="p.at.y">
+      <title>{{ p.name }}</title>
+      {{ p.symbol }}
+    </text>
+    <text class="degree" [attr.x]="p.degreeAt.x" [attr.y]="p.degreeAt.y">
+      {{ p.degree }}
+      @if (p.retrograde) {
+        <tspan class="retro">℞</tspan>
+      }
+    </text>
+  }
+</svg>

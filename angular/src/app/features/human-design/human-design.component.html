@@ -52,17 +52,13 @@
         /></mat-form-field>
       </div>
       <div class="col-12 col-md-6">
-        <mat-form-field appearance="outline" subscriptSizing="dynamic" class="w-100"
-          ><mat-label>Дата народження</mat-label
-          ><input
-            matInput
-            type="date"
-            name="date"
-            [(ngModel)]="input.date"
-            min="1900-01-01"
-            [max]="maxDate"
-            required
-        /></mat-form-field>
+        <mg-date-field
+          label="Дата народження"
+          [value]="input.date"
+          (valueChange)="input.date = $event; changed()"
+          min="1900-01-01"
+          [max]="maxDate"
+        />
       </div>
       <div class="col-12 col-md-6">
         <mat-form-field appearance="outline" subscriptSizing="dynamic" class="w-100"

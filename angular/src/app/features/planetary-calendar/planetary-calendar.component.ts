@@ -29,9 +29,12 @@ import {
 } from './domain/astro';
 import { CalendarSearchComponent, OpenMoment } from './search/search.component';
 
+import DateFieldComponent from '../../shared/date-field/date-field.component';
+
 @Component({
   standalone: true,
   imports: [
+    DateFieldComponent,
     MatAutocompleteModule,
     MatButtonModule,
     MatCardModule,

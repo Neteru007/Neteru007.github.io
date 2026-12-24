@@ -25,13 +25,18 @@
         }
       </mat-autocomplete>
     </mat-form-field>
+    <mg-date-field
+      label="Дата"
+      [value]="inputValue().slice(0, 10)"
+      (valueChange)="setMoment($event + 'T' + inputValue().slice(11))"
+    />
     <mat-form-field appearance="outline">
-      <mat-label>Дата й час</mat-label>
+      <mat-label>Час</mat-label>
       <input
         matInput
-        type="datetime-local"
-        [value]="inputValue()"
-        (change)="setMoment($any($event.target).value)"
+        type="time"
+        [value]="inputValue().slice(11)"
+        (change)="setMoment(inputValue().slice(0, 10) + 'T' + $any($event.target).value)"
       />
     </mat-form-field>
     <button [matButton]="chosen() ? 'filled' : 'tonal'" type="button" (click)="showNow()">
@@ -194,15 +199,11 @@
             <dt>Наступний молодик</dt>
             <dd>{{ dateTime(moon().nextNew) }}</dd>
           </dl>
-          <mat-form-field appearance="outline">
-            <mat-label>Фаза на дату</mat-label>
-            <input
-              matInput
-              type="date"
-              [value]="dateValue()"
-              (change)="setDay($any($event.target).value)"
-            />
-          </mat-form-field>
+          <mg-date-field
+            label="Фаза на дату"
+            [value]="dateValue()"
+            (valueChange)="setDay($event)"
+          />
         </mat-card-content>
       </mat-card>
     </mat-tab>
