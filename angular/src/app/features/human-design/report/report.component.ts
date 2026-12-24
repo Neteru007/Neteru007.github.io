@@ -1,5 +1,5 @@
 import { MatButtonModule } from '@angular/material/button';
-import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, input, signal } from '@angular/core';
 import { DatePipe, DecimalPipe } from '@angular/common';
 import { surroundings } from '../domain/connections';
 import { Chart } from '../domain/models';
@@ -16,6 +16,8 @@ import BodygraphComponent from '../bodygraph/bodygraph.component';
 })
 export default class ReportComponent {
   chart = input.required<Chart>();
+  tabs = ['Ви', 'Центри', 'Канали й ворота', 'Оточення'];
+  tab = signal(0);
   types = TYPES;
   authorities = AUTHORITIES;
   lines = LINES;

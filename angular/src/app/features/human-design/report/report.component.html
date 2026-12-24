@@ -24,28 +24,54 @@
     У вікні друку оберіть принтер або «Зберегти як PDF». Звіт містить усі пояснення; для найкращого
     вигляду увімкніть друк фонової графіки.
   </div>
-  <div class="chart-summary">
-    <mg-bodygraph [chart]="chart()" />
-    <dl>
+  <dl class="summary">
+    <div>
       <dt>Тип</dt>
       <dd>{{ types[chart().type].name }}</dd>
+    </div>
+    <div>
       <dt>Стратегія</dt>
       <dd>{{ types[chart().type].strategy }}</dd>
+    </div>
+    <div>
       <dt>Авторитет</dt>
       <dd>{{ authorities[chart().authority].name }}</dd>
+    </div>
+    <div>
       <dt>Профіль</dt>
       <dd>
         {{ chart().profile }} · {{ lines[profile()[0]].name }} / {{ lines[profile()[1]].name }}
       </dd>
+    </div>
+    <div>
       <dt>Визначеність</dt>
       <dd>{{ definitions[chart().groups.length] }}</dd>
+    </div>
+    <div>
       <dt>Підпис типу</dt>
       <dd>{{ types[chart().type].signature }}</dd>
+    </div>
+    <div>
       <dt>Тема «не-я»</dt>
       <dd>{{ types[chart().type].shadow }}</dd>
-    </dl>
+    </div>
+  </dl>
+  <div class="chart-card">
+    <mg-bodygraph [chart]="chart()" />
   </div>
-  <section>
+  <nav class="tabs screen-only" aria-label="Розділи звіту">
+    @for (t of tabs; track t; let i = $index) {
+      <button
+        type="button"
+        [class.selected]="tab() === i"
+        [attr.aria-pressed]="tab() === i"
+        (click)="tab.set(i)"
+      >
+        {{ t }}
+      </button>
+    }
+  </nav>
+  <section [class.off]="tab() !== 0">
     <h2>01 / Ваш тип і стратегія</h2>
     <p class="small">
       Далі подано поняття та інтерпретації саме системи Human Design. Опис допомагає читати карту й
@@ -71,7 +97,7 @@
       що певні емоції вам заборонені.
     </p>
   </section>
-  <section>
+  <section [class.off]="tab() !== 0">
     <h2>02 / Як читати свій авторитет</h2>
     <h3>{{ authorities[chart().authority].name }}</h3>
     <p>{{ authorities[chart().authority].text }}</p>
@@ -79,7 +105,7 @@
       <strong>Як спостерігати цей процес.</strong> {{ authorities[chart().authority].practice }}
     </p>
   </section>
-  <section>
+  <section [class.off]="tab() !== 0">
     <h2>03 / Профіль {{ chart().profile }}</h2>
     <p>
       Перша цифра — лінія Сонця Особистості, друга — лінія Сонця Дизайну. Вони описують дві
@@ -100,7 +126,7 @@
       Невідповідність опису вашому досвіду не потребує пошуку «помилки» в собі.
     </p>
   </section>
-  <section>
+  <section [class.off]="tab() !== 1">
     <h2>04 / Визначеність</h2>
     <h3>{{ definitions[chart().groups.length] }}</h3>
     @if (chart().groups.length === 0) {
@@ -129,7 +155,7 @@
       </p>
     }
   </section>
-  <section>
+  <section [class.off]="tab() !== 1">
     <h2>05 / Дев’ять центрів</h2>
     <p>
       Центр визначений, якщо він входить хоча б в один завершений канал. Невизначений центр може
@@ -150,7 +176,7 @@
       }
     </div>
   </section>
-  <section>
+  <section [class.off]="tab() !== 2">
     <h2>06 / Визначені канали · {{ chart().channels.length }}</h2>
     <p>
       Канал визначений, коли активовані обидва його ворота в будь-якому з двох наборів. Один набір
@@ -168,7 +194,7 @@
       <p>Завершених каналів немає. Окремі активовані ворота наведені нижче.</p>
     }
   </section>
-  <section>
+  <section [class.off]="tab() !== 2">
     <h2>07 / Активовані ворота · {{ chart().gates.length }}</h2>
     <p>
       Нижче — теми лише тих воріт, які присутні у вашій карті. «Висячі» ворота мають активацію, але
@@ -184,7 +210,7 @@
       </div>
     }
   </section>
-  <section>
+  <section [class.off]="tab() !== 2">
     <h2>08 / Планетарні активації</h2>
     <p>
       Запис «ворота.лінія» показує сектор мандали та його шосту частину. Чорний набір належить
@@ -226,7 +252,7 @@
       Плутон: глибинні зміни. Це езотеричні відповідності, а не виміряні впливи планет на характер.
     </p>
   </section>
-  <section>
+  <section [class.off]="tab() !== 3">
     <h2>09 / Ваше оточення й доповнення воріт</h2>
     <p>
       У Human Design взаємодію карт розглядають через конкретні ворота та канали. Тому визначити
@@ -380,7 +406,7 @@
       >.
     </p>
   </section>
-  <section>
+  <section [class.off]="tab() !== 0">
     <h2>10 / Як користуватися звітом</h2>
     <ol>
       <li>Оберіть одну тему, яка вам цікава, і спостерігайте за нею протягом тижня.</li>

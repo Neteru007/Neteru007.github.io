@@ -1,6 +1,26 @@
 import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
 import { CENTER_INFO, CHANNELS } from '../data/channels';
-import { Center, Chart } from '../domain/models';
+import { Activation, Center, Chart } from '../domain/models';
+import { CENTER_SHAPES, GATE_POINTS, channelHalves } from './geometry';
+
+type Source = 'both' | 'personality' | 'design' | 'inactive';
+
+const SYMBOLS: Record<string, string> = {
+  Сонце: '☉',
+  Земля: '⊕',
+  'Північний вузол': '☊',
+  'Південний вузол': '☋',
+  Місяць: '☽',
+  Меркурій: '☿',
+  Венера: '♀',
+  Марс: '♂',
+  Юпітер: '♃',
+  Сатурн: '♄',
+  Уран: '♅',
+  Нептун: '♆',
+  Плутон: '♇',
+};
+
 @Component({
   selector: 'mg-bodygraph',
   templateUrl: './bodygraph.component.html',
@@ -9,32 +29,46 @@ import { Center, Chart } from '../domain/models';
 })
 export default class BodygraphComponent {
   chart = input.required<Chart>();
-  centers = Object.entries(CENTER_INFO).map(([id, info]) => ({ id: id as Center, ...info }));
-  paths = computed(() =>
-    CHANNELS.map((channel, index) => {
-      const [a, b] = channel.centers.map((c) => CENTER_INFO[c]);
-      const siblings = CHANNELS.filter(
-        (c) => c.centers.includes(channel.centers[0]) && c.centers.includes(channel.centers[1]),
-      );
-      const rank = siblings.indexOf(channel) - (siblings.length - 1) / 2;
-      const dx = b.x - a.x,
-        dy = b.y - a.y,
-        length = Math.hypot(dx, dy);
-      const mx = (a.x + b.x) / 2 - (dy / length) * rank * 21,
-        my = (a.y + b.y) / 2 + (dx / length) * rank * 21;
-      const color = (gate: number) => {
-        const p = this.chart().personality.some((a) => a.gate === gate),
-          d = this.chart().design.some((a) => a.gate === gate);
-        return p && d ? 'both' : p ? 'personality' : d ? 'design' : 'inactive';
-      };
-      return {
-        id: index,
-        label: `${channel.gates.join('–')} · ${channel.name}`,
-        first: `M${a.x},${a.y} L${mx},${my}`,
-        second: `M${mx},${my} L${b.x},${b.y}`,
-        a: color(channel.gates[0]),
-        b: color(channel.gates[1]),
-      };
+  private readonly source = computed(() => {
+    const p = new Set(this.chart().personality.map((a) => a.gate));
+    const d = new Set(this.chart().design.map((a) => a.gate));
+    return (gate: number): Source =>
+      p.has(gate) ? (d.has(gate) ? 'both' : 'personality') : d.has(gate) ? 'design' : 'inactive';
+  });
+  columns = computed(() => {
+    const rows = (list: Activation[]) =>
+      list.map((a) => ({ ...a, symbol: SYMBOLS[a.planet] ?? '' }));
+    return [
+      { key: 'design', title: 'Дизайн', rows: rows(this.chart().design) },
+      { key: 'personality', title: 'Особистість', rows: rows(this.chart().personality) },
+    ];
+  });
+  centers = computed(() =>
+    (Object.keys(CENTER_SHAPES) as Center[]).map((id) => ({
+      id,
+      shape: CENTER_SHAPES[id],
+      name: CENTER_INFO[id].name,
+      defined: this.chart().centers.includes(id),
+    })),
+  );
+  halves = computed(() =>
+    CHANNELS.flatMap((channel) => {
+      const [a, b] = channel.gates;
+      const label = `${a}–${b} · ${channel.name}`;
+      return channelHalves(a, b).map((path, i) => ({
+        key: `${a}-${b}-${i}`,
+        label,
+        path,
+        source: this.source()(channel.gates[i]),
+      }));
     }),
+  );
+  gates = computed(() =>
+    Object.entries(GATE_POINTS).map(([gate, [x, y]]) => ({
+      gate: +gate,
+      x,
+      y,
+      source: this.source()(+gate),
+    })),
   );
 }

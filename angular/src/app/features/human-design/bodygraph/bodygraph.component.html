@@ -1,39 +1,59 @@
 <figure>
-  <svg viewBox="0 0 400 550" role="img" aria-labelledby="bodygraph-title bodygraph-desc">
+  <svg viewBox="0 0 400 636" role="img" aria-labelledby="bodygraph-title bodygraph-desc">
     <title id="bodygraph-title">Ваш бодіграф — схема дев’яти центрів</title>
     <desc id="bodygraph-desc">
-      Зафарбовані центри визначені завершеними каналами. Чорні половини каналів належать
-      Особистості, червоні — Дизайну, фіолетові — обом. Повний текстовий перелік наведено у звіті.
+      Кольорові центри визначені завершеними каналами. Темні ворота й половини каналів належать
+      Особистості, червоні — Дизайну, смугасті — обом. Повний текстовий перелік наведено у звіті.
     </desc>
-    @for (p of paths(); track p.id) {
-      <g>
+    @for (p of halves(); track p.key) {
+      <g [attr.class]="p.source">
         <title>{{ p.label }}</title>
-        <path [attr.d]="p.first" [attr.class]="p.a" />
-        <path [attr.d]="p.second" [attr.class]="p.b" />
+        <path class="track" [attr.d]="p.path" />
+        @if (p.source !== 'inactive') {
+          <path class="active" [attr.d]="p.path" />
+        }
+        @if (p.source === 'both') {
+          <path class="stripe" [attr.d]="p.path" />
+        }
       </g>
     }
-    @for (c of centers; track c.id) {
-      <g>
-        <title>
-          {{ c.name }}: {{ chart().centers.includes(c.id) ? 'визначений' : 'невизначений' }}
-        </title>
-        <polygon [attr.points]="c.shape" [class.defined]="chart().centers.includes(c.id)" />
-        <text [attr.x]="c.x" [attr.y]="c.y + 4">
-          {{
-            c.name === 'Сонячне сплетіння'
-              ? 'Емоції'
-              : c.name === 'Серцевий / Его'
-                ? 'Его'
-                : c.name === 'G-центр'
-                  ? 'G'
-                  : c.name
-          }}
-        </text>
+    @for (c of centers(); track c.id) {
+      <polygon [attr.points]="c.shape" [attr.data-center]="c.id" [class.defined]="c.defined">
+        <title>{{ c.name }}: {{ c.defined ? 'визначений' : 'невизначений' }}</title>
+      </polygon>
+    }
+    @for (g of gates(); track g.gate) {
+      <g class="gate" [class]="'gate ' + g.source">
+        <circle [attr.cx]="g.x" [attr.cy]="g.y" r="8" />
+        <text [attr.x]="g.x" [attr.y]="g.y + 3.4">{{ g.gate }}</text>
       </g>
     }
   </svg>
+  <div class="columns">
+    @for (column of columns(); track column.key) {
+      <table [class]="column.key">
+        <caption>
+          {{
+            column.title
+          }}
+        </caption>
+        <tbody>
+          @for (a of column.rows; track a.planet) {
+            <tr>
+              <th scope="row">
+                <span aria-hidden="true">{{ a.symbol }}</span> {{ a.planet }}
+              </th>
+              <td>{{ a.gate }}.{{ a.line }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    }
+  </div>
   <figcaption>
-    Чорний — Особистість · Червоний — Дизайн · Фіолетовий — обидва. Золотистий центр — визначений;
-    світлий — невизначений.
+    <span class="key personality">Особистість</span>
+    <span class="key design">Дизайн</span>
+    <span class="key both">обидва</span>
+    <span>Кольоровий центр — визначений, білий — невизначений.</span>
   </figcaption>
 </figure>
