@@ -35,3 +35,9 @@ test('a capital letter prefers the god, numbers use Egyptian numerals', () => {
   assert.equal(translate('птах')[0].translit, 'ꜣpd');
   assert.equal(signs('123')[0], '𓍢𓎆𓎆𓏺𓏺𓏺');
 });
+test('netjer is one flag and netjeru three, not spelled out by sound', () => {
+  assert.deepEqual(signs('нетер'), ['𓊹']);
+  assert.deepEqual(signs('Нетеру'), ['𓊹𓊹𓊹']);
+  assert.deepEqual(signs('боги'), ['𓊹𓊹𓊹']);
+  assert.deepEqual(signs('Мене звуть Нетеру'), [signs('я')[0], '𓊹𓊹𓊹']);
+});

@@ -96,7 +96,7 @@ function bySound(source: string): Piece {
     signs: letters.map(([sign]) => sign).join(''),
     translit: letters.map(([, latin]) => latin).join(''),
     meaning: 'записано за звуками',
-    note: 'Слова немає в словнику: це не переклад, а лише його звучання. Так підходить для імен.',
+    note: 'Слова немає в словнику: це не переклад, а лише його звучання. Так підходить для імен; єгипетські слова мали власні написання.',
     also: [],
   };
 }
@@ -125,8 +125,20 @@ function number(source: string): Piece {
   };
 }
 
+/** Egyptians introduced themselves with "I am …", not "they call me …". */
+function introduction(source: string): Piece {
+  return {
+    ...lookup('я'),
+    source,
+    meaning: 'я —',
+    note: 'Єгиптяни представлялися так: «я — (ім’я)».',
+    role: undefined,
+  };
+}
+
 function lookup(source: string): Piece {
   const key = normalize(source);
+  if (/^мене\s+зв/.test(key)) return introduction(source);
   let found = DICTIONARY.get(key);
   if (!found) return UNSUPPORTED.has(key) ? skip(source, noteFor(key)) : bySound(source);
   // A capital letter suggests the god rather than the common word: "Птах", not "птах".
@@ -155,7 +167,7 @@ function noteFor(key: string): string {
 }
 
 export function translate(text: string): Piece[] {
-  const tokens = text.match(/\d+|\p{L}+(?:['’ʼ‘-]\p{L}+)*/gu) ?? [];
+  const tokens = text.match(/мене\s+зв(?:уть|ати)|\d+|\p{L}+(?:['’ʼ‘-]\p{L}+)*/giu) ?? [];
   const pieces: (Piece | { possessive: [string, string]; source: string })[] = tokens.map(
     (token) => {
       if (/^\d+$/.test(token)) return number(token);
