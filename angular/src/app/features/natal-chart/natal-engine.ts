@@ -3,6 +3,12 @@ export type Birth = { date:string; time:string; timezone:string; latitude:number
 export type Body = { name:string; longitude:number; house:number; retrograde:boolean };
 export type Aspect = { a:string; b:string; name:string; orb:number };
 export type Chart = { utc:string; bodies:Body[]; cusps:number[]; asc:number; mc:number; aspects:Aspect[] };
+export function isTimeZone(zone:string):boolean{
+ if(!zone)return false;
+ try{new Intl.DateTimeFormat('en-GB',{timeZone:zone});return true;}catch{return false;}
+}
+// Without the Speed flag longitudeSpeed is 0 and no planet is ever retrograde.
+export const planetFlags=CalculationFlag.SwissEphemeris|CalculationFlag.Speed;
 export const norm=(x:number)=>((x%360)+360)%360;
 export function localToUtc(b:Birth):Date {
  const target=b.date+'T'+b.time;
@@ -43,7 +49,7 @@ export async function calculate(b:Birth):Promise<Chart>{
   if(cusps.length!==12||cusps.some(x=>!Number.isFinite(x)))throw Error('Плацидус недоступний для цієї широти');
   const ids:[string,Planet][]=[['Сонце',Planet.Sun],['Місяць',Planet.Moon],['Меркурій',Planet.Mercury],['Венера',Planet.Venus],['Марс',Planet.Mars],['Юпітер',Planet.Jupiter],['Сатурн',Planet.Saturn],['Уран',Planet.Uranus],['Нептун',Planet.Neptune],['Плутон',Planet.Pluto]];
   const bodies=ids.map(([name,id])=>{
-   const pos=swe.calculatePosition(jd,id,CalculationFlag.SwissEphemeris);
+   const pos=swe.calculatePosition(jd,id,planetFlags);
    if(!Number.isFinite(pos.longitude))throw Error('Немає ефемерид для '+name);
    return {name,longitude:norm(pos.longitude),house:house(pos.longitude,cusps),retrograde:(pos.longitudeSpeed??0)<0};
   });

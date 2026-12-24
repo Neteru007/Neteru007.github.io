@@ -27,6 +27,8 @@ export default class ThreadComponent {
   body = '';
   private page = 0;
   private generation = 0;
+  // A plain field: load() runs inside an effect, so reading the topic signal there would loop.
+  private draftTopicId = '';
   constructor() {
     effect((onCleanup) => {
       const id = this.params()?.get('id');
@@ -43,7 +45,10 @@ export default class ThreadComponent {
     this.error.set(false);
     this.topic.set(null);
     this.replies.set([]);
-    this.body = '';
+    if (id !== this.draftTopicId) {
+      this.body = '';
+      this.draftTopicId = id;
+    }
     try {
       if (!/^[0-9a-f-]{36}$/i.test(id)) return;
       const topic = await this.store.api.topic(id);
