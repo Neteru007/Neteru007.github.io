@@ -12,15 +12,18 @@ import { headword, translate } from './translate';
   styleUrl: './translator.component.css',
 })
 export default class TranslatorComponent {
+  private readonly words = EGYPTIAN_WORDS.filter((word) => !word.plural);
   readonly examples = ['Життя і любов', 'Мій дім', 'Добрий день', 'Великий бог Ра'];
-  readonly groups = [...new Set(EGYPTIAN_WORDS.map((word) => word.group))].map((name) => ({
+  readonly groups = [...new Set(this.words.map((word) => word.group))].map((name) => ({
     name,
-    words: EGYPTIAN_WORDS.filter((word) => word.group === name).map((word) => ({
-      signs: word.signs,
-      label: headword(word),
-    })),
+    words: this.words
+      .filter((word) => word.group === name)
+      .map((word) => ({
+        signs: word.signs,
+        label: headword(word),
+      })),
   }));
-  readonly total = EGYPTIAN_WORDS.length;
+  readonly total = this.words.length;
 
   readonly text = signal('');
   readonly pieces = computed(() => translate(this.text()));

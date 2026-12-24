@@ -41,3 +41,10 @@ test('netjer is one flag and netjeru three, not spelled out by sound', () => {
   assert.deepEqual(signs('боги'), ['𓊹𓊹𓊹']);
   assert.deepEqual(signs('Мене звуть Нетеру'), [signs('я')[0], '𓊹𓊹𓊹']);
 });
+test('plurals and pairs have their own spelling, going is not coming', () => {
+  assert.notDeepEqual(signs('люди'), signs('людина'));
+  assert.deepEqual(signs('очі'), ['𓁹𓁹']);
+  assert.notDeepEqual(signs('йду'), signs('прийду'));
+  for (const word of ['сини', 'брати', 'діти', 'міста', 'кішка'])
+    assert.equal(translate(word)[0].kind, 'word', word);
+});

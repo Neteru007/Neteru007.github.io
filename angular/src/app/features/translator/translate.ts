@@ -8,6 +8,8 @@ export interface EgyptianWord {
   signs: string;
   translit: string;
   role?: 'adj' | 'func';
+  /** Plural and dual variants are not listed as separate words. */
+  plural?: boolean;
   note?: string;
 }
 
@@ -47,7 +49,7 @@ const UNSUPPORTED = new Set(
   (
     'є це то а але чи що як бо ж же б би ти ви він вона воно вони ми мене тебе нас вас ' +
     'мені тобі йому їй нам вам їм себе собі свій своя своє свої цей ця ці той та-то дуже ще вже ' +
-    'тут там буду будеш буде був була було були за по від без під над про при'
+    'подруга подруги тут там буду будеш буде був була було були за по від без під над про при'
   ).split(' '),
 );
 
