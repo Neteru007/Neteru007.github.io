@@ -1,16 +1,17 @@
 import { MatButtonModule } from '@angular/material/button';
 import { ChangeDetectionStrategy, Component, computed, input, signal } from '@angular/core';
-import { DatePipe, DecimalPipe } from '@angular/common';
+import { DatePipe, DecimalPipe, NgTemplateOutlet } from '@angular/common';
 import { surroundings } from '../domain/connections';
 import { Center, Chart } from '../domain/models';
 import { CENTER_INFO, CHANNELS } from '../data/channels';
 import { GATES } from '../data/gates';
 import { TYPES, AUTHORITIES, LINES, PROFILES, DEFINITIONS } from '../data/interpretations';
 import { CENTER_GUIDE, CHANNEL_CHALLENGES, GATE_KEYNOTES } from '../data/details';
+import { GATE_BIRTHDAYS } from '../data/gate-birthdays';
 import BodygraphComponent from '../bodygraph/bodygraph.component';
 @Component({
   selector: 'mg-design-report',
-  imports: [MatButtonModule, DatePipe, DecimalPipe, BodygraphComponent],
+  imports: [MatButtonModule, DatePipe, DecimalPipe, NgTemplateOutlet, BodygraphComponent],
   templateUrl: './report.component.html',
   styleUrl: './report.component.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -48,6 +49,7 @@ export default class ReportComponent {
     return !this.chart().channels.some((c) => c.gates.includes(gate));
   }
   keynotes = GATE_KEYNOTES;
+  birthdays = GATE_BIRTHDAYS;
   guide = CENTER_GUIDE;
   challenge(gates: readonly number[]) {
     return CHANNEL_CHALLENGES[[...gates].sort((a, b) => a - b).join('-')];

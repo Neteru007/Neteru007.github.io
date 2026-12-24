@@ -238,6 +238,7 @@
           }}: {{ keynotes[c.missing] }}).
         </p>
         <p><strong>Коли канал вмикається:</strong> {{ c.text }}</p>
+        <ng-container *ngTemplateOutlet="who; context: { $implicit: c.missing }" />
         @if (challenge(c.gates); as difficulty) {
           <p><strong>Тоді може заважати:</strong> {{ difficulty }}</p>
         }
@@ -318,7 +319,9 @@
     <p>
       У Human Design взаємодію карт розглядають через конкретні ворота та канали. Тому визначити
       «потрібний тип людини» лише за вашим типом неможливо: двоє Генераторів, наприклад, можуть мати
-      зовсім різні активації. Нижче — персональні поєднання для вашої карти.
+      зовсім різні активації. Нижче — персональні поєднання для вашої карти. Під кожними потрібними
+      воротами є дати народження та знаки зодіаку людей, які їх точно мають. Рік і місце народження
+      тут не важать.
     </p>
     <h3>Які якості шукати у взаємодії</h3>
     <p>
@@ -386,6 +389,8 @@
             }
             .
           </p>
+          <p>{{ keynotes[b.gates[0]] }}.</p>
+          <ng-container *ngTemplateOutlet="who; context: { $implicit: b.gates[0] }" />
         </div>
       } @empty {
         <p>Одні додаткові ворота не з’єднують жодну пару ваших визначених мереж.</p>
@@ -409,6 +414,9 @@
               }
               .
             </p>
+            @for (g of b.gates; track g) {
+              <ng-container *ngTemplateOutlet="who; context: { $implicit: g }" />
+            }
           </div>
         }
         @if (surroundings().doubles.length > 8) {
@@ -521,3 +529,20 @@
     </p>
   </section>
 </article>
+<ng-template #who let-gate>
+  <details>
+    <summary>У кого є ворота {{ gate }}: дати народження й знаки</summary>
+    <ul>
+      @for (r of birthdays[gate]; track $index) {
+        <li>
+          <strong>{{ r[0] }}</strong> · {{ r[1] }}
+        </li>
+      }
+    </ul>
+    <p class="small">
+      Людина, народжена в будь-який із цих проміжків, має ці ворота (на межах можлива різниця в
+      день). Їх можуть мати й люди з іншими датами — через інші планети. Щоб перевірити конкретну
+      людину, введіть її дані у форму розрахунку.
+    </p>
+  </details>
+</ng-template>
