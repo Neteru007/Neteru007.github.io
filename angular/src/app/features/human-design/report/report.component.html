@@ -172,6 +172,11 @@
             <strong>{{ c.theme }}</strong>
           </p>
           <p>{{ centerDefined(c.id) ? c.defined : c.open }}</p>
+          @if (!centerDefined(c.id)) {
+            <p><strong>Запитайте себе:</strong> {{ guide[c.id].question }}</p>
+            <p><strong>Що робити:</strong> {{ guide[c.id].action }}</p>
+            <p><strong>Чого уникати:</strong> {{ guide[c.id].avoid }}</p>
+          }
         </div>
       }
     </div>
@@ -186,6 +191,9 @@
       <div class="entry">
         <h3>{{ c.gates.join('–') }} · {{ c.name }}</h3>
         <p>{{ c.text }}</p>
+        @if (challenge(c.gates); as difficulty) {
+          <p><strong>Що може заважати:</strong> {{ difficulty }}</p>
+        }
         <p class="small">
           {{ centerInfo[c.centers[0]].name }} ↔ {{ centerInfo[c.centers[1]].name }}
         </p>
@@ -203,6 +211,9 @@
     @for (g of chart().gates; track g) {
       <div class="entry">
         <h3>{{ g }} · {{ gateInfo[g][0] }}</h3>
+        <p>
+          <strong>{{ keynotes[g] }}</strong>
+        </p>
         <p>{{ gateInfo[g][1] }}</p>
         <p class="small">
           {{ sourceOf(g) }} · {{ isHanging(g) ? 'Висячі ворота' : 'У визначеному каналі' }}
@@ -211,7 +222,57 @@
     }
   </section>
   <section [class.off]="tab() !== 2">
-    <h2>08 / Планетарні активації</h2>
+    <h2>08 / Відкриті канали · {{ openChannels().length }}</h2>
+    <p>
+      Тут у вас активовано лише один бік каналу. За системою, другі ворота ви отримуєте від людей
+      або транзитів, які їх мають, і тоді тема каналу вмикається на час контакту. Це не поломка і
+      виправляти її не треба: рішення приймайте за своєю стратегією й авторитетом.
+    </p>
+    @for (c of openChannels(); track c.gates.join('-')) {
+      <div class="entry">
+        <h3>{{ c.gates.join('–') }} · {{ c.name }}</h3>
+        <p>
+          Є ворота <strong>{{ c.has }}</strong> ({{ centerInfo[c.from].name }}:
+          {{ keynotes[c.has] }}). Бракує воріт <strong>{{ c.missing }}</strong> ({{
+            centerInfo[c.to].name
+          }}: {{ keynotes[c.missing] }}).
+        </p>
+        <p><strong>Коли канал вмикається:</strong> {{ c.text }}</p>
+        @if (challenge(c.gates); as difficulty) {
+          <p><strong>Тоді може заважати:</strong> {{ difficulty }}</p>
+        }
+      </div>
+    } @empty {
+      <p>Таких каналів немає.</p>
+    }
+  </section>
+  <section [class.off]="tab() !== 2">
+    <h2>09 / Закриті канали та ворота</h2>
+    <p>
+      Обидва боки каналу не активовані. За системою, це не блок і не нестача здібності: ця тема
+      просто не є у вас сталою, і ви сприймаєте її через інших. Окремих офіційних порад, як її
+      «відкрити», Human Design не дає.
+    </p>
+    <details>
+      <summary>Закриті канали · {{ closedChannels().length }}</summary>
+      @for (c of closedChannels(); track c.gates.join('-')) {
+        <div class="entry">
+          <h3>{{ c.gates.join('–') }} · {{ c.name }}</h3>
+          <p>{{ c.text }}</p>
+        </div>
+      }
+    </details>
+    <details>
+      <summary>Неактивовані ворота · {{ inactiveGates().length }}</summary>
+      @for (g of inactiveGates(); track g) {
+        <p>
+          <strong>{{ g }} · {{ gateInfo[g][0] }}.</strong> {{ keynotes[g] }}.
+        </p>
+      }
+    </details>
+  </section>
+  <section [class.off]="tab() !== 2">
+    <h2>10 / Планетарні активації</h2>
     <p>
       Запис «ворота.лінія» показує сектор мандали та його шосту частину. Чорний набір належить
       моменту народження, червоний — даті Дизайну.
@@ -253,7 +314,7 @@
     </p>
   </section>
   <section [class.off]="tab() !== 3">
-    <h2>09 / Ваше оточення й доповнення воріт</h2>
+    <h2>11 / Ваше оточення й доповнення воріт</h2>
     <p>
       У Human Design взаємодію карт розглядають через конкретні ворота та канали. Тому визначити
       «потрібний тип людини» лише за вашим типом неможливо: двоє Генераторів, наприклад, можуть мати
@@ -407,7 +468,7 @@
     </p>
   </section>
   <section [class.off]="tab() !== 0">
-    <h2>10 / Як користуватися звітом</h2>
+    <h2>12 / Як користуватися звітом</h2>
     <ol>
       <li>Оберіть одну тему, яка вам цікава, і спостерігайте за нею протягом тижня.</li>
       <li>
@@ -445,7 +506,18 @@
       >. Український приклад і додатковий ресурс:
       <a href="https://humandesign.com.ua/" target="_blank" rel="noopener noreferrer"
         >humandesign.com.ua</a
-      >. Астрономічний метод: github.com/cosinekitty/astronomy.
+      >. Астрономічний метод: github.com/cosinekitty/astronomy. Ключові теми воріт і каналів звірено
+      з довідниками
+      <a
+        href="https://www.augurine.com/learn/human-design/gates"
+        target="_blank"
+        rel="noopener noreferrer"
+        >augurine.com</a
+      >
+      та
+      <a href="https://freehumandesignchart.com/?p=2594" target="_blank" rel="noopener noreferrer"
+        >freehumandesignchart.com</a
+      >.
     </p>
   </section>
 </article>
