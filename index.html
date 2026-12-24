@@ -44,7 +44,24 @@
         <a href="/mahiia-ta-praktyky/">Магічні практики</a> ·
         <a href="/magichni-poslugy/">Магічні онлайн-сервіси</a> ·
         <a href="/tarot-online/">Таро онлайн</a> · <a href="/runy-online/">Руна дня</a> ·
-        <a href="/occult-astrology/">Астрологія окультна</a> ·
+        <a href="/dyzain-liudyny/">Дизайн людини</a>
+      </nav>
+      <section aria-labelledby="about-title">
+        <h2 id="about-title">Про мене: магія та теургія</h2>
+        <p>
+          Я — маг. Займаюся теургією та різними напрямами магії. Neteru Theurgy — мій україномовний
+          простір про магічні традиції, символи та практику.
+        </p>
+        <a href="/pro-mene/">Про мене та мою практику</a>
+      </section>
+      <section aria-labelledby="services-title">
+        <h2 id="services-title">Послуги</h2>
+        <p>
+          Індивідуальні звернення щодо теургії та різних напрямів магії. Деталі й формат роботи
+          узгодимо особисто.
+        </p>
+        <p>
+          <a href="https://wa.me/380634916141">Написати у WhatsApp</a> ·
           <a href="https://www.instagram.com/p/C6WlzbIMAxP/">Відкрити Instagram</a>
         </p>
       </section>
@@ -52,37 +69,5 @@
     </mg-root>
     <noscript>Для інтерактивних розкладів увімкніть JavaScript. Сторінки з поясненнями доступні за
       посиланнями вище.</noscript>
-  <script>
-    // Replace the three navigation entries with a single section link.
-    (() => {
-      function updateNavigation() {
-        for (const nav of document.querySelectorAll('mg-root nav')) {
-          const anchors = Array.from(nav.querySelectorAll('a'));
-          const design = anchors.find(a => a.textContent.trim() === 'Дизайн людини');
-          const existing = nav.querySelector('[data-occult-astrology]');
-          const group = existing || design;
-          if (!group) continue;
-          if (!existing) {
-            const link = document.createElement('a');
-            link.href = '/occult-astrology/';
-            link.textContent = 'Астрологія окультна';
-            link.setAttribute('data-occult-astrology', 'true');
-            group.replaceWith(link);
-          } else if (existing.tagName !== 'A') {
-            const link = document.createElement('a');
-            link.href = '/occult-astrology/';
-            link.textContent = 'Астрологія окультна';
-            link.setAttribute('data-occult-astrology', 'true');
-            existing.replaceWith(link);
-          }
-          for (const anchor of anchors) {
-            if (anchor !== design && (anchor.textContent.trim() === 'Планетарний календар' || anchor.textContent.trim() === 'Натальна карта')) anchor.remove();
-          }
-        }
-      }
-      new MutationObserver(updateNavigation).observe(document.documentElement, {childList:true,subtree:true});
-      document.addEventListener('DOMContentLoaded', updateNavigation);
-    })();
-  </script>
-  <link rel="modulepreload" href="/catalogues/chunk-CC-0UoeF.js"><link rel="modulepreload" href="/catalogues/chunk-COSX-jiT.js"><link rel="modulepreload" href="/catalogues/chunk-B46QIsus.js"><script src="/catalogues/main-TUPDOLMI.js" type="module"></script></body>
+  <link rel="modulepreload" href="/catalogues/chunk-CC-0UoeF.js"><link rel="modulepreload" href="/catalogues/chunk-COSX-jiT.js"><link rel="modulepreload" href="/catalogues/chunk-B46QIsus.js"><script src="/catalogues/main-3OKNKRFP.js" type="module"></script></body>
 </html>
