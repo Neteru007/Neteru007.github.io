@@ -24,6 +24,11 @@ export const routes: Routes = [
     loadComponent: () => import('./features/planetary-calendar/planetary-calendar.component'),
   },
   {
+    path: 'human-design/intro',
+    title: 'Що таке дизайн людини — magic_gallery',
+    loadComponent: () => import('./features/human-design/intro/intro.component'),
+  },
+  {
     path: 'human-design',
     title: 'Дизайн людини — magic_gallery',
     loadComponent: () => import('./features/human-design/human-design.component'),
