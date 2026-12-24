@@ -29,7 +29,7 @@ await writeFile(path.join(outputRoot, '404.html'), index);
 await rm(path.join(outputRoot, 'catalogues/index.html'), { force: true });
 for (const entry of await readdir(outputRoot)) {
   // Search Console verification files must survive every deployment.
-  if (entry.endsWith('.html') && entry !== 'index.html' && !/^google[a-f0-9]+\.html$/.test(entry)) {
+  if (entry.endsWith('.html') && entry !== 'index.html' && entry !== '404.html' && !/^google[a-f0-9]+\.html$/.test(entry)) {
     await rm(path.join(outputRoot, entry));
   }
 }

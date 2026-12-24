@@ -15,7 +15,9 @@ async function htmlFiles(dir) {
   return result;
 }
 assert.deepEqual(
-  (await htmlFiles(root)).filter((file) => !/^google[a-f0-9]+\.html$/.test(file)).sort(),
+  (await htmlFiles(root))
+    .filter((file) => file !== '404.html' && !/^google[a-f0-9]+\.html$/.test(file))
+    .sort(),
   [
     'index.html',
     ...pages.map((page) => page.slug + '/index.html'),
@@ -25,6 +27,8 @@ assert.deepEqual(
 );
 const html = await readFile(path.join(root, 'index.html'), 'utf8');
 assert(html.includes('<mg-root>'));
+// GitHub Pages serves 404.html for direct application URLs.
+assert.equal(await readFile(path.join(root, '404.html'), 'utf8'), html, '404.html must match index.html');
 assert(!/<script>/.test(html));
 for (const m of html.matchAll(/(?:src|href)="(\/catalogues\/[^"?#]+)"/g))
   await readFile(path.join(root, m[1]));
@@ -39,6 +43,7 @@ console.log('Application entry, generated SEO guides and compiled dependencies p
 // Check the actual generated output, including crawler-visible content and local links.
 const canonicals = new Set();
 for (const file of await htmlFiles(root)) {
+  if (file === '404.html') continue;
   const source = await readFile(path.join(root, file), 'utf8');
   if (/^google[a-f0-9]+\.html$/.test(file)) {
     assert.equal(source.trim(), 'google-site-verification: ' + file);
