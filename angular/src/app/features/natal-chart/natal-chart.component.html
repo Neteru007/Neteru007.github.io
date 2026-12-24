@@ -7,10 +7,7 @@
     методом прогнозування.
   </p>
   <form (ngSubmit)="submit()" class="natal-form">
-    <mat-form-field appearance="outline">
-      <mat-label>Дата народження</mat-label>
-      <input matInput type="date" name="date" [(ngModel)]="input.date" required />
-    </mat-form-field>
+    <mg-date-field label="Дата народження" [(value)]="input.date" [max]="today" />
     <mat-form-field appearance="outline">
       <mat-label>Точний місцевий час</mat-label>
       <input matInput type="time" name="time" [(ngModel)]="input.time" required />

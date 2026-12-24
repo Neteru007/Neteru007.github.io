@@ -21,7 +21,7 @@ a {
   color: inherit;
   text-decoration: none;
 }
-button:not([matButton]):not([matIconButton]) {
+button:not([matButton]):not([matIconButton]):not([class*='mat-']) {
   font: inherit;
   color: inherit;
 }
@@ -33,7 +33,7 @@ select:not([matNativeControl]) {
   font: inherit;
   color: inherit;
 }
-button:not([matButton]):not([matIconButton]) {
+button:not([matButton]):not([matIconButton]):not([class*='mat-']) {
   cursor: pointer;
 }
 a:focus-visible {
@@ -80,7 +80,7 @@ h2 {
   font-size: 33px;
   margin: 20px 0;
 }
-button:not([matButton]):not([matIconButton]) {
+button:not([matButton]):not([matIconButton]):not([class*='mat-']) {
   background: transparent;
   border: 1px solid var(--red);
   padding: 10px 17px;
@@ -94,7 +94,7 @@ textarea {
   font: inherit;
   color: inherit;
 }
-button:not([matButton]):not([matIconButton]):disabled {
+button:not([matButton]):not([matIconButton]):not([class*='mat-']):disabled {
   cursor: wait;
   opacity: 0.6;
 }

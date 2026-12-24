@@ -6,9 +6,12 @@ import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { BirthInput, Chart } from './domain/models';
 import ReportComponent from './report/report.component';
+import DateFieldComponent from '../../shared/date-field/date-field.component';
+
 @Component({
   selector: 'mg-human-design',
   imports: [
+    DateFieldComponent,
     MatButtonModule,
     MatFormFieldModule,
     MatInputModule,

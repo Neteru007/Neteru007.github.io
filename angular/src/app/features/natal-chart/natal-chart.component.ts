@@ -17,10 +17,13 @@ import { Aspect, Chart, calculate, isTimeZone } from './natal-engine';
 import { BODY_SYMBOLS, SIGNS, degreeText, signOf } from './symbols';
 import NatalWheelComponent from './wheel/wheel.component';
 
+import DateFieldComponent from '../../shared/date-field/date-field.component';
+
 @Component({
   selector: 'mg-natal-chart',
   standalone: true,
   imports: [
+    DateFieldComponent,
     FormsModule,
     MatAutocompleteModule,
     MatButtonModule,
@@ -42,6 +45,7 @@ export default class NatalChartComponent {
     latitude: presetCities[0].lat as number | null,
     longitude: presetCities[0].lon as number | null,
   };
+  readonly today = new Date().toLocaleDateString('sv');
   readonly zones = Intl.supportedValuesOf('timeZone');
   readonly cityText = signal(presetCities[0].name);
   readonly cityOptions = signal<CityOption[]>([]);
