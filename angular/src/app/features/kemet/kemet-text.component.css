@@ -55,3 +55,24 @@ h2 {
   flex-wrap: wrap;
   gap: 8px;
 }
+.search {
+  width: 100%;
+  margin-top: 24px;
+}
+.texts {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.texts li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.texts a {
+  display: block;
+  line-height: 1.5;
+}
+.texts span {
+  font-size: 0.85rem;
+  color: var(--muted);
+}

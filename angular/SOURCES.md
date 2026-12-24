@@ -95,5 +95,5 @@ Hieroglyph font: Noto Sans Egyptian Hieroglyphs, SIL Open Font License 1.1 (`pub
 
 ## Kemet texts in the library
 
-The hieroglyph lines and transliterations in `src/app/features/kemet/kemet.data.ts` are taken sentence by sentence from the AED-TEI corpus (https://github.com/simondschweitzer/aed-tei, Thesaurus Linguae Aegyptiae, CC BY-SA 4.0); each text there names its source file and edition author. Signs missing from the corpus are shown as "…", none are reconstructed. The Ukrainian translations were made by Claude from the German translations of the corpus and are shared under the same licence. These are ancient texts, not the lyrics or recordings of the modern Omnisutra project.
+The hieroglyph lines and transliterations in `src/app/features/kemet/kemet.data.ts` and `public/kemet/` are taken sentence by sentence from the AED-TEI corpus (https://github.com/simondschweitzer/aed-tei, Thesaurus Linguae Aegyptiae, CC BY-SA 4.0); each text there names its source file and edition author. Signs missing from the corpus are shown as "…", none are reconstructed. The Ukrainian translations were made by Claude from the German translations of the corpus and are shared under the same licence. These are ancient texts, not the lyrics or recordings of the modern Omnisutra project.
 

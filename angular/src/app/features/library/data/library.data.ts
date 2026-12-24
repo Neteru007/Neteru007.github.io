@@ -1,4 +1,5 @@
 import { kemetCards } from '../../kemet/kemet.cards';
+import { kemetArchiveCount } from '../../kemet/kemet.count';
 
 export interface LibraryCard {
   category: string;
@@ -42,6 +43,15 @@ export const libraryCards: readonly LibraryCard[] = [
     alt: 'Латунний компас, кристал і зелений записник',
     meta: 'ТРАДИЦІЇ · 7 ХВ ЧИТАННЯ',
     slug: 'sources',
+  },
+  {
+    category: 'kemet',
+    title: 'Усі гімни та молитви',
+    description: `Ще ${kemetArchiveCount} давніх текстів з українським перекладом і пошуком.`,
+    glyph: '𓊹𓊹𓊹',
+    link: '/kemet',
+    meta: 'КЕМЕТ ОМНІСУТРИ · УСІ ТЕКСТИ',
+    slug: 'kemet-all',
   },
   ...kemetCards.map((card) => ({
     category: 'kemet',

@@ -1,0 +1,37 @@
+<div class="page">
+  <a routerLink="/" fragment="library" class="back-link">← До бібліотеки</a>
+  <p class="eyebrow">Кемет омнісутри</p>
+  <h1>Гімни та молитви</h1>
+
+  <h2>Вибране за божествами</h2>
+  <div class="others">
+    @for (card of featured; track card.slug) {
+      <a matButton="outlined" [routerLink]="['/kemet', card.slug]">{{ card.deity }}</a>
+    }
+  </div>
+
+  <mat-form-field appearance="outline" subscriptSizing="dynamic" class="search">
+    <mat-label>Пошук серед текстів</mat-label>
+    <input matInput #search type="search" [value]="query()" (input)="query.set(search.value)" />
+  </mat-form-field>
+
+  @if (index.error()) {
+    <p role="alert">Не вдалося завантажити список. Оновіть сторінку.</p>
+  } @else if (index.isLoading()) {
+    <p role="status">Завантажую тексти…</p>
+  } @else {
+    @for (group of groups(); track group.name) {
+      <h2>{{ group.name }} ({{ group.texts.length }})</h2>
+      <ul class="texts">
+        @for (item of group.texts; track item.slug) {
+          <li>
+            <a [routerLink]="['/kemet', item.slug]">{{ item.title }}</a>
+            <span>{{ item.first }}… · рядків: {{ item.lines }}</span>
+          </li>
+        }
+      </ul>
+    } @empty {
+      <p role="status">Нічого не знайдено.</p>
+    }
+  }
+</div>

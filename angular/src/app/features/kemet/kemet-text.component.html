@@ -2,9 +2,11 @@
   <a routerLink="/" fragment="library" class="back-link">← До бібліотеки</a>
   @if (text(); as item) {
     <article>
-      <p class="eyebrow">Кемет омнісутри · {{ item.deity }}</p>
+      <p class="eyebrow">Кемет омнісутри · {{ label() }}</p>
       <h1>{{ item.title }}</h1>
-      <p class="about">{{ item.about }}</p>
+      @if (item.about) {
+        <p class="about">{{ item.about }}</p>
+      }
 
       @if (hasSigns()) {
         <button
@@ -28,7 +30,7 @@
             @if (line.egy) {
               <p class="egy hiero">{{ line.egy }}</p>
             }
-            @if (!hasSigns() || showTranslit()) {
+            @if (!line.egy || showTranslit()) {
               <p class="translit">{{ line.translit }}</p>
             }
             <p class="uk">{{ line.uk }}</p>
@@ -58,8 +60,9 @@
     </article>
 
     <nav aria-label="Інші тексти">
-      <h2>Інші божества</h2>
+      <h2>Інші тексти</h2>
       <div class="others">
+        <a matButton="filled" routerLink="/kemet">Усі гімни та молитви</a>
         @for (other of all; track other.slug) {
           @if (other.slug !== item.slug) {
             <a matButton="outlined" [routerLink]="['/kemet', other.slug]">{{ other.deity }}</a>
@@ -67,6 +70,8 @@
         }
       </div>
     </nav>
+  } @else if (loading()) {
+    <p role="status">Завантажую текст…</p>
   } @else {
     <h1>Текст не знайдено</h1>
   }
