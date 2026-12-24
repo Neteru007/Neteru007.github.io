@@ -92,3 +92,8 @@ The revision distinguishes undefined centers with activations from completely op
 Spellings, transliterations and lemma ids in `src/app/features/translator/data/egyptian.ts` come from the AED – Ancient Egyptian Dictionary data set (https://github.com/simondschweitzer/aed-tei), based on the Thesaurus Linguae Aegyptiae, licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Each entry takes a spelling attested in the corpus for that lemma, usually the most frequent complete one; where that was only a determinative, a fuller attested spelling was chosen. The selection of words and their Ukrainian forms are our own, and the data file is shared under the same licence.
 
 Hieroglyph font: Noto Sans Egyptian Hieroglyphs, SIL Open Font License 1.1 (`public/fonts/NotoSansEgyptianHieroglyphs-OFL.txt`).
+
+## Kemet texts in the library
+
+The hieroglyph lines and transliterations in `src/app/features/kemet/kemet.data.ts` are taken sentence by sentence from the AED-TEI corpus (https://github.com/simondschweitzer/aed-tei, Thesaurus Linguae Aegyptiae, CC BY-SA 4.0); each text there names its source file and edition author. Signs missing from the corpus are shown as "…", none are reconstructed. The Ukrainian translations were made by Claude from the German translations of the corpus and are shared under the same licence. These are ancient texts, not the lyrics or recordings of the modern Omnisutra project.
+

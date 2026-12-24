@@ -20,6 +20,7 @@ export class LibraryComponent {
     ['practice', 'Практика'],
     ['symbols', 'Символи'],
     ['tradition', 'Традиції'],
+    ['kemet', 'Кемет омнісутри'],
   ];
   readonly cards = computed(() => {
     const q = this.query().trim().toLocaleLowerCase('uk');

@@ -1,9 +1,15 @@
+import { kemetCards } from '../../kemet/kemet.cards';
+
 export interface LibraryCard {
   category: string;
   title: string;
   description: string;
-  image: string;
-  alt: string;
+  image?: string;
+  alt?: string;
+  /** Shown in place of the picture when there is no image. */
+  glyph?: string;
+  /** Overrides the default link to /articles/:slug. */
+  link?: string;
   meta: string;
   slug: string;
 }
@@ -37,4 +43,13 @@ export const libraryCards: readonly LibraryCard[] = [
     meta: 'ТРАДИЦІЇ · 7 ХВ ЧИТАННЯ',
     slug: 'sources',
   },
+  ...kemetCards.map((card) => ({
+    category: 'kemet',
+    title: card.title,
+    description: card.hasSigns ? card.about : `${card.about} Лише транслітерація, без ієрогліфів.`,
+    glyph: card.glyph,
+    link: `/kemet/${card.slug}`,
+    meta: `КЕМЕТ ОМНІСУТРИ · ${card.deity.toLocaleUpperCase('uk')}`,
+    slug: card.slug,
+  })),
 ];

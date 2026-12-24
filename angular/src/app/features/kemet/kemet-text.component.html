@@ -1,0 +1,73 @@
+<div class="page">
+  <a routerLink="/" fragment="library" class="back-link">← До бібліотеки</a>
+  @if (text(); as item) {
+    <article>
+      <p class="eyebrow">Кемет омнісутри · {{ item.deity }}</p>
+      <h1>{{ item.title }}</h1>
+      <p class="about">{{ item.about }}</p>
+
+      @if (hasSigns()) {
+        <button
+          matButton="outlined"
+          type="button"
+          [attr.aria-pressed]="showTranslit()"
+          (click)="showTranslit.set(!showTranslit())"
+        >
+          {{ showTranslit() ? 'Сховати транслітерацію' : 'Показати транслітерацію' }}
+        </button>
+      } @else {
+        <p class="notice">
+          Для цього тексту в науковому корпусі немає ієрогліфів, тому давньоєгипетські рядки подано
+          транслітерацією (латинськими вченими знаками).
+        </p>
+      }
+
+      <ol class="verses">
+        @for (line of item.lines; track $index) {
+          <li>
+            @if (line.egy) {
+              <p class="egy hiero">{{ line.egy }}</p>
+            }
+            @if (!hasSigns() || showTranslit()) {
+              <p class="translit">{{ line.translit }}</p>
+            }
+            <p class="uk">{{ line.uk }}</p>
+          </li>
+        }
+      </ol>
+
+      <section class="source">
+        <h2>Звідки текст</h2>
+        <p>{{ item.source }}. Наукова обробка: {{ item.edition }}.</p>
+        <p>
+          <a [href]="item.url" target="_blank" rel="noopener">Відкрити джерело ↗</a>
+        </p>
+        <p>
+          Корпус AED / Thesaurus Linguae Aegyptiae, ліцензія
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"
+            >CC BY-SA 4.0</a
+          >. Український переклад зроблено з німецького перекладу корпусу помічником Claude; це не
+          академічне видання, ліцензія та сама.
+        </p>
+        <p>
+          Це давній текст, а не слова чи запис сучасного проєкту Omnisutra. Знаки показано в рядок
+          зліва направо; на пам’ятці їхнє розташування інше. Три крапки означають місця, яких немає
+          в оригіналі або в корпусі.
+        </p>
+      </section>
+    </article>
+
+    <nav aria-label="Інші тексти">
+      <h2>Інші божества</h2>
+      <div class="others">
+        @for (other of all; track other.slug) {
+          @if (other.slug !== item.slug) {
+            <a matButton="outlined" [routerLink]="['/kemet', other.slug]">{{ other.deity }}</a>
+          }
+        }
+      </div>
+    </nav>
+  } @else {
+    <h1>Текст не знайдено</h1>
+  }
+</div>

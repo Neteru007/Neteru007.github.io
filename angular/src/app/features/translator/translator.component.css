@@ -1,8 +1,3 @@
-@font-face {
-  font-family: 'Noto Sans Egyptian Hieroglyphs';
-  src: url('/catalogues/fonts/NotoSansEgyptianHieroglyphs-Regular.woff2') format('woff2');
-  font-display: swap;
-}
 .translator {
   max-width: 720px;
   margin: 2rem auto;

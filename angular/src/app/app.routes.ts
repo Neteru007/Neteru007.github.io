@@ -7,6 +7,7 @@ export const routes: Routes = [
     loadComponent: () => import('./features/home/home.component'),
   },
   { path: 'articles/:slug', loadComponent: () => import('./features/articles/article.component') },
+  { path: 'kemet/:slug', loadComponent: () => import('./features/kemet/kemet-text.component') },
   {
     path: 'divination',
     loadComponent: () => import('./features/divination/divination.component'),

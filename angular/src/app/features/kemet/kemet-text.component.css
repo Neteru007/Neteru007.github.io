@@ -1,0 +1,57 @@
+:host {
+  display: block;
+}
+.page {
+  max-width: 720px;
+  margin: 2rem auto;
+  padding: 0 16px;
+  text-align: left;
+}
+h1 {
+  font-size: clamp(1.6rem, 6vw, 2.4rem);
+}
+h2 {
+  font-size: 1.1rem;
+  margin-top: 32px;
+}
+.about,
+.notice,
+.source {
+  color: var(--muted);
+}
+.verses {
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+.verses li {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.verses p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.egy {
+  font-family: 'Noto Sans Egyptian Hieroglyphs', sans-serif;
+  font-size: 2rem;
+  line-height: 1.6;
+}
+.translit {
+  font-style: italic;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.verses .uk {
+  margin-top: 6px;
+  line-height: 1.7;
+}
+.source {
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+.others {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
