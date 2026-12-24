@@ -93,6 +93,10 @@ Spellings, transliterations and lemma ids in `src/app/features/translator/data/e
 
 Hieroglyph font: Noto Sans Egyptian Hieroglyphs, SIL Open Font License 1.1 (`public/fonts/NotoSansEgyptianHieroglyphs-OFL.txt`).
 
+## Direction and review
+
+The site owner, Omnis 3 (GitHub Neteru007), directs the work, reviews it and corrects mistakes; the code and translations are written with Claude. Corrections from her review include the spellings of netjer and netjeru in the translator, and the title (litany of Sekhmet-Bastet) and the original hieroglyphs of its first line, which she found on thesaurus-linguae-aegyptiae.de.
+
 ## Kemet texts in the library
 
 The hieroglyph lines and transliterations in `src/app/features/kemet/kemet.data.ts` and `public/kemet/` are taken sentence by sentence from the AED-TEI corpus (https://github.com/simondschweitzer/aed-tei, Thesaurus Linguae Aegyptiae, CC BY-SA 4.0); each text there names its source file and edition author. Signs missing from the corpus are shown as "…". Exception: texts for which the corpus has no hieroglyphs at all (marked `reconstructed` in the data and labelled so on the page) are written word by word with the most frequent spelling attested elsewhere in the corpus for the same lemma and form (or, failing that, the same lemma); words without an attestation stay in transliteration. The first line of the Sekhmet-Bastet litany is the original spelling from thesaurus-linguae-aegyptiae.de (sentence IBUBd7UZr0eynEuTnXBSeeqeMlI), supplied by the site owner. The Ukrainian translations were made by Claude from the German translations of the corpus and are shared under the same licence. These are ancient texts, not the lyrics or recordings of the modern Omnisutra project.
