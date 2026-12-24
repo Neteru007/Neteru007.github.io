@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { calculate, Chart } from './natal-engine';
+import { calculate, Chart, isTimeZone } from './natal-engine';
 import { fetchAstroContent } from './astroapi-content';
 @Component({
  selector:'mg-natal-chart',standalone:true,imports:[FormsModule],
@@ -22,7 +22,7 @@ export default class NatalChartComponent {
   this.error.set('');this.chart.set(null);
   const {date,time,timezone,latitude,longitude}=this.input;
   if(latitude===null||longitude===null||!Number.isFinite(latitude)||!Number.isFinite(longitude)||Math.abs(latitude)>90||Math.abs(longitude)>180){this.error.set('Перевірте координати.');return;}
-  if(!this.zones.includes(timezone)&&timezone!=='UTC'){this.error.set('Некоректний часовий пояс.');return;}
+  if(!isTimeZone(timezone)){this.error.set('Некоректний часовий пояс.');return;}
   this.busy.set(true);
   try{this.chart.set(await calculate({date,time,timezone,latitude,longitude}));}
   catch(e){this.error.set(e instanceof Error?e.message:'Помилка обчислення.');}
