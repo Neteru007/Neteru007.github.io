@@ -16,26 +16,60 @@
   font-size: 40px;
   margin: 10px 0;
 }
-.chart-summary {
+.summary {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 40px;
-  margin: 30px 0;
-  padding: 25px;
-  background: var(--panel);
-  border: 1px solid var(--line);
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+  margin: 24px 0 12px;
+}
+.summary div {
+  border-radius: 12px;
+  padding: 10px 14px;
+  background: var(--mat-sys-surface-container);
 }
 dt {
-  font-size: 11px;
-  letter-spacing: 1px;
+  font-size: 12px;
   color: var(--muted);
-  text-transform: uppercase;
 }
 dd {
-  font-family: Georgia, serif;
-  font-size: 22px;
-  margin: 2px 0 18px;
+  font-size: 17px;
+  font-weight: 500;
+  margin: 2px 0 0;
+  line-height: 1.35;
+}
+.chart-card {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 16px 12px;
+}
+.tabs {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 0;
+  margin-top: 16px;
+  background: var(--mat-sys-surface);
+}
+.tabs button {
+  border: 1px solid var(--mat-sys-outline-variant);
+  border-radius: 99px;
+  padding: 8px 14px;
+  background: transparent;
+  color: inherit;
+  font-size: 14px;
+}
+.tabs button.selected {
+  background: var(--mat-sys-primary);
+  border-color: var(--mat-sys-primary);
+  color: var(--mat-sys-on-primary);
+}
+@media screen {
+  section.off {
+    display: none;
+  }
 }
 section {
   border-top: 1px solid var(--line);
@@ -52,6 +86,7 @@ section h2 {
 }
 .center-card {
   border: 1px solid var(--line);
+  border-radius: 12px;
   padding: 18px;
 }
 .center-card p {
@@ -103,11 +138,6 @@ thead {
   background: var(--panel);
 }
 @media (max-width: 750px) {
-  .chart-summary {
-    grid-template-columns: 1fr;
-    padding: 16px;
-    gap: 10px;
-  }
   .center-grid {
     grid-template-columns: 1fr 1fr;
   }
@@ -144,19 +174,11 @@ thead {
   .report-heading {
     display: block;
   }
-  .chart-summary {
-    grid-template-columns: 1fr 1fr;
-    gap: 10mm;
-    padding: 4mm;
+  .summary {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .chart-card {
     break-inside: avoid;
-    background: white;
-  }
-  dd {
-    font-size: 14pt;
-    margin-bottom: 3mm;
-  }
-  dt {
-    font-size: 8pt;
   }
   section {
     margin-top: 7mm;

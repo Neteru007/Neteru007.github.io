@@ -1,5 +1,7 @@
 :host {
   display: block;
+  --ink-p: var(--mat-sys-on-surface);
+  --ink-d: light-dark(#c62828, #ff6f66);
 }
 figure {
   margin: 0;
@@ -7,59 +9,147 @@ figure {
 svg {
   display: block;
   width: 100%;
-  max-width: 400px;
+  max-width: 440px;
   margin: auto;
-  overflow: visible;
 }
 path {
   fill: none;
-  stroke-width: 6;
-  stroke-linecap: round;
+  stroke-width: 7;
 }
-.inactive {
-  stroke: var(--mat-sys-outline-variant);
+.track {
+  stroke: var(--mat-sys-surface-container-highest);
 }
-.personality {
-  stroke: var(--mat-sys-on-surface);
+.personality .active,
+.both .active {
+  stroke: var(--ink-p);
 }
-.design {
-  stroke: var(--mat-sys-error);
+.design .active {
+  stroke: var(--ink-d);
 }
-.both {
-  stroke: var(--mat-sys-primary);
+.stripe {
+  stroke: var(--ink-d);
+  stroke-dasharray: 5 5;
 }
 polygon {
   fill: var(--mat-sys-surface);
   stroke: var(--mat-sys-outline);
   stroke-width: 1.5;
-}
-.defined {
-  fill: var(--mat-sys-primary-container);
-}
-text {
-  font:
-    9px Arial,
-    sans-serif;
-  fill: var(--mat-sys-on-surface);
-  text-anchor: middle;
-  paint-order: stroke;
-  stroke: var(--mat-sys-surface);
-  stroke-width: 2;
   stroke-linejoin: round;
 }
+polygon.defined[data-center='head'],
+polygon.defined[data-center='g'] {
+  fill: light-dark(#f7d65a, #8a7414);
+}
+polygon.defined[data-center='ajna'] {
+  fill: light-dark(#9fd08a, #3f6b33);
+}
+polygon.defined[data-center='sacral'],
+polygon.defined[data-center='ego'] {
+  fill: light-dark(#ee8a7c, #8c3b32);
+}
+polygon.defined[data-center='throat'],
+polygon.defined[data-center='spleen'],
+polygon.defined[data-center='solar'],
+polygon.defined[data-center='root'] {
+  fill: light-dark(#d3ac83, #75553a);
+}
+.gate circle {
+  fill: var(--mat-sys-surface);
+  stroke: var(--mat-sys-outline-variant);
+}
+.gate text {
+  font:
+    9.5px Roboto,
+    system-ui,
+    sans-serif;
+  fill: var(--mat-sys-on-surface-variant);
+  text-anchor: middle;
+}
+.gate.personality circle,
+.gate.both circle {
+  fill: var(--ink-p);
+  stroke: var(--ink-p);
+}
+.gate.both circle {
+  stroke: var(--ink-d);
+  stroke-width: 2.5;
+}
+.gate.design circle {
+  fill: var(--ink-d);
+  stroke: var(--ink-d);
+}
+.gate.personality text,
+.gate.design text,
+.gate.both text {
+  fill: var(--mat-sys-surface);
+  font-weight: 700;
+}
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  max-width: 440px;
+  margin: 16px auto 0;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  align-self: start;
+}
+caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: 700;
+  padding: 0 0 6px;
+  color: var(--ink-p);
+}
+.design caption,
+.design td {
+  color: var(--ink-d);
+}
+th,
+td {
+  padding: 4px 0;
+  border-bottom: 1px solid var(--mat-sys-outline-variant);
+  font-weight: 400;
+  text-align: left;
+}
+td {
+  text-align: right;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
 figcaption {
-  font-size: 11px;
-  line-height: 1.8;
-  max-width: 380px;
-  margin: 12px auto;
-  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 14px;
+  font-size: 12px;
+  margin-top: 14px;
+  color: var(--mat-sys-on-surface-variant);
+}
+.key::before {
+  content: '';
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 5px;
+  background: var(--ink-p);
+}
+.key.design::before {
+  background: var(--ink-d);
+}
+.key.both::before {
+  background: linear-gradient(90deg, var(--ink-p) 50%, var(--ink-d) 50%);
 }
 @media print {
   figure {
     break-inside: avoid;
   }
   svg {
-    max-height: 125mm;
+    max-height: 120mm;
   }
   * {
     print-color-adjust: exact;

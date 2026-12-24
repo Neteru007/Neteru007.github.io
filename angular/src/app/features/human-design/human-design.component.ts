@@ -34,6 +34,10 @@ export default class HumanDesignComponent {
       const { calculate } = await import('./domain/calculate');
       this.chart.set(calculate(birth));
       this.stale.set(JSON.stringify(birth) !== JSON.stringify(this.input));
+      // Bring the result into view: on a phone it appears far below the form.
+      setTimeout(() =>
+        document.querySelector('mg-design-report')?.scrollIntoView({ behavior: 'smooth' }),
+      );
     } catch (e) {
       this.error.set(
         e instanceof Error
