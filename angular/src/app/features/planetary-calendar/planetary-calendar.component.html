@@ -1,0 +1,225 @@
+<mg-calendar-theme />
+<div class="calendar">
+  <header class="title">
+    <h1>Планетарні години</h1>
+    <button matButton="outlined" type="button" (click)="toggleDark()">
+      {{ dark() ? 'Світла тема' : 'Темна тема' }}
+    </button>
+  </header>
+
+  <div class="controls">
+    <mat-form-field appearance="outline">
+      <mat-label>Місто</mat-label>
+      <input
+        matInput
+        autocomplete="off"
+        [value]="cityText()"
+        [matAutocomplete]="cityList"
+        (input)="typeCity($any($event.target).value)"
+        (focus)="$any($event.target).select()"
+        (blur)="leaveCity()"
+      />
+      <mat-autocomplete
+        #cityList="matAutocomplete"
+        autoActiveFirstOption
+        (optionSelected)="pickCity($event.option.value)"
+      >
+        @for (city of cityOptions(); track city.lat + ',' + city.lon) {
+          <mat-option [value]="city">{{ city.label }}</mat-option>
+        }
+      </mat-autocomplete>
+    </mat-form-field>
+    <mat-form-field appearance="outline">
+      <mat-label>Дата й час</mat-label>
+      <input
+        matInput
+        type="datetime-local"
+        [value]="inputValue()"
+        (change)="setMoment($any($event.target).value)"
+      />
+    </mat-form-field>
+    <button [matButton]="chosen() ? 'filled' : 'tonal'" type="button" (click)="showNow()">
+      Зараз
+    </button>
+  </div>
+  @if (cityError()) {
+    <p role="alert" class="error">{{ cityError() }}</p>
+  }
+
+  <mat-card appearance="filled" class="hero">
+    <mat-card-content>
+      <p class="label">
+        {{ location().name }} · {{ chosen() ? dateTime(at()) : 'зараз ' + time(at()) }}
+      </p>
+      @if (current(); as hour) {
+        <p class="ruler">
+          <span class="glyph" [attr.data-planet]="hour.ruler">{{ planet(hour.ruler).symbol }}</span>
+          <span>
+            <span class="label">Година планети</span>
+            <strong>{{ planet(hour.ruler).label }}</strong>
+          </span>
+        </p>
+        <mat-progress-bar
+          mode="determinate"
+          [value]="progress()"
+          aria-label="Скільки минуло від планетарної години"
+        />
+        <p class="range">
+          <span>{{ time(hour.start) }} – {{ time(hour.end) }}</span>
+          <span>ще {{ minutesLeft() }} хв</span>
+        </p>
+      } @else {
+        <p role="status">
+          Тут Сонце в цей день не сходить або не заходить, тому планетарні години не визначаються.
+        </p>
+      }
+    </mat-card-content>
+  </mat-card>
+
+  <dl class="facts">
+    @if (day(); as d) {
+      <div>
+        <dt>День планети</dt>
+        <dd>{{ planet(d.ruler).symbol }} {{ planet(d.ruler).label }}</dd>
+      </div>
+      <div>
+        <dt>Схід / захід</dt>
+        <dd>{{ time(d.sunrise) }} / {{ time(d.sunset) }}</dd>
+      </div>
+    }
+    <div>
+      <dt>Місяць</dt>
+      <dd>{{ moon().emoji }} {{ moon().name }}</dd>
+    </div>
+    <div>
+      <dt>Сонце</dt>
+      <dd>{{ signs[positions()[0].sign].symbol }} {{ signs[positions()[0].sign].label }}</dd>
+    </div>
+  </dl>
+
+  <mat-tab-group
+    [selectedIndex]="tab()"
+    (selectedIndexChange)="tab.set($event)"
+    mat-stretch-tabs="false"
+    mat-align-tabs="start"
+    animationDuration="150ms"
+  >
+    <mat-tab label="Години">
+      <div class="columns">
+        @for (group of groups(); track group.title) {
+          @if (group.hours.length) {
+            <section>
+              <h2>{{ group.title }}</h2>
+              <ol>
+                @for (hour of group.hours; track hour.index) {
+                  <li
+                    class="hour"
+                    [class.current]="current()?.index === hour.index"
+                    [attr.aria-current]="current()?.index === hour.index ? 'time' : null"
+                  >
+                    <span class="number">{{ hour.index }}</span>
+                    <span class="glyph" [attr.data-planet]="hour.ruler">{{
+                      planet(hour.ruler).symbol
+                    }}</span>
+                    <span class="name">{{ planet(hour.ruler).label }}</span>
+                    <span class="when">{{ time(hour.start) }} – {{ time(hour.end) }}</span>
+                  </li>
+                }
+              </ol>
+            </section>
+          }
+        }
+      </div>
+    </mat-tab>
+
+    <mat-tab label="Планети">
+      @if (focus(); as p) {
+        <p class="focus">
+          {{ p.symbol }} {{ p.label }} у {{ signs[p.sign].symbol }} {{ signs[p.sign].label }} ·
+          {{ degreeText(p.degree) }} · {{ p.retro ? 'ретроградний рух' : 'прямий рух' }}
+        </p>
+      }
+      <div class="columns">
+        <section>
+          <h2>Положення</h2>
+          <ul>
+            @for (p of positions(); track p.id) {
+              <li>
+                <button
+                  type="button"
+                  class="row"
+                  [class.current]="focused() === p.id"
+                  [attr.aria-pressed]="focused() === p.id"
+                  (click)="focused.set(p.id)"
+                >
+                  <span class="glyph" [attr.data-planet]="p.id">{{ p.symbol }}</span>
+                  <span class="name">{{ p.label }} {{ p.retro ? '℞' : '' }}</span>
+                  <span class="when"
+                    >{{ signs[p.sign].symbol }} {{ signs[p.sign].label }}
+                    {{ degreeText(p.degree) }}</span
+                  >
+                </button>
+              </li>
+            }
+          </ul>
+        </section>
+        <section>
+          <h2>Аспекти</h2>
+          <p class="label">Орбіс ±6°, для секстиля ±4°.</p>
+          <ul>
+            @for (x of aspects(); track x.a.id + x.b.id) {
+              <li class="hour">
+                <span class="glyph">{{ x.symbol }}</span>
+                <span class="name">{{ x.a.label }} · {{ x.label }} · {{ x.b.label }}</span>
+                <span class="when">{{ x.orb.toFixed(2) }}°</span>
+              </li>
+            } @empty {
+              <li>Немає основних аспектів.</li>
+            }
+          </ul>
+        </section>
+      </div>
+    </mat-tab>
+
+    <mat-tab label="Місяць">
+      <mat-card appearance="outlined" class="moon">
+        <mat-card-content>
+          <span class="emoji" aria-hidden="true">{{ moon().emoji }}</span>
+          <h2>{{ moon().name }}</h2>
+          <dl>
+            <dt>Освітленість</dt>
+            <dd>{{ moon().lit }}</dd>
+            <dt>Вік</dt>
+            <dd>{{ moon().age }}</dd>
+            <dt>Рух</dt>
+            <dd>{{ moon().waxing ? 'зростає' : 'спадає' }}</dd>
+            <dt>Наступна повня</dt>
+            <dd>{{ dateTime(moon().nextFull) }}</dd>
+            <dt>Наступний молодик</dt>
+            <dd>{{ dateTime(moon().nextNew) }}</dd>
+          </dl>
+          <mat-form-field appearance="outline">
+            <mat-label>Фаза на дату</mat-label>
+            <input
+              matInput
+              type="date"
+              [value]="dateValue()"
+              (change)="setDay($any($event.target).value)"
+            />
+          </mat-form-field>
+        </mat-card-content>
+      </mat-card>
+    </mat-tab>
+
+    <mat-tab label="Пошук">
+      <ng-template matTabContent>
+        <mg-calendar-search [tz]="location().tz" (openMoment)="open($event)" />
+      </ng-template>
+    </mat-tab>
+  </mat-tab-group>
+
+  <p class="label note">
+    Тропічний зодіак, геоцентричні положення. Астрономічні розрахунки: Astronomy Engine і SunCalc.
+    Астрологічні трактування є езотеричною традицією, а не науково підтвердженими впливами.
+  </p>
+</div>

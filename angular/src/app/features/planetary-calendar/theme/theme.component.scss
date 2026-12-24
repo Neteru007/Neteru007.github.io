@@ -1,0 +1,32 @@
+@use '@angular/material' as mat;
+
+// Standard Angular Material 3 theme, applied to the whole page while the calendar is open.
+html.theme-calendar {
+  color-scheme: light dark;
+  @include mat.theme(
+    (
+      color: (
+        primary: mat.$azure-palette,
+        tertiary: mat.$blue-palette,
+        theme-type: color-scheme,
+      ),
+      typography: Roboto,
+    )
+  );
+}
+html.theme-calendar-light {
+  color-scheme: light;
+}
+html.theme-calendar-dark {
+  color-scheme: dark;
+}
+html.theme-calendar body {
+  font-family: Roboto, system-ui, sans-serif;
+}
+
+// Keep all four tabs visible on a phone, without scroll arrows.
+html.theme-calendar .mat-mdc-tab-header .mat-mdc-tab {
+  flex: 1 0 auto;
+  min-width: 0;
+  padding: 0 8px;
+}
