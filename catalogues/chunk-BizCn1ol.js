@@ -1,1 +1,0 @@
-var o=[{path:``,pathMatch:`full`,loadComponent:()=>import(`./chunk-wbmgMbW5.js`)},{path:`:id`,loadComponent:()=>import(`./chunk-CY6kj-De.js`)}];export{o as forumRoutes};
