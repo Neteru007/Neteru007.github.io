@@ -34,6 +34,11 @@ export const routes: Routes = [
     loadComponent: () => import('./features/human-design/human-design.component'),
   },
   {
+    path: 'translator',
+    title: 'Перекладач давньоєгипетською — magic_gallery',
+    loadComponent: () => import('./features/translator/translator.component'),
+  },
+  {
     path: 'forum',
     title: 'Форум — magic_gallery',
     loadComponent: () => import('./features/forum/forum.component'),

@@ -1,0 +1,106 @@
+<section class="translator">
+  <p class="eyebrow">Перекладач</p>
+  <h1>Українська → давньоєгипетська</h1>
+  <p>Напишіть слово, ім’я чи коротку фразу — і побачите їх ієрогліфами.</p>
+
+  <mat-form-field appearance="outline" class="input">
+    <mat-label>Текст українською</mat-label>
+    <textarea
+      matInput
+      rows="3"
+      maxlength="300"
+      [value]="text()"
+      (input)="set($any($event.target).value)"
+    ></textarea>
+  </mat-form-field>
+  <div class="actions">
+    @for (example of examples; track example) {
+      <button matButton="outlined" type="button" (click)="set(example)">{{ example }}</button>
+    }
+  </div>
+
+  @if (pieces().length) {
+    <div class="result" aria-live="polite">
+      @if (line()) {
+        <p class="hiero line">{{ line() }}</p>
+        <div class="actions">
+          <button matButton="filled" type="button" (click)="copy()">
+            {{ copied() ? 'Скопійовано ✓' : 'Копіювати ієрогліфи' }}
+          </button>
+          <button matButton type="button" (click)="set('')">Очистити</button>
+        </div>
+      }
+    </div>
+
+    <ul class="pieces">
+      @for (piece of pieces(); track $index) {
+        <li [class.sound]="piece.kind === 'sound'" [class.skipped]="piece.kind === 'skip'">
+          @if (piece.signs) {
+            <span class="hiero">{{ piece.signs }}</span>
+          }
+          <div>
+            <strong>{{ piece.source }}</strong>
+            @if (piece.translit) {
+              <span class="translit">{{ piece.translit }}</span>
+            }
+            @if (piece.meaning && piece.meaning !== piece.source.toLowerCase()) {
+              <small>{{ piece.meaning }}</small>
+            }
+            @if (piece.note) {
+              <small>{{ piece.note }}</small>
+            }
+            @for (other of piece.also; track other) {
+              <small>Інший варіант: {{ other }}</small>
+            }
+          </div>
+        </li>
+      }
+    </ul>
+  }
+
+  <details>
+    <summary>Які слова є в словнику ({{ total }})</summary>
+    @for (group of groups; track group.name) {
+      <h2>{{ group.name }}</h2>
+      <div class="words">
+        @for (word of group.words; track $index) {
+          <button type="button" class="word" (click)="add(word.label)">
+            <span class="hiero">{{ word.signs }}</span>
+            {{ word.label }}
+          </button>
+        }
+      </div>
+    }
+  </details>
+
+  <details>
+    <summary>Як це працює і чого чекати</summary>
+    <p>
+      Це словник, а не повний перекладач: слова передаються по одному, без відмінювання, часів і
+      родових закінчень. Речення виходить спрощеним. Прикметники та слова «мій», «твій» ставляться після іменника — так було в єгипетській.
+    </p>
+    <p>
+      Єгиптяни записували переважно приголосні, тому точної вимови ми не знаємо. Латинський запис
+      (наприклад, <i>ꜥnḫ</i>) — це наукова транслітерація.
+    </p>
+    <p>
+      Імена та незнайомі слова записуються знаками за звуками — приблизно так писали чужоземні
+      імена. Такі слова позначені пунктирною рамкою.
+    </p>
+    <p>
+      Одне слово мало кілька написань; тут показано одне з тих, що трапляються в пам’ятках. Читати
+      зліва направо.
+    </p>
+  </details>
+
+  <p class="small source">
+    Написання слів — з відкритих даних
+    <a href="https://github.com/simondschweitzer/aed-tei" target="_blank" rel="noopener noreferrer"
+      >AED / Thesaurus Linguae Aegyptiae</a
+    >
+    (ліцензія
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"
+      >CC BY-SA 4.0</a
+    >). Український добір слів наш.
+  </p>
+</section>
