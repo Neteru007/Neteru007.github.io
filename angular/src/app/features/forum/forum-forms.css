@@ -38,5 +38,5 @@ h2 {
   padding-right: 25px;
 }
 .danger {
-  color: #8b2424;
+  color: var(--mat-sys-error);
 }

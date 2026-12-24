@@ -6,7 +6,6 @@ import {
   inject,
   signal,
 } from '@angular/core';
-import { DOCUMENT } from '@angular/common';
 import { MatAutocompleteModule } from '@angular/material/autocomplete';
 import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
@@ -29,9 +28,6 @@ import {
   signs,
 } from './domain/astro';
 import { CalendarSearchComponent, OpenMoment } from './search/search.component';
-import { CalendarThemeComponent } from './theme/theme.component';
-
-const themeKey = 'calendar-theme';
 
 @Component({
   standalone: true,
@@ -44,7 +40,6 @@ const themeKey = 'calendar-theme';
     MatProgressBarModule,
     MatTabsModule,
     CalendarSearchComponent,
-    CalendarThemeComponent,
   ],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './planetary-calendar.component.html',
@@ -52,7 +47,6 @@ const themeKey = 'calendar-theme';
 })
 export default class PlanetaryCalendarComponent {
   private readonly cities = inject(CityService);
-  private readonly root = inject(DOCUMENT).documentElement;
 
   readonly location = signal(presetCities[0]);
   readonly cityText = signal(presetCities[0].name);
@@ -64,7 +58,6 @@ export default class PlanetaryCalendarComponent {
   readonly at = computed(() => this.chosen() ?? this.now());
   readonly focused = signal<BodyId>('Sun');
   readonly tab = signal(0);
-  readonly dark = signal(this.initialDark());
 
   readonly day = computed(() => planetaryDay(this.at(), this.location()));
   readonly current = computed(() => {
@@ -101,13 +94,10 @@ export default class PlanetaryCalendarComponent {
 
   constructor() {
     const clock = setInterval(() => this.now.set(new Date()), 15000);
-    this.root.classList.add('theme-calendar');
-    this.applyDark();
     inject(DestroyRef).onDestroy(() => {
       clearInterval(clock);
       clearTimeout(this.timer);
       this.request?.abort();
-      this.root.classList.remove('theme-calendar', 'theme-calendar-dark', 'theme-calendar-light');
     });
   }
 
@@ -175,28 +165,5 @@ export default class PlanetaryCalendarComponent {
   }
   leaveCity() {
     setTimeout(() => this.cityText.set(this.location().name), 200);
-  }
-
-  toggleDark() {
-    this.dark.update((v) => !v);
-    this.applyDark();
-    try {
-      localStorage.setItem(themeKey, this.dark() ? 'dark' : 'light');
-    } catch {
-      // Storage may be blocked; the choice then lasts for this visit only.
-    }
-  }
-  private applyDark() {
-    this.root.classList.toggle('theme-calendar-dark', this.dark());
-    this.root.classList.toggle('theme-calendar-light', !this.dark());
-  }
-  private initialDark() {
-    try {
-      const saved = localStorage.getItem(themeKey);
-      if (saved) return saved === 'dark';
-    } catch {
-      // Fall through to the system setting.
-    }
-    return matchMedia('(prefers-color-scheme: dark)').matches;
   }
 }

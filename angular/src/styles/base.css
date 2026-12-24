@@ -13,7 +13,8 @@ body {
   background: var(--paper);
   color: var(--ink);
   font:
-    16px/1.8 Arial,
+    16px/1.8 Roboto,
+    system-ui,
     sans-serif;
 }
 a {

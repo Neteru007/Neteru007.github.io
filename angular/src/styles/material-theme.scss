@@ -1,55 +1,90 @@
 @use '@angular/material' as mat;
 
-// Material 3 light theme in the user's requested soft pink palette.
+// One standard Material 3 theme for the whole site, light and dark.
 html {
-  color-scheme: light;
+  color-scheme: light dark;
   @include mat.theme(
     (
       color: (
-        primary: mat.$rose-palette,
-        tertiary: mat.$rose-palette,
-        theme-type: light,
+        primary: mat.$azure-palette,
+        tertiary: mat.$blue-palette,
+        theme-type: color-scheme,
       ),
       typography: (
-        plain-family: Arial,
-        brand-family: Georgia,
-        bold-weight: 700,
-        medium-weight: 500,
-        regular-weight: 400,
+        plain-family: 'Roboto, system-ui, sans-serif',
+        brand-family: 'Roboto, system-ui, sans-serif',
       ),
       density: 0,
     )
   );
-  @include mat.theme-overrides(
-    (
-      primary: #a52b69,
-      on-primary: #ffffff,
-      primary-container: #ffd8e9,
-      on-primary-container: #3c0d28,
-      secondary: #79516b,
-      on-secondary: #ffffff,
-      tertiary: #87517b,
-      surface: #fff1f6,
-      on-surface: #432d3c,
-      on-surface-variant: #725966,
-      surface-container: #fff9fc,
-      surface-container-low: #fff9fc,
-      surface-container-high: #f8e3ee,
-      outline: #a78396,
-      outline-variant: #e6ccd9,
-      error: #ac2941,
-    )
-  );
-  @include mat.button-overrides(
-    (
-      filled-container-shape: 8px,
-      outlined-container-shape: 8px,
-      text-container-shape: 8px,
-    )
-  );
-  @include mat.form-field-overrides(
-    (
-      outlined-container-shape: 8px,
-    )
-  );
+}
+html.theme-light {
+  color-scheme: light;
+}
+html.theme-dark {
+  color-scheme: dark;
+}
+// Keep all tabs visible on a phone, without scroll arrows.
+.mat-mdc-tab-header .mat-mdc-tab {
+  flex: 1 0 auto;
+  min-width: 0;
+  padding: 0 8px;
+}
+@media print {
+  html,
+  html.theme-dark {
+    color-scheme: light;
+  }
+}
+
+// Bootstrap is compiled with fixed colors, so point it at the theme.
+html {
+  --bs-body-bg: var(--mat-sys-surface);
+  --bs-body-color: var(--mat-sys-on-surface);
+  --bs-emphasis-color: var(--mat-sys-on-surface);
+  --bs-secondary-color: var(--mat-sys-on-surface-variant);
+  --bs-secondary-bg: var(--mat-sys-surface-container-high);
+  --bs-tertiary-bg: var(--mat-sys-surface-container);
+  --bs-border-color: var(--mat-sys-outline-variant);
+  --bs-link-color: var(--mat-sys-primary);
+}
+html .btn-primary {
+  --bs-btn-bg: var(--mat-sys-primary);
+  --bs-btn-border-color: var(--mat-sys-primary);
+  --bs-btn-color: var(--mat-sys-on-primary);
+  --bs-btn-hover-bg: var(--mat-sys-primary);
+  --bs-btn-hover-border-color: var(--mat-sys-primary);
+  --bs-btn-hover-color: var(--mat-sys-on-primary);
+  --bs-btn-active-bg: var(--mat-sys-primary);
+  --bs-btn-active-border-color: var(--mat-sys-primary);
+  --bs-btn-active-color: var(--mat-sys-on-primary);
+  --bs-btn-disabled-bg: var(--mat-sys-outline);
+  --bs-btn-disabled-border-color: var(--mat-sys-outline);
+  --bs-btn-disabled-color: var(--mat-sys-surface);
+}
+html .btn-outline-primary {
+  --bs-btn-color: var(--mat-sys-primary);
+  --bs-btn-border-color: var(--mat-sys-outline);
+  --bs-btn-hover-bg: var(--mat-sys-primary-container);
+  --bs-btn-hover-border-color: var(--mat-sys-primary);
+  --bs-btn-hover-color: var(--mat-sys-on-primary-container);
+  --bs-btn-active-bg: var(--mat-sys-primary-container);
+  --bs-btn-active-border-color: var(--mat-sys-primary);
+  --bs-btn-active-color: var(--mat-sys-on-primary-container);
+  --bs-btn-disabled-color: var(--mat-sys-outline);
+  --bs-btn-disabled-border-color: var(--mat-sys-outline-variant);
+}
+html .table {
+  --bs-table-color: var(--mat-sys-on-surface);
+  --bs-table-bg: transparent;
+  --bs-table-border-color: var(--mat-sys-outline-variant);
+}
+html .alert {
+  --bs-alert-color: var(--mat-sys-on-surface);
+  --bs-alert-bg: var(--mat-sys-surface-container-high);
+  --bs-alert-border-color: var(--mat-sys-outline-variant);
+}
+html .alert-danger {
+  --bs-alert-color: var(--mat-sys-on-error-container);
+  --bs-alert-bg: var(--mat-sys-error-container);
 }

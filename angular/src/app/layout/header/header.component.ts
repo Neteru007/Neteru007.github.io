@@ -1,4 +1,5 @@
-import { Component, ChangeDetectionStrategy, signal } from '@angular/core';
+import { Component, ChangeDetectionStrategy, inject, signal } from '@angular/core';
+import { ThemeService } from '../../core/theme/theme.service';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 @Component({
   selector: 'mg-site-header',
@@ -10,4 +11,5 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
 })
 export class HeaderComponent {
   readonly menuOpen = signal(false);
+  readonly theme = inject(ThemeService);
 }

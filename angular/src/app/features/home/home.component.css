@@ -1,6 +1,6 @@
 :host {
   display: block;
-  --gold: #ad8e57;
+  --gold: var(--mat-sys-tertiary);
 }
 .muted {
   color: var(--muted);
@@ -51,12 +51,12 @@
   gap: 35px;
   background: var(--red);
   border: 1px solid var(--red);
-  color: #fff7e9;
+  color: var(--mat-sys-on-primary);
   padding: 17px 21px;
   font-size: 12px;
 }
 .btn:hover {
-  background: #542f2a;
+  filter: brightness(1.1);
 }
 .textlink {
   padding: 10px 0;
@@ -67,7 +67,12 @@
   position: relative;
   display: grid;
   place-items: center;
-  background: radial-gradient(ellipse, #ddd5c5 0%, #ebe5d8 47%, transparent 71%);
+  background: radial-gradient(
+    ellipse,
+    var(--mat-sys-surface-container-highest) 0%,
+    var(--mat-sys-surface-container) 47%,
+    transparent 71%
+  );
 }
 .hero-art svg {
   width: 100%;
@@ -126,15 +131,15 @@ h2 {
 }
 .start {
   margin-top: 5px;
-  background: #282b25;
-  color: #eee9dd;
+  background: var(--mat-sys-surface-container-high);
+  color: var(--mat-sys-on-surface);
   display: grid;
   grid-template-columns: 1fr 1.3fr;
   gap: 60px;
   padding: 48px;
 }
 .start .eyebrow {
-  color: #c6ac7b;
+  color: var(--mat-sys-primary);
 }
 .start h2 {
   font-size: 37px;
@@ -144,7 +149,7 @@ h2 {
 }
 .start p {
   font-size: 12px;
-  color: #bcbeb1;
+  color: var(--mat-sys-on-surface-variant);
   line-height: 1.8;
   max-width: 290px;
 }
@@ -157,7 +162,7 @@ h2 {
   grid-template-columns: 35px 1fr 20px;
   gap: 15px;
   padding: 18px 0;
-  border-bottom: 1px solid #ffffff23;
+  border-bottom: 1px solid var(--mat-sys-outline-variant);
   align-items: center;
 }
 .step:first-child {
@@ -168,7 +173,7 @@ h2 {
 }
 .step > span {
   font: italic 20px Georgia;
-  color: #ad986d;
+  color: var(--mat-sys-primary);
 }
 .step h3 {
   font: 20px Georgia;
@@ -180,7 +185,7 @@ h2 {
   max-width: none;
 }
 .step:hover h3 {
-  color: #d8bc83;
+  color: var(--mat-sys-primary);
 }
 .journal {
   display: grid;
@@ -189,7 +194,7 @@ h2 {
 }
 .essay-art {
   height: 280px;
-  background: #ddd8ca;
+  background: var(--mat-sys-surface-container-high);
   position: relative;
   overflow: hidden;
   display: grid;
@@ -205,7 +210,7 @@ h2 {
   left: 20px;
   font-size: 9px;
   letter-spacing: 2px;
-  color: #726c5c;
+  color: var(--mat-sys-on-surface-variant);
 }
 .feature h3 {
   font: 27px Georgia;

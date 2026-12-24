@@ -1,17 +1,17 @@
 :host {
   display: block;
-  background: #171a17;
-  color: #f2eadb;
+  background: var(--mat-sys-surface-container);
+  color: var(--mat-sys-on-surface);
   padding: 35px 24px;
   text-align: center;
   border-radius: 8px;
 }
 button:focus-visible {
-  outline: 2px solid #e2c58e;
+  outline: 2px solid var(--mat-sys-primary);
   outline-offset: 5px;
 }
 .tag {
-  color: #c3a976;
+  color: var(--mat-sys-primary);
   letter-spacing: 3px;
   font-size: 10px;
 }
@@ -22,26 +22,30 @@ h1 {
   margin: 22px 0;
 }
 h1 em {
-  color: #c8ab7c;
+  color: var(--mat-sys-primary);
 }
 p {
-  color: #bab7a9;
+  color: var(--mat-sys-on-surface-variant);
   line-height: 1.8;
 }
 .arena {
   position: relative;
   height: 340px;
   margin: 30px auto 20px;
-  border: 1px solid #b49c643d;
+  border: 1px solid var(--mat-sys-outline-variant);
   border-radius: 180px 180px 10px 10px;
   overflow: hidden;
-  background: radial-gradient(circle at 50% 50%, #ba9e5b15, transparent 65%);
+  background: radial-gradient(
+    circle at 50% 50%,
+    var(--mat-sys-surface-container-highest),
+    transparent 65%
+  );
 }
 .circle {
   position: absolute;
   width: 260px;
   height: 260px;
-  border: 1px solid #b59b6330;
+  border: 1px solid var(--mat-sys-outline-variant);
   border-radius: 50%;
   left: 50%;
   top: 50%;
@@ -53,7 +57,7 @@ p {
   content: '';
   position: absolute;
   inset: 25px;
-  border: 1px solid #b59b6328;
+  border: 1px solid var(--mat-sys-outline-variant);
   transform: rotate(45deg);
 }
 .circle:after {
@@ -66,9 +70,9 @@ p {
   top: 50%;
   transform: translate(-50%, -50%);
   padding: 17px 22px;
-  background: #82463d;
-  color: #fff1d9;
-  border: 1px solid #b77d67;
+  background: var(--mat-sys-primary);
+  color: var(--mat-sys-on-primary);
+  border: 1px solid var(--mat-sys-primary);
   border-radius: 3px;
   font-size: 14px;
   white-space: nowrap;
@@ -79,21 +83,21 @@ p {
 }
 .status {
   min-height: 50px;
-  color: #d0ba93;
+  color: var(--mat-sys-on-surface);
   font-family: Georgia, serif;
   font-size: 20px;
 }
 .reset {
   background: transparent;
-  border: 1px solid #776d54;
-  color: #d2c3a3;
+  border: 1px solid var(--mat-sys-outline);
+  color: var(--mat-sys-primary);
   padding: 11px 18px;
   margin: 8px;
   cursor: pointer;
 }
 .fine {
   font-size: 11px;
-  color: #8f9386;
+  color: var(--mat-sys-on-surface-variant);
   margin: 28px 0;
 }
 @media (max-width: 500px) {

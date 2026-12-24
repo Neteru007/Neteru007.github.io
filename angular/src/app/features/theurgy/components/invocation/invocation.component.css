@@ -5,7 +5,7 @@
   font: 30px/1.7 Georgia;
   padding: 25px;
   border-left: 3px solid var(--red);
-  background: #e6e1d6;
+  background: var(--mat-sys-surface-container-high);
   margin: 25px 0;
   overflow-wrap: anywhere;
 }

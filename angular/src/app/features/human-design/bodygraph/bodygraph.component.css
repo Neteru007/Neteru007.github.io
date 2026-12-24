@@ -17,33 +17,33 @@ path {
   stroke-linecap: round;
 }
 .inactive {
-  stroke: #d8d1c2;
+  stroke: var(--mat-sys-outline-variant);
 }
 .personality {
-  stroke: #272626;
+  stroke: var(--mat-sys-on-surface);
 }
 .design {
-  stroke: #9a3434;
+  stroke: var(--mat-sys-error);
 }
 .both {
-  stroke: #775282;
+  stroke: var(--mat-sys-primary);
 }
 polygon {
-  fill: #fffdf7;
-  stroke: #8f7b52;
+  fill: var(--mat-sys-surface);
+  stroke: var(--mat-sys-outline);
   stroke-width: 1.5;
 }
 .defined {
-  fill: #d6c493;
+  fill: var(--mat-sys-primary-container);
 }
 text {
   font:
     9px Arial,
     sans-serif;
-  fill: #272626;
+  fill: var(--mat-sys-on-surface);
   text-anchor: middle;
   paint-order: stroke;
-  stroke: #fffdf7;
+  stroke: var(--mat-sys-surface);
   stroke-width: 2;
   stroke-linejoin: round;
 }
