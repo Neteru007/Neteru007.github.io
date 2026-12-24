@@ -2,49 +2,235 @@
   <p class="eyebrow">Астрологія · Натальна карта</p>
   <h1>Натальна карта</h1>
   <p>Підготовка розрахунку за Swiss Ephemeris і системою домів Плацидуса.</p>
-  <p class="small">Астрологічні інтерпретації є традиційною символічною практикою, а не науково підтвердженим методом прогнозування.</p>
+  <p class="small">
+    Астрологічні інтерпретації є традиційною символічною практикою, а не науково підтвердженим
+    методом прогнозування.
+  </p>
   <form (ngSubmit)="submit()" class="natal-form">
-    <label>Дата народження <input class="form-control" type="date" name="date" [(ngModel)]="input.date" required /></label>
-    <label>Точний місцевий час <input class="form-control" type="time" name="time" [(ngModel)]="input.time" required /></label>
-    <label>Часовий пояс IANA
-      <input class="form-control" name="timezone" [(ngModel)]="input.timezone" list="natal-zones" required />
-      <datalist id="natal-zones">@for (zone of zones; track zone) { <option [value]="zone"></option> }</datalist>
-    </label>
-    <label>Широта (північ +) <input class="form-control" type="number" name="latitude" [(ngModel)]="input.latitude" min="-90" max="90" step="any" required /></label>
-    <label>Довгота (схід +) <input class="form-control" type="number" name="longitude" [(ngModel)]="input.longitude" min="-180" max="180" step="any" required /></label>
-    <button class="btn btn-primary" type="submit">Розрахувати натальну карту</button>
+    <mat-form-field appearance="outline">
+      <mat-label>Дата народження</mat-label>
+      <input matInput type="date" name="date" [(ngModel)]="input.date" required />
+    </mat-form-field>
+    <mat-form-field appearance="outline">
+      <mat-label>Точний місцевий час</mat-label>
+      <input matInput type="time" name="time" [(ngModel)]="input.time" required />
+    </mat-form-field>
+    <mat-form-field appearance="outline" class="wide">
+      <mat-label>Місто народження</mat-label>
+      <input
+        matInput
+        name="city"
+        autocomplete="off"
+        [value]="cityText()"
+        [matAutocomplete]="cityList"
+        (input)="typeCity($any($event.target).value)"
+        (focus)="$any($event.target).select()"
+      />
+      <mat-autocomplete
+        #cityList="matAutocomplete"
+        autoActiveFirstOption
+        (optionSelected)="pickCity($event.option.value)"
+      >
+        @for (city of cityOptions(); track city.lat + ',' + city.lon) {
+          <mat-option [value]="city">{{ city.label }}</mat-option>
+        }
+      </mat-autocomplete>
+    </mat-form-field>
+    @if (cityError()) {
+      <p class="wide error" role="alert">{{ cityError() }}</p>
+    }
+    <details class="wide">
+      <summary>Координати та часовий пояс</summary>
+      <div class="coordinates">
+        <label
+          >Часовий пояс IANA
+          <input
+            class="form-control"
+            name="timezone"
+            [(ngModel)]="input.timezone"
+            list="natal-zones"
+            required
+          />
+          <datalist id="natal-zones">
+            @for (zone of zones; track zone) {
+              <option [value]="zone"></option>
+            }
+          </datalist>
+        </label>
+        <label
+          >Широта (північ +)
+          <input
+            class="form-control"
+            type="number"
+            name="latitude"
+            [(ngModel)]="input.latitude"
+            (input)="typeCoordinates()"
+            min="-90"
+            max="90"
+            step="any"
+            required
+          />
+        </label>
+        <label
+          >Довгота (схід +)
+          <input
+            class="form-control"
+            type="number"
+            name="longitude"
+            [(ngModel)]="input.longitude"
+            (input)="typeCoordinates()"
+            min="-180"
+            max="180"
+            step="any"
+            required
+          />
+        </label>
+      </div>
+    </details>
+    <button matButton="filled" class="wide" type="submit" [disabled]="busy()">
+      Розрахувати натальну карту
+    </button>
   </form>
-  @if (error()) { <p role="alert" class="alert alert-danger">{{ error() }}</p> }
+  @if (error()) {
+    <p role="alert" class="alert alert-danger">{{ error() }}</p>
+  }
   @if (chart(); as result) {
-    <p role="status" class="alert alert-info">Натальна карта розрахована за Swiss Ephemeris. UTC: {{ result.utc }}</p>
+    <p role="status" class="alert alert-info">
+      Натальна карта розрахована за Swiss Ephemeris. UTC: {{ result.utc }}
+    </p>
   }
   @if (chart(); as result) {
     <article class="natal-report">
       <h2>Натальна карта · Плацидус</h2>
-      <p>ASC: {{ sign(result.asc) }} {{ degree(result.asc) }} · DSC: {{ sign((result.asc + 180) % 360) }} {{ degree((result.asc + 180) % 360) }} · MC: {{ sign(result.mc) }} {{ degree(result.mc) }} · IC: {{ sign((result.mc + 180) % 360) }} {{ degree((result.mc + 180) % 360) }}</p>
+      <mg-natal-wheel [chart]="result" />
+      <dl class="angles">
+        @for (angle of angles(); track angle.name) {
+          <div>
+            <dt>{{ angle.name }}</dt>
+            <dd>
+              {{ sign(angle.longitude).symbol }} {{ sign(angle.longitude).name }}
+              {{ degree(angle.longitude) }}
+            </dd>
+          </div>
+        }
+      </dl>
       <h3>Планети</h3>
-      <table class="table"><thead><tr><th>Планета</th><th>Знак</th><th>Градус</th><th>Дім</th><th>Рух</th></tr></thead><tbody>
-      @for (body of result.bodies; track body.name) { <tr><td>{{ body.name }}</td><td>{{ sign(body.longitude) }}</td><td>{{ degree(body.longitude) }}</td><td>{{ body.house }}</td><td>{{ body.retrograde ? '℞' : 'Прямий' }}</td></tr> }
-      </tbody></table>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Планета</th>
+            <th>Знак</th>
+            <th>Градус</th>
+            <th>Дім</th>
+            <th>Рух</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (body of result.bodies; track body.name) {
+            <tr>
+              <th scope="row">{{ symbols[body.name] }} {{ body.name }}</th>
+              <td>{{ sign(body.longitude).symbol }} {{ sign(body.longitude).name }}</td>
+              <td>{{ degree(body.longitude) }}</td>
+              <td>{{ body.house }}</td>
+              <td>{{ body.retrograde ? '℞' : 'Прямий' }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
       <h3>Доми</h3>
-      <div class="cusps">@for (cusp of result.cusps; track $index) { <p>Дім {{ $index + 1 }}: {{ sign(cusp) }} {{ degree(cusp) }}</p> }</div>
+      <div class="cusps">
+        @for (cusp of result.cusps; track $index) {
+          <p>
+            Дім {{ $index + 1 }}: {{ sign(cusp).symbol }} {{ sign(cusp).name }} {{ degree(cusp) }}
+          </p>
+        }
+      </div>
       <h3>Аспекти</h3>
-      <table class="table"><thead><tr><th>Планети</th><th>Аспект</th><th>Орб</th></tr></thead><tbody>
-      @for (aspect of result.aspects; track aspect.a + aspect.b) { <tr><td>{{ aspect.a }} — {{ aspect.b }}</td><td>{{ aspect.name }}</td><td>{{ aspect.orb.toFixed(2) }}°</td></tr> }
-      </tbody></table>
-      <button class="btn btn-outline-primary screen-only" type="button" (click)="print()">Зберегти як PDF / друк</button>
+      <div class="grid-wrap">
+        <table class="aspect-grid" aria-hidden="true">
+          @for (row of grid(); track row.name) {
+            <tr>
+              @for (cell of row.cells; track cell.col) {
+                <td [attr.data-aspect]="cell.aspect?.name">
+                  {{ cell.aspect ? aspectSymbols[cell.aspect.name] : '' }}
+                </td>
+              }
+              <th>{{ symbols[row.name] }}</th>
+            </tr>
+          }
+        </table>
+      </div>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Планети</th>
+            <th>Аспект</th>
+            <th>Орб</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (aspect of result.aspects; track aspect.a + aspect.b) {
+            <tr>
+              <td>{{ aspect.a }} — {{ aspect.b }}</td>
+              <td>{{ aspectSymbols[aspect.name] }} {{ aspect.name }}</td>
+              <td>{{ aspect.orb.toFixed(2) }}°</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+      <button class="btn btn-outline-primary screen-only" type="button" (click)="print()">
+        Зберегти як PDF / друк
+      </button>
     </article>
   }
   <section class="natal-report" aria-label="AstroAPI Content">
     <h2>Астрологічні тлумачення · AstroAPI</h2>
-    <p>Тлумачення завантажуються через захищений серверний посередник Supabase. Ключ AstroAPI не передається браузеру.</p>
-    <button class="btn btn-outline-primary" type="button" [disabled]="contentBusy()" (click)="checkContent()">{{ contentBusy() ? 'Перевірка…' : 'Перевірити доступність тлумачень' }}</button>
-    @if (contentError()) { <p role="alert" class="alert alert-danger">{{ contentError() }}</p> }
+    <p>
+      Тлумачення завантажуються через захищений серверний посередник Supabase. Ключ AstroAPI не
+      передається браузеру.
+    </p>
+    <button
+      class="btn btn-outline-primary"
+      type="button"
+      [disabled]="contentBusy()"
+      (click)="checkContent()"
+    >
+      {{ contentBusy() ? 'Перевірка…' : 'Перевірити доступність тлумачень' }}
+    </button>
+    @if (contentError()) {
+      <p role="alert" class="alert alert-danger">{{ contentError() }}</p>
+    }
     @if (contentCount() !== null) {
-      @if (contentCount() === 0) { <p role="status" class="alert alert-warning">AstroAPI повернув порожній список тлумачень. Дані не підмінюються вигаданими текстами.</p> }
-      @else { <p role="status" class="alert alert-success">AstroAPI повернув {{ contentCount() }} записів. Автоматичне зіставлення з натальною картою потребує перевірки формату даних.</p> }
+      @if (contentCount() === 0) {
+        <p role="status" class="alert alert-warning">
+          AstroAPI повернув порожній список тлумачень. Дані не підмінюються вигаданими текстами.
+        </p>
+      } @else {
+        <p role="status" class="alert alert-success">
+          AstroAPI повернув {{ contentCount() }} записів. Автоматичне зіставлення з натальною картою
+          потребує перевірки формату даних.
+        </p>
+      }
     }
   </section>
-  <p class="small">Розрахунки: Swiss Ephemeris © Astrodienst AG та інші правовласники. Програмне забезпечення поширюється за <a href="https://github.com/Neteru007/Neteru007.github.io/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">GNU AGPL-3.0</a>. <a href="https://github.com/Neteru007/Neteru007.github.io" target="_blank" rel="noopener noreferrer">Вихідний код і інструкції зі збірки</a>.</p>
-  <p class="small">Для точних ASC, DSC, MC, IC і 12 домів потрібні координати місця народження. Не підміняємо систему Плацидуса іншою системою або приблизними результатами.</p>
+  <p class="small">
+    Розрахунки: Swiss Ephemeris © Astrodienst AG та інші правовласники. Програмне забезпечення
+    поширюється за
+    <a
+      href="https://github.com/Neteru007/Neteru007.github.io/blob/main/LICENSE"
+      target="_blank"
+      rel="noopener noreferrer"
+      >GNU AGPL-3.0</a
+    >.
+    <a
+      href="https://github.com/Neteru007/Neteru007.github.io"
+      target="_blank"
+      rel="noopener noreferrer"
+      >Вихідний код і інструкції зі збірки</a
+    >.
+  </p>
+  <p class="small">
+    Для точних ASC, DSC, MC, IC і 12 домів потрібні координати місця народження. Не підміняємо
+    систему Плацидуса іншою системою або приблизними результатами.
+  </p>
 </section>
