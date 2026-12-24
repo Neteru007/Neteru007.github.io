@@ -12,6 +12,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  pages: write
 concurrency:
   group: publish-angular-main
   cancel-in-progress: false
@@ -37,9 +38,14 @@ jobs:
       - name: Stage site
         working-directory: angular
         run: |
-          node scripts/stage.mjs ..
-          node scripts/check-stage.mjs ..
+          # Check the generated site on its own: the repository root also holds hand-written pages.
+          node scripts/stage.mjs "$RUNNER_TEMP/site"
+          node scripts/check-stage.mjs "$RUNNER_TEMP/site"
+          rm -rf ../catalogues
+          cp -a "$RUNNER_TEMP/site/." ..
       - name: Commit generated GitHub Pages assets
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -49,4 +55,6 @@ jobs:
             git commit -m "build: publish Angular natal chart site"
             git pull --rebase origin main
             git push origin HEAD:main
+            # A push made with GITHUB_TOKEN does not start a Pages build by itself.
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
           fi
