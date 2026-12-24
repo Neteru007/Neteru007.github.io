@@ -8,7 +8,12 @@
         <p class="about">{{ item.about }}</p>
       }
 
-      @if ('reconstructed' in item && item.reconstructed) {
+      @if ('note' in item && item.note) {
+        <p class="notice">
+          {{ item.note }}
+          <a [href]="item.noteUrl" target="_blank" rel="noopener">Перший рядок у TLA ↗</a>
+        </p>
+      } @else if ('reconstructed' in item && item.reconstructed) {
         <p class="notice">
           <strong>Ієрогліфи тут: реконструкція.</strong> У корпусі для цього тексту є лише
           транслітерація, тому кожне слово записано найчастішим написанням з інших текстів. На
