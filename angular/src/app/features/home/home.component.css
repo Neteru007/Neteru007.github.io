@@ -383,3 +383,10 @@ h2 {
 #services .actions {
   flex-wrap: wrap;
 }
+.credits {
+  font-size: 13px;
+  line-height: 1.8;
+  max-width: 640px;
+  margin: 40px auto;
+  text-align: center;
+}
