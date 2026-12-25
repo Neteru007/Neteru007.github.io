@@ -80,3 +80,80 @@ h2 {
   font-size: 0.85rem;
   color: var(--muted);
 }
+.settings {
+  margin: 16px 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.settings label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.filters button {
+  min-height: 40px;
+  padding: 6px 12px;
+  font: inherit;
+  font-size: 0.85rem;
+  color: inherit;
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+.filters button[aria-pressed='true'] {
+  color: var(--mat-sys-on-secondary-container);
+  background: var(--mat-sys-secondary-container);
+  border-color: var(--mat-sys-secondary);
+}
+.copied {
+  min-height: 1.5em;
+  margin: 0;
+  color: var(--muted);
+}
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+.number {
+  min-width: 2rem;
+  padding: 4px 0;
+}
+.badge {
+  padding: 2px 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+.verses li.selected {
+  outline: 2px solid var(--mat-sys-tertiary);
+  outline-offset: 4px;
+}
+.note {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.actions {
+  margin-top: 8px;
+  font-size: 0.8rem;
+}
+.actions button,
+.actions a {
+  display: inline-block;
+  margin: 6px 6px 0 0;
+  padding: 6px 10px;
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}

@@ -12,6 +12,11 @@ export const routes: Routes = [
     title: 'Гімни та молитви — magic_gallery',
     loadComponent: () => import('./features/kemet/kemet-list.component'),
   },
+  {
+    path: 'kemet/methodology',
+    loadComponent: () => import('./features/kemet/kemet-method.component'),
+    title: 'Методологія та джерела — magic_gallery',
+  },
   { path: 'kemet/:slug', loadComponent: () => import('./features/kemet/kemet-text.component') },
   {
     path: 'divination',

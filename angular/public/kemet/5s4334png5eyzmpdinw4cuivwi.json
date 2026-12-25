@@ -1,1 +1,115 @@
-{"slug":"5s4334png5eyzmpdinw4cuivwi","group":"Осіріс і потойбіччя","deity":"","glyph":"","title":"Хвала Осірісу (стела Редієнхекіта)","about":"","source":"Назва в корпусі: «〈Stele des Redienheqit (Kairo JE 39755)〉»","edition":"Alexander Schütze","url":"https://github.com/simondschweitzer/aed-tei/blob/master/files/5S4334PNG5EYZMPDINW4CUIVWI.xml","lines":[{"egy":"𓀢 𓊩𓁹𓀭 𓇋𓋔 𓂋𓊪𓂝 𓄂𓂝 … 𓌂𓎺𓏏𓉐 … 𓆓𓂧 𓆑","translit":"dwꜣ Wsjr jn jr.j-pꜥ.t ḥꜣ.tj-ꜥ ḫtm.w-bj.tj ḫrp-wsḫ.t Rḏi̯-n-Ḥq.yt mꜣꜥ-ḫrw ḏd =f","uk":"Хвала Осірісу від спадкового князя, охоронця печатки царя, начальника широкої зали Редієнхекіта, виправданого, який каже:"},{"egy":"𓇋𓐩𓆓 𓁷𓏤 𓎢 𓊨𓁹𓅆","translit":"j:nḏ ḥr =k Wsjr","uk":"Вітаю тебе, Осірісе!"},{"egy":"… 𓏏𓅱 𓊩𓁹 𓃹𓈖𓈖𓄤𓀭 𓅭 𓏌𓏏𓇯","translit":"ṯsi̯ tw Wsjr Wnn-nfr zꜣ Nw.t","uk":"Піднімися, Осірісе, Уннефере, сину Нут!"},{"egy":"𓅓𓂝𓎡 𓇳𓏤𓀭 𓁷𓏤 𓇼 𓎡","translit":"mk Rꜥ ḥr dwꜣ =k","uk":"Ось Ра воздає тобі хвалу."},{"egy":"𓎛𓂝𓊪𓈘 𓁷𓏤 𓂋𓏠𓈖𓂢 𓎢","translit":"Ḥꜥpj ḥr rmn =k","uk":"Хапі несе тебе."},{"egy":"𓇶𓂟𓂟𓏏𓏥 𓁷𓏤 𓋴𓈎𓄿𓇋𓇋𓏛 𓎢","translit":"ḥnmm.t ḥr sqꜣi̯.y =k","uk":"Сонячний народ вирізняє тебе."},{"egy":"𓊹𓏤 𓎟 𓌨𓂋 𓌸𓂋𓏏𓅱 𓎢","translit":"nṯr nb ẖr mrw.t =k","uk":"Кожен бог — під твоєю любов’ю."},{"egy":"𓇋𓈎𓂋𓏛 𓃶 𓎢 𓅓 𓆄𓏏𓏛𓏥 𓅓𓂙𓏌𓉐 𓊹𓉗𓏏𓉐 𓎢 𓊹𓏤 𓎢 𓂋 … 𓎢","translit":"jqr sꜥḥ =k m mꜣꜥ.t.pl m-ẖnw ḥw.t-nṯr =k nṯr.j =k r ꜥrr.wt =k","uk":"Превосходна твоя гідність у праведності всередині твого храму; превосходна твоя божественність біля твоєї брами."},{"egy":"𓇋𓅱 𓊨𓁹 𓅓 𓇳𓏤 𓊪𓈖 𓇼 𓊗𓏭","translit":"jꜣw Wsjr m hrw pn dwꜣ zp-sn","uk":"Хвала Осірісу в цей день, поклоніння двічі."}]}
+{
+  "slug": "5s4334png5eyzmpdinw4cuivwi",
+  "group": "Осіріс і потойбіччя",
+  "deity": "",
+  "glyph": "",
+  "title": "Хвала Осірісу (стела Редієнхекіта)",
+  "about": "",
+  "source": "Назва в корпусі: «〈Stele des Redienheqit (Kairo JE 39755)〉»",
+  "edition": "Alexander Schütze",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/5S4334PNG5EYZMPDINW4CUIVWI.xml",
+  "lines": [
+    {
+      "id": "5s4334png5eyzmpdinw4cuivwi-1",
+      "hieroglyphs": "𓀢 𓊩𓁹𓀭 𓇋𓋔 𓂋𓊪𓂝 𓄂𓂝 … 𓌂𓎺𓏏𓉐 … 𓆓𓂧 𓆑",
+      "transliteration": "dwꜣ Wsjr jn jr.j-pꜥ.t ḥꜣ.tj-ꜥ ḫtm.w-bj.tj ḫrp-wsḫ.t Rḏi̯-n-Ḥq.yt mꜣꜥ-ḫrw ḏd =f",
+      "translationUk": "Хвала Осірісу від спадкового князя, охоронця печатки царя, начальника широкої зали Редієнхекіта, виправданого, який каже:",
+      "translationDe": "Lobpreisen des Osiris durch den Iripat und Hatia, den Siegler des Königs, den Leiter der breiten Halle, Redienheqit, der Gerechtfertigte, wobei er sagt:",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/5S4334PNG5EYZMPDINW4CUIVWI.xml?plain=1#L116",
+      "tlaSentenceId": "IBUBd91EzIpILk4MvRkTvtkixek",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "5s4334png5eyzmpdinw4cuivwi-2",
+      "hieroglyphs": "𓇋𓐩𓆓 𓁷𓏤 𓎢 𓊨𓁹𓅆",
+      "transliteration": "j:nḏ ḥr =k Wsjr",
+      "translationUk": "Вітаю тебе, Осірісе!",
+      "translationDe": "Sei gegrüßt, Osiris!",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/5S4334PNG5EYZMPDINW4CUIVWI.xml?plain=1#L131",
+      "tlaSentenceId": "IBUBd5aidCxwqU5oq74KB16DvRg",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "5s4334png5eyzmpdinw4cuivwi-3",
+      "hieroglyphs": "… 𓏏𓅱 𓊩𓁹 𓃹𓈖𓈖𓄤𓀭 𓅭 𓏌𓏏𓇯",
+      "transliteration": "ṯsi̯ tw Wsjr Wnn-nfr zꜣ Nw.t",
+      "translationUk": "Піднімися, Осірісе, Уннефере, сину Нут!",
+      "translationDe": "Erhebe dich, Osiris, Wennefer, Sohn der Nut!",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/5S4334PNG5EYZMPDINW4CUIVWI.xml?plain=1#L137",
+      "tlaSentenceId": "IBUBdxMWhLsIu0m7scBJ9P91ewk",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "5s4334png5eyzmpdinw4cuivwi-4",
+      "hieroglyphs": "𓅓𓂝𓎡 𓇳𓏤𓀭 𓁷𓏤 𓇼 𓎡",
+      "transliteration": "mk Rꜥ ḥr dwꜣ =k",
+      "translationUk": "Ось Ра воздає тобі хвалу.",
+      "translationDe": "Siehe, Re gibt dir Lobpreis.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/5S4334PNG5EYZMPDINW4CUIVWI.xml?plain=1#L146",
+      "tlaSentenceId": "IBUBd3kvIByGHUqPh0nq38wQmI4",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "5s4334png5eyzmpdinw4cuivwi-5",
+      "hieroglyphs": "𓎛𓂝𓊪𓈘 𓁷𓏤 𓂋𓏠𓈖𓂢 𓎢",
+      "transliteration": "Ḥꜥpj ḥr rmn =k",
+      "translationUk": "Хапі несе тебе.",
+      "translationDe": "Hapi trägt dich.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/5S4334PNG5EYZMPDINW4CUIVWI.xml?plain=1#L154",
+      "tlaSentenceId": "IBUBd5xnn0oHUEiAszrh5rJxfsM",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "5s4334png5eyzmpdinw4cuivwi-6",
+      "hieroglyphs": "𓇶𓂟𓂟𓏏𓏥 𓁷𓏤 𓋴𓈎𓄿𓇋𓇋𓏛 𓎢",
+      "transliteration": "ḥnmm.t ḥr sqꜣi̯.y =k",
+      "translationUk": "Сонячний народ вирізняє тебе.",
+      "translationDe": "Das Sonnenvolk zeichnet dich aus.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/5S4334PNG5EYZMPDINW4CUIVWI.xml?plain=1#L160",
+      "tlaSentenceId": "IBUBd93dAlVfuU1OqQ2aL1Adzak",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "5s4334png5eyzmpdinw4cuivwi-7",
+      "hieroglyphs": "𓊹𓏤 𓎟 𓌨𓂋 𓌸𓂋𓏏𓅱 𓎢",
+      "transliteration": "nṯr nb ẖr mrw.t =k",
+      "translationUk": "Кожен бог — під твоєю любов’ю.",
+      "translationDe": "Jeder Gott ist unter deiner Liebe.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/5S4334PNG5EYZMPDINW4CUIVWI.xml?plain=1#L167",
+      "tlaSentenceId": "IBUBdygUYNxfeUtWkcWUukEjRko",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "5s4334png5eyzmpdinw4cuivwi-8",
+      "hieroglyphs": "𓇋𓈎𓂋𓏛 𓃶 𓎢 𓅓 𓆄𓏏𓏛𓏥 𓅓𓂙𓏌𓉐 𓊹𓉗𓏏𓉐 𓎢 𓊹𓏤 𓎢 𓂋 … 𓎢",
+      "transliteration": "jqr sꜥḥ =k m mꜣꜥ.t.pl m-ẖnw ḥw.t-nṯr =k nṯr.j =k r ꜥrr.wt =k",
+      "translationUk": "Превосходна твоя гідність у праведності всередині твого храму; превосходна твоя божественність біля твоєї брами.",
+      "translationDe": "Vortrefflich ist deine Würde in Gerechtigkeit im Inneren deines Tempels; (vortrefflich ist) deine Göttlichkeit (?) an deinem Tor.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/5S4334PNG5EYZMPDINW4CUIVWI.xml?plain=1#L174",
+      "tlaSentenceId": "IBUBd4QRIkIAv05lsxEKdAZ1cWY",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "5s4334png5eyzmpdinw4cuivwi-9",
+      "hieroglyphs": "𓇋𓅱 𓊨𓁹 𓅓 𓇳𓏤 𓊪𓈖 𓇼 𓊗𓏭",
+      "transliteration": "jꜣw Wsjr m hrw pn dwꜣ zp-sn",
+      "translationUk": "Хвала Осірісу в цей день, поклоніння двічі.",
+      "translationDe": "Lobpreis des Osiris an diesem Tag, zweimal Anbeten.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/5S4334PNG5EYZMPDINW4CUIVWI.xml?plain=1#L191",
+      "tlaSentenceId": "IBUBdWzQlQ8P1kxfq6NIxbHR4QE",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    }
+  ]
+}

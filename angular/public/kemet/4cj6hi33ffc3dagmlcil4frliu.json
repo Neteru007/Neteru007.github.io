@@ -1,1 +1,46 @@
-{"slug":"4cj6hi33ffc3dagmlcil4frliu","group":"Боги","deity":"","glyph":"","title":"Хвала володарю вічності (напис Маха, ліворуч)","about":"","source":"Назва в корпусі: «[Inschrift am Sitz/links]»","edition":"Ingelore Hafemann","url":"https://github.com/simondschweitzer/aed-tei/blob/master/files/4CJ6HI33FFC3DAGMLCIL4FRLIU.xml","lines":[{"egy":"𓇋𓏥𓀢 𓈖 𓂓𓏤 𓎟𓎛𓇳𓎛 𓅮𓄿 𓁹𓏏𓆓𓏏𓇿","translit":"jꜣ.pl n kꜣ nb-nḥḥ pꜣ jr-ḏ.t","uk":"Хвала ка володаря вічності, що творить вічність-джет."},{"egy":"𓂞 𓎡 𓈖 𓀁 𓀿 𓄤𓆑𓂋 𓐝𓆱𓏏𓏤 𓀗 𓂋 𓇋𓌷𓐍𓏥 𓌨𓂋 𓎘𓅱𓏛 𓎡 𓈖 𓎡 𓊹𓄤 𓎟𓋀 𓁹 𓊨𓏏𓉐 𓈖 𓌻𓂋𓀔 𓆑 𓄂𓂝𓈖𓄤𓆑𓂋𓋴𓅱𓏭𓊖 𓉺𓇋𓇋𓀽 𓌷𓏏𓂝","translit":"ḏi̯ =k n =j qrs nfr m-ḫt jꜣw.t r jmꜣḫ.pl ẖr wḏ =k n =k nṯr-nfr nb-jmn.t jri̯ s.t n mri̯ =f ḥꜣ.tj-ꜥ-n-Nfr-wsy Jwn.y mꜣꜥ","uk":"Даруй мені після старості гарне поховання в пошані, як ти наказав і для себе, досконалий боже, володарю Заходу, що влаштовує місце тому, кого любить, — градоначальникові Неферусі Юні, праведному."},{"egy":"𓁹𓏏𓈖 𓅭𓏤 𓆑 𓋴𓋹𓈖𓐍 𓂋𓏏 𓆑 𓅷𓏏𓏤 𓐝 𓅨𓊖 𓐝 𓄂𓂝 𓐝𓂝𓄑𓀀 𓌷𓂝","translit":"jri̯.t.n zꜣ =f sꜥnḫ rtn =f ṯꜣ m Ḥr-wr m ḥꜣ.tj-ꜥ Mꜥḥ mꜣꜥ","uk":"Це зробив його син, що дає жити його імені, паросток Гервера, градоначальник Мах, праведний."}]}
+{
+  "slug": "4cj6hi33ffc3dagmlcil4frliu",
+  "group": "Боги",
+  "deity": "",
+  "glyph": "",
+  "title": "Хвала володарю вічності (напис Маха, ліворуч)",
+  "about": "",
+  "source": "Назва в корпусі: «[Inschrift am Sitz/links]»",
+  "edition": "Ingelore Hafemann",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/4CJ6HI33FFC3DAGMLCIL4FRLIU.xml",
+  "lines": [
+    {
+      "id": "4cj6hi33ffc3dagmlcil4frliu-1",
+      "hieroglyphs": "𓇋𓏥𓀢 𓈖 𓂓𓏤 𓎟𓎛𓇳𓎛 𓅮𓄿 𓁹𓏏𓆓𓏏𓇿",
+      "transliteration": "jꜣ.pl n kꜣ nb-nḥḥ pꜣ jr-ḏ.t",
+      "translationUk": "Хвала ка володаря вічності, що творить вічність-джет.",
+      "translationDe": "Lobpreis für den Ka des Herrn der Ewigkeit, Der die Djet-Ewigkeit schafft.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/4CJ6HI33FFC3DAGMLCIL4FRLIU.xml?plain=1#L114",
+      "tlaSentenceId": "IBUBd9l50ZQzw0OQqUHBh2FkyK0",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "4cj6hi33ffc3dagmlcil4frliu-2",
+      "hieroglyphs": "𓂞 𓎡 𓈖 𓀁 𓀿 𓄤𓆑𓂋 𓐝𓆱𓏏𓏤 𓀗 𓂋 𓇋𓌷𓐍𓏥 𓌨𓂋 𓎘𓅱𓏛 𓎡 𓈖 𓎡 𓊹𓄤 𓎟𓋀 𓁹 𓊨𓏏𓉐 𓈖 𓌻𓂋𓀔 𓆑 𓄂𓂝𓈖𓄤𓆑𓂋𓋴𓅱𓏭𓊖 𓉺𓇋𓇋𓀽 𓌷𓏏𓂝",
+      "transliteration": "ḏi̯ =k n =j qrs nfr m-ḫt jꜣw.t r jmꜣḫ.pl ẖr wḏ =k n =k nṯr-nfr nb-jmn.t jri̯ s.t n mri̯ =f ḥꜣ.tj-ꜥ-n-Nfr-wsy Jwn.y mꜣꜥ",
+      "translationUk": "Даруй мені після старості гарне поховання в пошані, як ти наказав і для себе, досконалий боже, володарю Заходу, що влаштовує місце тому, кого любить, — градоначальникові Неферусі Юні, праведному.",
+      "translationDe": "Mögest Du mir nach dem Alter ein schönes Begräbnis geben zur Ehrwürdigkeit - so wie du auch für dich selbst befohlen hast, vollkommener Gott, Herr des Westens, der einen Platz einrichtet für den, den er liebt, den Bürgermeister von Neferusi Iuny, den Gerechten.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/4CJ6HI33FFC3DAGMLCIL4FRLIU.xml?plain=1#L123",
+      "tlaSentenceId": "IBUBd3kmAP2AUUMOlG9cB8VRasA",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "4cj6hi33ffc3dagmlcil4frliu-3",
+      "hieroglyphs": "𓁹𓏏𓈖 𓅭𓏤 𓆑 𓋴𓋹𓈖𓐍 𓂋𓏏 𓆑 𓅷𓏏𓏤 𓐝 𓅨𓊖 𓐝 𓄂𓂝 𓐝𓂝𓄑𓀀 𓌷𓂝",
+      "transliteration": "jri̯.t.n zꜣ =f sꜥnḫ rtn =f ṯꜣ m Ḥr-wr m ḥꜣ.tj-ꜥ Mꜥḥ mꜣꜥ",
+      "translationUk": "Це зробив його син, що дає жити його імені, паросток Гервера, градоначальник Мах, праведний.",
+      "translationDe": "Das was sein Sohn gemacht hat, der seinen Namen leben lässt, der Sprößling von Her-wer, der Bürgermeister Mah, der Gerechte.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/4CJ6HI33FFC3DAGMLCIL4FRLIU.xml?plain=1#L153",
+      "tlaSentenceId": "IBUBd4aolTJGqE5LunIjYvkvAzA",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    }
+  ]
+}

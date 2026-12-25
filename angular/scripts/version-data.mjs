@@ -16,3 +16,29 @@ await writeFile(
     { parser: 'typescript', singleQuote: true, printWidth: 100 },
   ),
 );
+
+// Home page cards are derived from the library index, which stays the single source of truth.
+const { texts } = JSON.parse(
+  await readFile(new URL('../public/kemet/index.json', import.meta.url), 'utf8'),
+);
+const cards = texts
+  .filter((t) => t.featured)
+  .map(({ slug, deity, glyph, title, about, hasSigns }) => ({
+    slug,
+    deity,
+    glyph,
+    title,
+    about,
+    hasSigns,
+  }));
+await writeFile(
+  new URL('../src/app/features/kemet/kemet.cards.ts', import.meta.url),
+  await format(
+    '// Generated from public/kemet/index.json by scripts/version-data.mjs.\nexport const kemetCards = ' +
+      JSON.stringify(cards) +
+      ' as const;\nexport const kemetArchiveCount = ' +
+      (texts.length - cards.length) +
+      ';\n',
+    { parser: 'typescript', singleQuote: true, printWidth: 100 },
+  ),
+);

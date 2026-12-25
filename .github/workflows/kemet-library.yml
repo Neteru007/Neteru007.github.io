@@ -1,0 +1,46 @@
+name: Kemet library
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'angular/**'
+      - '.github/workflows/kemet-library.yml'
+  pull_request:
+    paths:
+      - 'angular/**'
+      - '.github/workflows/kemet-library.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: angular/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        working-directory: angular
+        run: npm ci
+      - name: Validate library JSON, reader, glossary and translator
+        working-directory: angular
+        run: npm run test:kemet
+      - name: Test the provenance audit
+        working-directory: angular
+        run: npm run test:provenance
+      # Pinned, so that the audit result changes only when the library changes.
+      - name: Fetch the AED-TEI corpus
+        uses: actions/checkout@v4
+        with:
+          repository: simondschweitzer/aed-tei
+          ref: 462c722e0323e05641aea2eee8cdf1e27303d939
+          path: aed-tei
+          persist-credentials: false
+      - name: Compare every line with the corpus
+        working-directory: angular
+        run: python3 scripts/kemet/audit_provenance.py ../aed-tei

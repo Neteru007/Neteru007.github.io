@@ -1,0 +1,70 @@
+{
+  "slug": "nephthys",
+  "group": "",
+  "deity": "Нефтида",
+  "glyph": "𓉠𓏏𓆇𓅆",
+  "title": "Нефтида приходить до Осіріса",
+  "about": "Коротке заклинання захисту й дихання.",
+  "source": "Текст Нефтиди з гробниці Панехсі",
+  "edition": "Doris Topmann",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/BXTHE45YBRGGBNGKGIR7R6442M.xml",
+  "lines": [
+    {
+      "id": "nephthys-1",
+      "hieroglyphs": "𓆓𓌃",
+      "transliteration": "ḏd-mdw",
+      "translationUk": "Слова, що промовляються:",
+      "translationDe": "Worte sprechen:",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/BXTHE45YBRGGBNGKGIR7R6442M.xml?plain=1#L110",
+      "tlaSentenceId": "IBUBd8PVVvuKgEz4oVfwPhv1d2E",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "nephthys-2",
+      "hieroglyphs": "𓉔𓄿 𓁹𓊨𓊹 𓏊𓊹𓉺 …",
+      "transliteration": "hꜣ Wsr.w jtj-nṯr-Jwn.w Pꜣ-nḥs.j",
+      "translationUk": "О Осірісе — божий отче Геліополя Панехсі (померлий, названий Осірісом)!",
+      "translationDe": "O Osiris, Gottesvater von Heliopolis, Panehsi!",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/BXTHE45YBRGGBNGKGIR7R6442M.xml?plain=1#L114",
+      "tlaSentenceId": "IBUBdwygryK13ktunsUj8qSHWGI",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "nephthys-3",
+      "hieroglyphs": "𓇋𓇋 𓈖 𓎡 𓌢𓈖𓏏 𓎡 𓉠 𓌢𓈖𓏏 𓇋𓅓 𓎼𓎛𓋴𓏏𓊖 𓍿𓊃𓎤 𓊃 𓈖 𓎡 𓁶𓏤 𓎡 𓇋𓈖𓈎 𓊃 𓈖 𓎡 𓌟𓌟𓌟 𓎡 𓋬 𓋴 𓈖 𓎡 𓂝𓏏𓄹𓏥 𓎡",
+      "transliteration": "jjjyi̯ n =k sn.t =k Nb.t-ḥw.t sn.t jm.t Gḥs.t ṯꜣz =s n =k tp =k jnq =s n =k qs.pl =k dmḏ =s n =k ꜥ.t.pl =k",
+      "translationUk": "Твоя сестра Нефтида приходить до тебе, сестра з Ґехесета, щоб прив’язати тобі голову, скласти твої кістки, з’єднати твої члени.",
+      "translationDe": "Deine Schwester Nephthys kommt zu dir, die Schwester in/aus Geheset, damit sie dir deinen Kopf anknüpfe, damit sie dir deine Knochen zusammenfüge, damit sie dir deine Glieder vereinige.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/BXTHE45YBRGGBNGKGIR7R6442M.xml?plain=1#L120",
+      "tlaSentenceId": "IBUBd3L61r4IRU1mqot9vzmSud8",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "nephthys-4",
+      "hieroglyphs": "𓏙 𓋴 𓊡 𓂋 𓂉 𓎡 𓋹 𓎡",
+      "transliteration": "ḏi̯ =s ṯꜣw r fnḏ =k ꜥnḫ =k",
+      "translationUk": "Вона дає подих твоєму носу, щоб ти жив.",
+      "translationDe": "Sie gibt Luft an deine Nase, damit du lebst.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/BXTHE45YBRGGBNGKGIR7R6442M.xml?plain=1#L150",
+      "tlaSentenceId": "IBUBdWIqO4DGNEies72DSaU7nhw",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "nephthys-5",
+      "hieroglyphs": "𓆫 … 𓎡",
+      "transliteration": "srq =s ḥtw.t =k",
+      "translationUk": "Вона дає дихати твоєму горлу.",
+      "translationDe": "〈Sie〉 läßt deine Kehle atmen.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/BXTHE45YBRGGBNGKGIR7R6442M.xml?plain=1#L160",
+      "tlaSentenceId": "IBUBdygr0Vied0V0kVtgkvF2WC8",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    }
+  ]
+}

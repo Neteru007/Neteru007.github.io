@@ -1,1 +1,48 @@
-{"slug":"bpwn4ehgpnckbbhrgrsnasquva","group":"Інше","deity":"","glyph":"","title":"Гімн Фівам","about":"","source":"Назва в корпусі: «〈Zl. 1-2: 〉Ein Hymnus auf Theben»","edition":"Peter Dils","url":"https://github.com/simondschweitzer/aed-tei/blob/master/files/BPWN4EHGPNCKBBHRGRSNASQUVA.xml","lines":[{"egy":"… 𓊖𓏏𓏤","translit":"nḏm Nʾ.t","uk":"Фіви приємні."},{"egy":"𓄟𓋴𓏴𓅪 𓐍𓂧𓊛","translit":"msḏi̯ ḫdi̯","uk":"Пливти на північ — ненависно."},{"egy":"… 𓉻𓏛 𓇋𓏠𓈖𓅆 𓇋𓂋𓏭 𓅯𓄿 … 𓐍𓂧𓊛 𓂝𓈖𓂽","translit":"mri̯ ꜥꜣ Jmn jr.j pꜣ jmw ḫdi̯ ꜥn","uk":"Улюблена велич Амона, човняра … знову на північ."}]}
+{
+  "slug": "bpwn4ehgpnckbbhrgrsnasquva",
+  "group": "Інше",
+  "deity": "",
+  "glyph": "",
+  "title": "Гімн Фівам",
+  "about": "",
+  "source": "Назва в корпусі: «〈Zl. 1-2: 〉Ein Hymnus auf Theben»",
+  "edition": "Peter Dils",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/BPWN4EHGPNCKBBHRGRSNASQUVA.xml",
+  "lines": [
+    {
+      "id": "bpwn4ehgpnckbbhrgrsnasquva-1",
+      "hieroglyphs": "… 𓊖𓏏𓏤",
+      "transliteration": "nḏm Nʾ.t",
+      "translationUk": "Фіви приємні.",
+      "translationDe": "Theben ist angenehm.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/BPWN4EHGPNCKBBHRGRSNASQUVA.xml?plain=1#L119",
+      "tlaSentenceId": "IBUBd3cgA8qyu03BskvdwhzOX1g",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "bpwn4ehgpnckbbhrgrsnasquva-2",
+      "hieroglyphs": "𓄟𓋴𓏴𓅪 𓐍𓂧𓊛",
+      "transliteration": "msḏi̯ ḫdi̯",
+      "translationUk": "Пливти на північ — ненависно.",
+      "translationDe": "Nach Norden zu fahren, ist verhaßt.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/BPWN4EHGPNCKBBHRGRSNASQUVA.xml?plain=1#L124",
+      "tlaSentenceId": "IBUBdyQVlIIQb0HCtrgnEXpYWO8",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "bpwn4ehgpnckbbhrgrsnasquva-3",
+      "hieroglyphs": "… 𓉻𓏛 𓇋𓏠𓈖𓅆 𓇋𓂋𓏭 𓅯𓄿 … 𓐍𓂧𓊛 𓂝𓈖𓂽",
+      "transliteration": "mri̯ ꜥꜣ Jmn jr.j pꜣ jmw ḫdi̯ ꜥn",
+      "translationUk": "Улюблена велич Амона, човняра … знову на північ.",
+      "translationDe": "Beliebt ist die Größe des Amun, des Schiffers (?; wörtl.: des zum Schiff (?) Gehörigen) [... ... ...] wiederum nordwärts.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/BPWN4EHGPNCKBBHRGRSNASQUVA.xml?plain=1#L128",
+      "tlaSentenceId": "IBUBd2rsUUt5BUWgnTF6pNAwFkM",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    }
+  ]
+}

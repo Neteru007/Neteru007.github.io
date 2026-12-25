@@ -1,1 +1,61 @@
-{"slug":"l3fp6kedlzhrfih5wrmizxsmie","group":"Цар і боги","deity":"","glyph":"","title":"Хвала царю — щедрому Нілу (Мерира)","about":"","source":"Назва в корпусі: «linke Seite»","edition":"Gunnar Sperveslage","url":"https://github.com/simondschweitzer/aed-tei/blob/master/files/L3FP6KEDLZHRFIH5WRMIZXSMIE.xml","lines":[{"egy":"𓇋𓏥𓀢 𓈖 𓂓𓏤 𓎡 𓋹𓐝𓐙𓏏 𓎟𓇿𓇿 … 𓅮 𓎛𓂝𓊪𓏥 𓅱𓋴𓂋𓂡 𓏏𓏲 𓁷𓏤 … 𓆑 𓅮𓇋 𓀀 𓂓𓏤 𓈖 𓇳𓏤𓎟","translit":"jꜣ.w n kꜣ =k ꜥnḫ-m-Mꜣꜥ.t nb-Tꜣ.du Nfr-ḫpr.pl-Rꜥw-wꜥ-n-Rꜥw pꜣ ḥꜥpj wsr =tw ḥr wḏ =f pꜣy =j kꜣ n rꜥw-nb","uk":"Хвала твоєму ка, що живеш Маат, володарю Обох Земель Нефер-хеперу-Ра-уа-ен-Ра, о Ніле, з чийого веління багатіють, моє щоденне ка."},{"egy":"𓃀𓅱 𓈖𓐝𓌱𓀔𓈖 𓅮 𓄔𓐝 … 𓎡 𓂞 … 𓆑 𓐝 𓄣𓏤 𓆑","translit":"bw nmḥ pꜣ sḏm sḫr.pl =k ḏi̯ wḥm =f m jb =f","uk":"Не буде бідним той, хто чує твої накази й дає їм повторюватися у своєму серці."},{"egy":"… 𓅮 𓊢𓂝𓂻 𓐝𓂸𓏤 𓎡 𓂞 𓄣𓏤 𓆑 𓈖 … 𓐍𓂋 𓂞 𓎡 𓈖 𓆑 𓇋𓀗 𓈖 … 𓎡 𓍇𓏤 𓄤 𓁷𓏤 𓌂𓏲𓏛 𓎡","translit":"mꜥr.wj pꜣ ꜥḥꜥ m-bꜣḥ =k ḏi̯ jb =f n sbꜣ.yt ḫr ḏi̯ =k n =f jꜣw n ḏḏ =k nw nfr ḥr sḫm =k","uk":"Який чудовий той, хто стоїть перед тобою й впускає твої повчання у серце, бо ти даруєш йому старість у твоїй милості й прекрасний час під час твого правління."},{"egy":"𓇋𓈖 … 𓅷𓋽𓁷𓏤𓇓𓋀𓄓𓈖 …","translit":"jn wr-mꜣ.pl-n-pꜣ-Jtn-m-Pr-Jtn-m-Ꜣḫ.t-Jtn ṯꜣ.y-ḫw-ḥr-wnm.j-nzw Mri̯-Rꜥw","uk":"Від найбільшого з тих, хто бачить Атона, у храмі Атона в Ахетатоні, носія опахала праворуч від царя, Мерира."}]}
+{
+  "slug": "l3fp6kedlzhrfih5wrmizxsmie",
+  "group": "Цар і боги",
+  "deity": "",
+  "glyph": "",
+  "title": "Хвала царю — щедрому Нілу (Мерира)",
+  "about": "",
+  "source": "Назва в корпусі: «linke Seite»",
+  "edition": "Gunnar Sperveslage",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/L3FP6KEDLZHRFIH5WRMIZXSMIE.xml",
+  "lines": [
+    {
+      "id": "l3fp6kedlzhrfih5wrmizxsmie-1",
+      "hieroglyphs": "𓇋𓏥𓀢 𓈖 𓂓𓏤 𓎡 𓋹𓐝𓐙𓏏 𓎟𓇿𓇿 … 𓅮 𓎛𓂝𓊪𓏥 𓅱𓋴𓂋𓂡 𓏏𓏲 𓁷𓏤 … 𓆑 𓅮𓇋 𓀀 𓂓𓏤 𓈖 𓇳𓏤𓎟",
+      "transliteration": "jꜣ.w n kꜣ =k ꜥnḫ-m-Mꜣꜥ.t nb-Tꜣ.du Nfr-ḫpr.pl-Rꜥw-wꜥ-n-Rꜥw pꜣ ḥꜥpj wsr =tw ḥr wḏ =f pꜣy =j kꜣ n rꜥw-nb",
+      "translationUk": "Хвала твоєму ка, що живеш Маат, володарю Обох Земель Нефер-хеперу-Ра-уа-ен-Ра, о Ніле, з чийого веління багатіють, моє щоденне ка.",
+      "translationDe": "Lobpreis deinem Ka, der du von der Maat lebst, Herr der Beiden Länder, Nefer-cheperu-Re-wa-en-Re, o Nil, auf dessen Befehl man reich wird, mein Ka eines jeden Tages.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/L3FP6KEDLZHRFIH5WRMIZXSMIE.xml?plain=1#L108",
+      "tlaSentenceId": "IBUBd8rqMMYs1kbUuOoxlriXcTE",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "l3fp6kedlzhrfih5wrmizxsmie-2",
+      "hieroglyphs": "𓃀𓅱 𓈖𓐝𓌱𓀔𓈖 𓅮 𓄔𓐝 … 𓎡 𓂞 … 𓆑 𓐝 𓄣𓏤 𓆑",
+      "transliteration": "bw nmḥ pꜣ sḏm sḫr.pl =k ḏi̯ wḥm =f m jb =f",
+      "translationUk": "Не буде бідним той, хто чує твої накази й дає їм повторюватися у своєму серці.",
+      "translationDe": "Der wird nicht arm sein, der deine Anordnungen hört und der zulässt, dass sie in seinem Herzen wiederholt werden.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/L3FP6KEDLZHRFIH5WRMIZXSMIE.xml?plain=1#L131",
+      "tlaSentenceId": "IBUBdWUePwBAgEscuiwNMgPW9c8",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "l3fp6kedlzhrfih5wrmizxsmie-3",
+      "hieroglyphs": "… 𓅮 𓊢𓂝𓂻 𓐝𓂸𓏤 𓎡 𓂞 𓄣𓏤 𓆑 𓈖 … 𓐍𓂋 𓂞 𓎡 𓈖 𓆑 𓇋𓀗 𓈖 … 𓎡 𓍇𓏤 𓄤 𓁷𓏤 𓌂𓏲𓏛 𓎡",
+      "transliteration": "mꜥr.wj pꜣ ꜥḥꜥ m-bꜣḥ =k ḏi̯ jb =f n sbꜣ.yt ḫr ḏi̯ =k n =f jꜣw n ḏḏ =k nw nfr ḥr sḫm =k",
+      "translationUk": "Який чудовий той, хто стоїть перед тобою й впускає твої повчання у серце, бо ти даруєш йому старість у твоїй милості й прекрасний час під час твого правління.",
+      "translationDe": "Wie ausgezeichnet ist wer vor dir steht und wer (deine) Lehren in sein Herz lässt, denn du gewährst ihm ein (hohes) Alter deiner Gunst und eine schöne Zeit während deiner Herrschaft.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/L3FP6KEDLZHRFIH5WRMIZXSMIE.xml?plain=1#L147",
+      "tlaSentenceId": "IBUBd0Ehz6I0nEWDhYlHcAZkrWE",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "l3fp6kedlzhrfih5wrmizxsmie-4",
+      "hieroglyphs": "𓇋𓈖 … 𓅷𓋽𓁷𓏤𓇓𓋀𓄓𓈖 …",
+      "transliteration": "jn wr-mꜣ.pl-n-pꜣ-Jtn-m-Pr-Jtn-m-Ꜣḫ.t-Jtn ṯꜣ.y-ḫw-ḥr-wnm.j-nzw Mri̯-Rꜥw",
+      "translationUk": "Від найбільшого з тих, хто бачить Атона, у храмі Атона в Ахетатоні, носія опахала праворуч від царя, Мерира.",
+      "translationDe": "Seitens des Größten der Sehenden [des Aton im] Atontempel von Achetaton und Wedelträgers zur rechten Seite des Königs, Merire",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/L3FP6KEDLZHRFIH5WRMIZXSMIE.xml?plain=1#L175",
+      "tlaSentenceId": "IBUBdzvdpbOkQUEvmL0zUnQbDtw",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    }
+  ]
+}
