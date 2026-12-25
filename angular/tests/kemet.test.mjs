@@ -18,7 +18,7 @@ const kemet = await compile(
     'features/kemet/kemet.loader.ts',
     'features/kemet/kemet-view.ts',
   ],
-  'parseIndex, parseText, loadJson, KemetLoadError, parseSettings, visibleVerses, copyText, toggleFilter, countStatuses, FILTER_ORDER, GLYPH_STATUSES, DEFAULT_SETTINGS',
+  'transliterationOf, TRANSLITERATION_MODES, CRITICAL_MARKS, parseIndex, parseText, loadJson, KemetLoadError, parseSettings, visibleVerses, copyText, toggleFilter, countStatuses, FILTER_ORDER, GLYPH_STATUSES, DEFAULT_SETTINGS',
 );
 const { translate, EGYPTIAN_WORDS, GLOSSARY, agreed } = await compile(
   [
@@ -195,7 +195,12 @@ test('a linked line is shown in spite of the settings, which stay unchanged', ()
   );
   assert.equal(kemet.visibleVerses(litany, settings).length, 1);
   assert.equal(kemet.visibleVerses(litany, settings, 999).length, 1);
-  const nothing = { ...settings, hieroglyphs: false, translationUk: false };
+  const nothing = {
+    ...settings,
+    hieroglyphs: false,
+    transliteration: false,
+    translationUk: false,
+  };
   assert(kemet.visibleVerses(litany, nothing, 3)[1].uk);
 });
 
@@ -218,7 +223,64 @@ test('the reconstruction notice credits the method, not a person', async () => {
         'Реконструкція може відрізнятися від історичного оригіналу та потребує додаткової перевірки.',
     ),
   );
-  assert(page.includes('Авторка проєкту, упорядниця та редакторка — Neteru.'));
+  assert(page.includes('Авторка проєкту, упорядниця та головна редакторка — Neteru.'));
+});
+
+test('the normalised transliteration is the default and carries no editorial marks', () => {
+  assert.equal(kemet.DEFAULT_SETTINGS.transliterationMode, 'normalized');
+  assert(kemet.DEFAULT_SETTINGS.transliteration);
+  const marks = /[()[\]{}⟨⟩⸢⸣⸮?⟦⟧`´]/;
+  for (const line of lines) {
+    assert(!marks.test(line.transliteration), line.id);
+    // The critical form is stored only when it adds something.
+    assert.notEqual(line.transliterationCritical, line.transliteration, line.id);
+  }
+  // Every mark that occurs in the data is explained in the legend.
+  const used = new Set(
+    lines.flatMap((l) => (l.transliterationCritical ?? '').match(new RegExp(marks, 'g')) ?? []),
+  );
+  const legend = kemet.CRITICAL_MARKS.map(([mark]) => mark).join('');
+  for (const mark of used) assert(legend.includes(mark), mark);
+});
+
+test('the critical mode shows the marks and notes, also in copied text', () => {
+  const settings = { ...kemet.DEFAULT_SETTINGS, transliterationMode: 'critical' };
+  const litany = texts.get('sekhmet');
+  const [plain] = kemet.visibleVerses(litany.lines, kemet.DEFAULT_SETTINGS);
+  const [critical] = kemet.visibleVerses(litany.lines, settings);
+  assert(plain.translit.includes('jr.t-Rꜥ.w') && !plain.criticalNote);
+  assert(critical.translit.includes('⟨⸮jr.t?⟩-Rꜥ.w') && critical.criticalNote);
+  assert.equal(critical.uk, plain.uk);
+  assert(plain.uk.includes('око Ра'));
+  const line = litany.lines.find((l) => l.id === 'sekhmet-12');
+  assert.equal(line.transliteration, 'ntṯ mw.t =w');
+  assert.equal(line.transliterationCritical, 'nt{j}(ṯ) mw.t =w');
+  const copy = (mode) => kemet.copyText(litany, [line], ['transliteration'], false, mode);
+  assert.equal(copy('critical'), line.transliterationCritical);
+  assert.equal(copy('normalized'), line.transliteration);
+  // A line without marks reads the same in both modes.
+  const same = litany.lines.find((l) => !l.transliterationCritical);
+  assert.equal(kemet.transliterationOf(same, 'critical'), same.transliteration);
+  assert.equal(
+    kemet.parseSettings('{"transliterationMode":"critical"}').transliterationMode,
+    'critical',
+  );
+  assert.equal(
+    kemet.parseSettings('{"transliterationMode":"x"}').transliterationMode,
+    'normalized',
+  );
+});
+
+test('the researched texts name their monument, and broken references are rejected', () => {
+  for (const [slug, number] of [
+    ['sekhmet', '1791'],
+    ['thoth', '10246'],
+    ['set', '60539'],
+  ])
+    assert(texts.get(slug).monument.inventory.includes(number), slug);
+  const sample = structuredClone(texts.get('set'));
+  sample.monument.references[0].kind = 'rumour';
+  assert.throws(() => kemet.parseText(sample));
 });
 
 test('home page cards are in step with the index', async () => {

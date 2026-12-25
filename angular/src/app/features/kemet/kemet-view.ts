@@ -1,5 +1,8 @@
 /** Pure presentation logic of the reading page: settings, filtering, statuses and copying. */
-import type { EgyptianVerse, GlyphStatus, KemetText } from './kemet.models';
+import type { EgyptianVerse, GlyphStatus, KemetText, ReferenceKind } from './kemet.models';
+
+export const TRANSLITERATION_MODES = ['normalized', 'critical'] as const;
+export type TransliterationMode = (typeof TRANSLITERATION_MODES)[number];
 
 export interface ReaderSettings {
   hieroglyphs: boolean;
@@ -13,13 +16,17 @@ export interface ReaderSettings {
   /** Shown line statuses; an empty list means all lines. */
   filter: readonly GlyphStatus[];
   glyphSize: number;
+  transliterationMode: TransliterationMode;
 }
 
-export type ReaderFlag = Exclude<keyof ReaderSettings, 'glyphSize' | 'filter'>;
+export type ReaderFlag = Exclude<
+  keyof ReaderSettings,
+  'glyphSize' | 'filter' | 'transliterationMode'
+>;
 
 export const DEFAULT_SETTINGS: ReaderSettings = {
   hieroglyphs: true,
-  transliteration: false,
+  transliteration: true,
   translationUk: true,
   translationDe: false,
   notes: false,
@@ -28,6 +35,7 @@ export const DEFAULT_SETTINGS: ReaderSettings = {
   hideReconstructed: false,
   filter: [],
   glyphSize: 2,
+  transliterationMode: 'normalized',
 };
 
 export const SETTING_LABELS: readonly [ReaderFlag, string][] = [
@@ -40,6 +48,39 @@ export const SETTING_LABELS: readonly [ReaderFlag, string][] = [
   ['statuses', 'Статуси достовірності'],
   ['hideReconstructed', 'Приховати знаки реконструкцій'],
 ];
+
+export const MODE_INFO: Record<TransliterationMode, { label: string; help: string }> = {
+  normalized: { label: 'Нормалізована', help: 'Для зручного читання, без позначок видання.' },
+  critical: {
+    label: 'Критична',
+    help: 'З позначками наукового видання та примітками про відновлені й втрачені місця.',
+  },
+};
+
+/** Legend of the critical mode. The marks are produced by scripts/kemet/corpus.py. */
+export const CRITICAL_MARKS: readonly [string, string][] = [
+  ['( )', 'неповно написане, доповнив видавець'],
+  ['⟨ ⟩', 'пропущене писарем, додав видавець'],
+  ['[ ]', 'втрачене, відновив видавець'],
+  ['[…]', 'лакуна: текст втрачено'],
+  ['⸢ ⸣', 'пошкоджене'],
+  ['⸮ ?', 'сумнівне читання'],
+  ['{ }', 'зайве, видавець відкидає'],
+  ['⟦ ⟧', 'закреслив писар'],
+  ['` ´', 'дописав писар'],
+];
+
+export const REFERENCE_LABELS: Record<ReferenceKind, string> = {
+  museum: 'Музей',
+  photo: 'Фотографія',
+  facsimile: 'Факсиміле',
+  edition: 'Наукове видання',
+  literature: 'Література',
+};
+
+export function transliterationOf(verse: EgyptianVerse, mode: TransliterationMode): string {
+  return (mode === 'critical' && verse.transliterationCritical) || verse.transliteration;
+}
 
 export const STATUS_INFO: Record<GlyphStatus, { icon: string; label: string; help: string }> = {
   original: { icon: '🟢', label: 'Повністю засвідчені', help: 'Знаки збігаються з джерелом.' },
@@ -95,6 +136,9 @@ export function parseSettings(stored: string | null): ReaderSettings {
       const flag = (value as Record<string, unknown>)[key];
       if (typeof flag === 'boolean') settings[key] = flag;
     }
+    const mode = (value as Record<string, unknown>)['transliterationMode'];
+    settings.transliterationMode =
+      TRANSLITERATION_MODES.find((item) => item === mode) ?? 'normalized';
     settings.filter = parseFilter(value as Record<string, unknown>);
     const size = (value as Record<string, unknown>)['glyphSize'];
     if (typeof size === 'number' && size >= 1.4 && size <= 3.6) settings.glyphSize = size;
@@ -110,6 +154,7 @@ export interface VerseView {
   signs: string;
   translit: string;
   uk: string;
+  criticalNote: string;
   /** The filters hide this line; it is shown only because the address points to it. */
   revealed: boolean;
 }
@@ -131,11 +176,13 @@ export function visibleVerses(
     const signs = hidden ? '' : verse.hieroglyphs;
     // Without signs the transliteration is the only Egyptian text of the line.
     const needsTranslit = settings.transliteration || (settings.hieroglyphs && !signs);
-    const translit = needsTranslit ? verse.transliteration : '';
+    const translit = needsTranslit ? transliterationOf(verse, settings.transliterationMode) : '';
     // A linked line must not be empty even when every kind of text is switched off.
     const needsUk = settings.translationUk || (number === linked && !signs && !translit);
     const uk = needsUk ? verse.translationUk : '';
-    views.push({ number, verse, signs, translit, uk, revealed: !passes });
+    const wantsNote = settings.notes || settings.transliterationMode === 'critical';
+    const criticalNote = (wantsNote && verse.criticalNotes) || '';
+    views.push({ number, verse, signs, translit, uk, criticalNote, revealed: !passes });
   });
   return views;
 }
@@ -159,11 +206,12 @@ export function copyText(
   verses: readonly EgyptianVerse[],
   parts: readonly CopyPart[],
   withSources = false,
+  mode: TransliterationMode = 'normalized',
 ): string {
   const body = verses
     .map((verse) =>
       parts
-        .map((part) => verse[part])
+        .map((part) => (part === 'transliteration' ? transliterationOf(verse, mode) : verse[part]))
         .filter(Boolean)
         .join('\n'),
     )

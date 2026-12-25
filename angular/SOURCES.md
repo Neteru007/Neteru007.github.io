@@ -105,6 +105,10 @@ Every line records where its signs come from (`glyphStatus`). Lines marked `reco
 
 The Ukrainian translations were prepared with an AI tool (Claude) from the German translations of the corpus; they are not an academic edition and are shared under the same licence. These are ancient texts, not the lyrics or recordings of the modern Omnisutra project.
 
+Each line has a normalised transliteration and, where the edition marks something, a critical one. Both are derived from the AED-TEI markup by `scripts/kemet/corpus.py`: the normalised form keeps what the editor supplied and leaves out what the editor or the scribe rejected; the critical form shows every mark and lacuna. `scripts/kemet/sync_transliteration.py` rewrites both fields, and the audit checks them.
+
+The monuments behind the Sekhmet-Bastet litany (Museo Egizio Cat. 1791), the Thoth hymn (British Museum EA 10246,3) and the Seth prayer (Cairo JdE 60539) are described in the `monument` field of their files, with links to museum records, photographs, facsimiles and editions. The research files and the list of open decisions are in `research/kemet/`.
+
 `scripts/kemet/audit_provenance.py` compares the published lines with a local corpus checkout. Signs that differ from AED-TEI are accepted only when `scripts/kemet/confirmed_exceptions.json` records exactly these signs for the same sentence and URL, with their origin and the way they were checked; a source URL alone confirms nothing. The Sekhmet-Bastet line above is the only exception so far.
 
 Terms shared by the library and the translator are kept in one place, `src/app/features/egyptian/glossary.data.ts`; the translator reads their spellings from it.

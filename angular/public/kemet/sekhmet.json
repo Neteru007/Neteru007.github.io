@@ -10,18 +10,60 @@
   "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MYTJUXR63ZH4FIUR4JB52RGOI4.xml",
   "note": "Назву тексту виправлено, а справжні ієрогліфи першого рядка надала Neteru. Решта рядків реконструйовані й можуть помітно відрізнятися від напису.",
   "noteUrl": "https://thesaurus-linguae-aegyptiae.de/sentence/token/IBUBd7UZr0eynEuTnXBSeeqeMlI",
+  "monument": {
+    "object": "Книга мертвих Іуефанха, папірусний сувій, курсивні ієрогліфи",
+    "collection": "Museo Egizio, Турин",
+    "inventory": "Cat. 1791 (Trismegistos 57201)",
+    "date": "Птолемеївський період, 332–31 до н. е.",
+    "origin": "імовірно, Фіви",
+    "passage": "Глава 164, стовпчики 1–8. Подано речення 3–7 і 10–15 із 42 за нумерацією корпусу; речення 8–9 в уривку пропущено.",
+    "references": [
+      {
+        "kind": "museum",
+        "title": "Картка папірусу Cat. 1791, Museo Egizio",
+        "url": "https://collezioni.museoegizio.it/en-GB/material/Cat_1791"
+      },
+      {
+        "kind": "photo",
+        "title": "Папірус Cat. 1791, глава 164, Museo Egizio (CC0)",
+        "url": "https://collezioni.museoegizio.it/public/objects/images/0013TZ_0DB58F5A04176A53E7105A93856FCA62_full.jpg"
+      },
+      {
+        "kind": "facsimile",
+        "title": "R. Lepsius, Das Todtenbuch der Ägypter nach dem hieroglyphischen Papyrus in Turin, Leipzig 1842, табл. LXXVIII",
+        "url": "https://archive.org/details/bub_gb_RQE2AQAAMAAJ/page/n204/mode/1up"
+      },
+      {
+        "kind": "edition",
+        "title": "B. Backes, цифрове видання глави 164, TLA / AED-TEI",
+        "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MYTJUXR63ZH4FIUR4JB52RGOI4.xml"
+      },
+      {
+        "kind": "edition",
+        "title": "Das altägyptische Totenbuch, паспорт папірусу TM 57201",
+        "url": "https://totenbuch.awk.nrw.de/objekt/tm57201"
+      },
+      {
+        "kind": "literature",
+        "title": "A. Wüthrich, Édition synoptique et traduction des chapitres supplémentaires du Livre des Morts 162 à 167, Wiesbaden 2015",
+        "url": "https://www.harrassowitz-verlag.de/titel_1179.ahtml"
+      }
+    ]
+  },
   "lines": [
     {
       "id": "sekhmet-3",
       "hieroglyphs": "𓇋𓈖𓆓𓁷𓍿 𓌂𓏏𓁐 𓎯𓏏𓏏𓁐 𓂀𓇳𓏤 𓎛𓈖𓅱𓏏 𓊹𓊹𓊹 𓍿𓄿𓇋 𓅓𓎛𓏏𓆃 𓎟𓏏 𓇋𓈖𓋴𓇋𓋳 𓎛𓈖𓅱𓏏 𓋑𓏏 𓋔𓏏 𓅱𓂝𓅱𓏏𓇋𓏏 𓁷 𓁶 𓈖 𓇋𓏏𓆑𓋴 𓈖𓈖 𓆣𓂋 𓊹𓊹𓊹 𓁷𓁶𓋴 𓅨𓂋𓏏 𓎛𓂓𓄿 𓅓 𓅱𓇋𓄿𓊞 𓈖 𓎛𓎛𓁨 𓆓𓋴𓂋𓏏 𓆼𓂝𓅱𓏥 𓅓 𓊨𓏏 𓋴𓎼𓂋 𓅐𓏏 𓈖 𓊪𓈙𓎡𓋴 𓈞𓏏𓇓𓏏 𓈖 𓊪𓂋𓉔𓈎 𓆣𓂋𓅱 𓎛𓈖𓅱𓏏 𓎟𓏏 𓇋𓊃𓉐𓏥 𓅐𓏏𓁐 𓅓 𓈌𓏏 𓈖𓏏 𓇯𓏏 𓉔𓂋𓅱 𓌸𓂋𓅱𓏏𓁐 𓏏𓇋𓏏𓇋𓏏 𓐍𓈖𓈖𓇋",
       "transliteration": "j:nḏ-ḥr =ṯ Sḫm.t Bꜣs.tt jr.t-Rꜥ.w ḥnw.t nṯr.pl ṯꜣi̯ mḥ.t nb.t jnsi̯ ḥnw.t ḥḏ.t dšr.t wꜥ.wtj.t ḥr tp n jti̯ =s nn ḫpr nṯr.pl ḥr-tp =s wr.t-ḥkꜣ m wjꜣ-n-ḥḥ ḏsr.t ḫꜥ.w m s.t sgr mw.t n Pšks ḥm.t-nsw.t n Prhq ḫpr.w ḥnw.t nb.t jz.pl Mw.t m ꜣḫ.t n.t p.t hru̯ Mr.wt tjtj.t ḫnnj",
+      "transliterationCritical": "j:nḏ-ḥr =ṯ Sḫm.t Bꜣs.tt ⟨⸮jr.t?⟩-Rꜥ.w ḥnw.t nṯr.pl ṯꜣi̯ mḥ.t nb(.t) jnsi̯ ḥnw.t ḥḏ.t dšr.t wꜥ.wtj(.t) ḥr tp n jti̯ =s nn ḫpr nṯr.pl ḥr-tp =s wr(.t)-ḥkꜣ m wjꜣ-n-ḥḥ ḏsr(.t) ḫꜥ(.w) m s.t sgr mw.t n Pšks ḥm.t-nsw.t n Prhq ḫpr.w ḥnw.t nb(.t) jz.pl Mw.t m ꜣḫ.t n.t p.t hru̯ Mr.wt tjtj(.t) ḫnnj",
       "translationUk": "Вітаю тебе, Сехмет-Бастет, око Ра, володарко богів, що взяла крило, пані червоної тканини, володарко білої та червоної корон, єдина на чолі свого батька, над якою не владен жоден бог, велика чарами в барці мільйонів, неприступна з’явою в місці тиші, мати Пшкса, царська дружина Прхка, образ володарки, пані гробниць, Мут на небосхилі, Вдоволена, Мерет, що придушує заколот!",
       "translationDe": "Sei gegrüßt, Sachmet, Bastet, Auge des Re, Gebieterin der Götter, die die Schwinge genommen hat, Herrin des roten Stoffs, Gebieterin der Weißen und Roten Krone, Einzigartige am Kopf ihres Vaters, von keinem Gott zu beherrschen (\"ohne daß Götter entstehen, die sie übertreffen\"), Große Zauberreiche in der Barke der Million(en), von unnahbarer Erscheinung im Ort der Stille, Mutter des Šks, Königsgemahlin des Rhq, Erscheinungsform der Gebieterin, der Herrin der Gräber, Mut im Horizont des Himmels, Zufriedene, Meret, die den Aufruhr niederschlägt!",
       "sourceUrl": "https://thesaurus-linguae-aegyptiae.de/sentence/token/IBUBd7UZr0eynEuTnXBSeeqeMlI",
       "tlaSentenceId": "IBUBd7JJ6EcqvUjAkKW3daJAs5M",
       "glyphStatus": "original",
       "reviewStatus": "draft",
-      "editorialNotes": "Ієрогліфи цього рядка надала Neteru за сторінкою речення в Thesaurus Linguae Aegyptiae."
+      "editorialNotes": "Ієрогліфи цього рядка надала Neteru за сторінкою речення в Thesaurus Linguae Aegyptiae.",
+      "criticalNotes": "Слово jr.t («око») додав видавець корпусу і сам позначив як сумнівне. На фотографії папірусу окремого знака ока не видно, лише знаки імені Ра. Імена Pšks і Prhq не мають словникової леми, голосні в них невідомі."
     },
     {
       "id": "sekhmet-4",
@@ -63,6 +105,7 @@
       "id": "sekhmet-7",
       "hieroglyphs": "𓅓𓏲𓏏𓁐 𓏶𓅓𓏭𓇋𓇋𓏏𓊮 𓂜𓏏𓏭𓅪 𓊃𓊪𓊗𓏪 𓋴 𓏶𓅓",
       "transliteration": "ntṯ wnm.yt jw.tj zp =s jm.j",
+      "transliterationCritical": "nt(ṯ) wnm.yt jw.tj zp =s jm.j",
       "translationUk": "Ти — пожираюче полум’я, що не лишає нічого.",
       "translationDe": "Du bist die verzehrende Flamme, die keinen Rest übrigläßt (\"die ohne ihren dazugehörigen Rest ist\").",
       "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MYTJUXR63ZH4FIUR4JB52RGOI4.xml?plain=1#L214",
@@ -75,6 +118,7 @@
       "id": "sekhmet-10",
       "hieroglyphs": "𓀢 𓈖 𓍿 𓈖𓆱𓐍𓏏𓀜 𓂋 𓊹𓊹𓊹𓅆𓏫",
       "transliteration": "jꜣ.w n =ṯ nḫt.t r nṯr.pl",
+      "transliterationCritical": "j(ꜣ).w n =ṯ nḫt.t r nṯr.pl",
       "translationUk": "Хвала тобі, переможнішій за богів!",
       "translationDe": "Preis dir, die siegreicher ist als die Götter!",
       "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MYTJUXR63ZH4FIUR4JB52RGOI4.xml?plain=1#L253",
@@ -87,6 +131,7 @@
       "id": "sekhmet-11",
       "hieroglyphs": "𓉔𓄿𓈖𓏌𓏲𓀤𓀁𓏫 𓈖 𓍿 𓋴𓋴𓈖𓏌𓏲𓅆𓅆𓏫 𓅡𓏤𓅆𓏫 𓋹𓈖𓐍𓏲𓀀𓏥 𓈖𓏏𓏭 𓅓 𓌥𓃀𓏏𓉐 𓋴𓈖𓏥 𓅓 𓀢 𓈖 𓈙𓆑𓏭𓇋𓇋𓏏𓏰𓏛𓏥 𓍿",
       "transliteration": "hnw n =ṯ ḫmn.w bꜣ.pl ꜥnḫ.pl n.tj m ḏbꜣ.t =sn m jꜣ.w n šfy.t =ṯ",
+      "transliterationCritical": "hnw n =ṯ ḫmn.w bꜣ.pl ꜥnḫ.pl n.tj m ḏbꜣ.t =sn m jꜣ.w n šf(y).t =ṯ",
       "translationUk": "Вісім богів, живі душі-ба у своїх святилищах, радіють тобі, прославляючи твою велич.",
       "translationDe": "Die Achtheit, die lebendigen Bas, die in ihren Schreinen sind, jubeln dir zu als Preisung deines Ansehens.",
       "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MYTJUXR63ZH4FIUR4JB52RGOI4.xml?plain=1#L261",
@@ -98,19 +143,22 @@
     {
       "id": "sekhmet-12",
       "hieroglyphs": "𓅓𓏲𓏏𓁐 𓅐𓏏𓁐 𓅱",
-      "transliteration": "ntjṯ mw.t =w",
+      "transliteration": "ntṯ mw.t =w",
+      "transliterationCritical": "nt{j}(ṯ) mw.t =w",
       "translationUk": "Ти їхня мати.",
       "translationDe": "Du bist ihre Mutter.",
       "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MYTJUXR63ZH4FIUR4JB52RGOI4.xml?plain=1#L279",
       "tlaSentenceId": "IBUBd05jISHDcEfWgSEmYRKnY6k",
       "glyphStatus": "reconstructed",
       "reviewStatus": "draft",
-      "editorialNotes": "Знаки складено з найчастіших написань тих самих слів в інших текстах корпусу."
+      "editorialNotes": "Знаки складено з найчастіших написань тих самих слів в інших текстах корпусу.",
+      "criticalNotes": "На папірусі написано ntj. Видавець відкидає j і читає займенник ntṯ, «ти» до богині."
     },
     {
       "id": "sekhmet-13",
       "hieroglyphs": "𓅓𓏲𓏏𓁐 𓆷𓄿𓂝𓏛 𓋴𓈖𓏥 𓁹 𓈖 𓋴𓈖𓏥 𓊨𓏏𓉐 𓊵𓏏𓊪 𓅓 𓇼𓄿𓏲𓏏𓉐𓅆 𓈙𓇾𓏴𓏏",
       "transliteration": "ntṯ šꜣꜥ =sn jri̯ n =sn s.t ḥtp m Dꜣ.t štꜣ.t",
+      "transliterationCritical": "nt(ṯ) šꜣꜥ =sn jri̯ n =sn s.t ḥtp m Dꜣ.t štꜣ.t",
       "translationUk": "Ти їхній початок, що приготувала їм місце спочинку в таємному потойбіччі.",
       "translationDe": "Du bist ihr Anbeginn, die ihnen einen Platz bereitet hat, um sich in der geheimen Unterwelt niederzulassen.",
       "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MYTJUXR63ZH4FIUR4JB52RGOI4.xml?plain=1#L284",
@@ -123,13 +171,15 @@
       "id": "sekhmet-14",
       "hieroglyphs": "𓋴𓏲𓍑𓄿𓏛 𓌟𓏤𓄹𓏥 𓅱 𓏲𓍑𓄿𓏛 𓅱 𓂋 𓁷𓂋𓏲𓐡𓀜",
       "transliteration": "swḏꜣ qs.pl =w wḏꜣ =w r ḥr.w",
+      "transliterationCritical": "swḏꜣ qs.pl =(w) wḏꜣ =w r ḥr(.w)",
       "translationUk": "Збережи їхні кістки цілими, щоб вони були захищені від жахіття!",
       "translationDe": "Erhalte (ihre) Knochen heil, so daß sie heil gegen den Schrecken (scil.: das Schreckliche) sind!",
       "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MYTJUXR63ZH4FIUR4JB52RGOI4.xml?plain=1#L297",
       "tlaSentenceId": "IBUBd3l231Tf6Ef7naeJ8WJpvhQ",
       "glyphStatus": "reconstructed",
       "reviewStatus": "draft",
-      "editorialNotes": "Знаки складено з найчастіших написань тих самих слів в інших текстах корпусу."
+      "editorialNotes": "Знаки складено з найчастіших написань тих самих слів в інших текстах корпусу.",
+      "criticalNotes": "Суфікс =w після слова «кістки» на папірусі не виписано; його доповнив видавець. Друге =w написано."
     },
     {
       "id": "sekhmet-15",

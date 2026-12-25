@@ -43,6 +43,23 @@
             {{ option[1] }}
           </label>
         }
+        <fieldset class="modes">
+          <legend>Вид транслітерації</legend>
+          @for (mode of modes; track mode) {
+            <label>
+              <input
+                type="radio"
+                name="transliteration-mode"
+                [checked]="settings().transliterationMode === mode"
+                (change)="chooseMode(mode)"
+              />
+              <span>
+                {{ modeInfo[mode].label }}
+                <span class="note">{{ modeInfo[mode].help }}</span>
+              </span>
+            </label>
+          }
+        </fieldset>
         <label>
           Розмір ієрогліфів
           <input
@@ -98,6 +115,19 @@
           }
         </div>
       </details>
+      @if (settings().transliterationMode === 'critical') {
+        <details class="settings" open>
+          <summary>Позначки критичної транслітерації</summary>
+          <dl class="marks">
+            @for (mark of marks; track mark[0]) {
+              <div>
+                <dt>{{ mark[0] }}</dt>
+                <dd>{{ mark[1] }}</dd>
+              </div>
+            }
+          </dl>
+        </details>
+      }
       <p class="copied" role="status">{{ copied() }}</p>
 
       <ol class="verses">
@@ -139,6 +169,9 @@
             @if (settings().translationDe && view.verse.translationDe) {
               <p class="translit" lang="de">{{ view.verse.translationDe }}</p>
             }
+            @if (view.criticalNote) {
+              <p class="note">{{ view.criticalNote }}</p>
+            }
             @if (settings().notes && view.verse.editorialNotes) {
               <p class="note">{{ view.verse.editorialNotes }}</p>
             }
@@ -174,9 +207,42 @@
         }
       </ol>
 
+      @if (item.monument; as monument) {
+        <section class="monument">
+          <h2>Пам’ятка</h2>
+          <dl>
+            <dt>Предмет</dt>
+            <dd>{{ monument.object }}</dd>
+            <dt>Зберігається</dt>
+            <dd>{{ monument.collection }}, {{ monument.inventory }}</dd>
+            <dt>Час</dt>
+            <dd>{{ monument.date }}</dd>
+            <dt>Походження</dt>
+            <dd>{{ monument.origin }}</dd>
+            <dt>Уривок</dt>
+            <dd>{{ monument.passage }}</dd>
+          </dl>
+          <h3>Зображення, видання й література</h3>
+          <ul>
+            @for (reference of monument.references; track reference.title) {
+              <li>
+                {{ referenceLabels[reference.kind] }}:
+                @if (reference.url) {
+                  <a [href]="reference.url" target="_blank" rel="noopener"
+                    >{{ reference.title }} ↗</a
+                  >
+                } @else {
+                  {{ reference.title }}
+                }
+              </li>
+            }
+          </ul>
+        </section>
+      }
+
       <section class="source">
         <h2>Звідки текст</h2>
-        <p>Авторка проєкту, упорядниця та редакторка — Neteru.</p>
+        <p>Авторка проєкту, упорядниця та головна редакторка — Neteru.</p>
         <p>Джерело — Thesaurus Linguae Aegyptiae / AED-TEI.</p>
         <p>
           Український переклад підготовлено за матеріалами наукового корпусу з використанням його

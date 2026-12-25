@@ -12,7 +12,8 @@
     {
       "id": "isis-59",
       "hieroglyphs": "𓇉𓄿𓁶 𓌳𓂂𓂂 𓈖𓏥 𓏲𓏏 𓏇𓇋 𓇋𓂂𓏲𓀾 𓎡 𓂉",
-      "transliteration": "ḥꜣ mꜣꜣ =n tw mjm jr.w =k ḫnt.j",
+      "transliteration": "ḥꜣ mꜣꜣ =n tw m jr.w =k ḫnt.j",
+      "transliterationCritical": "ḥꜣ mꜣꜣ =n tw {mj}⟨m⟩ jr.w =k ḫnt.j",
       "translationUk": "О, якби ми могли побачити тебе в твоєму колишньому образі!",
       "translationDe": "\"Ach, könnten wir dich (doch) in deiner früheren Gestalt sehen!\"",
       "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/45APBFH7ENHZVHELL64L5XSRBY.xml?plain=1#L642",
@@ -23,7 +24,8 @@
     {
       "id": "isis-60",
       "hieroglyphs": "𓏇𓇋 𓌻𓂋𓏲𓏏𓀁 𓀀 𓌳𓂂𓂂 𓎡",
-      "transliteration": "mj mrwti̯ =j mꜣꜣ =k",
+      "transliteration": "mj mri̯ =j mꜣꜣ =k",
+      "transliterationCritical": "mj mr{wt}i̯ =j mꜣꜣ =k",
       "translationUk": "Як я жадаю тебе побачити!",
       "translationDe": "\"Wie (sehr) wünsche ich, dich zu sehen!\"",
       "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/45APBFH7ENHZVHELL64L5XSRBY.xml?plain=1#L653",
@@ -46,6 +48,7 @@
       "id": "isis-62",
       "hieroglyphs": "… 𓁷𓏤𓐠𓏤 𓌻𓂋𓏲𓏏𓀁 𓎡 𓁷𓂋𓈐𓂻𓏲𓏏",
       "transliteration": "jw =j ḥr-sꜣ mrw.t =k ḥri̯.ṱ",
+      "transliterationCritical": "⟨jw⟩ =⟨j⟩ ḥr-sꜣ mrw.t =k ḥri̯.ṱ",
       "translationUk": "Я тужу за твоєю любов’ю, а ти тримаєшся далеко!",
       "translationDe": "\"〈Ich sehne mich〉 nach deiner Liebe, (aber) du hälst dich fern!\"",
       "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/45APBFH7ENHZVHELL64L5XSRBY.xml?plain=1#L671",
