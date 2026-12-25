@@ -1,0 +1,193 @@
+{
+  "slug": "osiris",
+  "group": "",
+  "deity": "Осіріс",
+  "glyph": "𓊨𓁹",
+  "title": "Гімн Осірісу",
+  "about": "Хвала володарю Абідоса зі стели Венемі.",
+  "source": "Гімн на стелі Венемі (Ганновер 1976.80a)",
+  "edition": "Peter Dils",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3XSNEMZSXVGZBB5A5TGXLLGJCQ.xml",
+  "lines": [
+    {
+      "id": "osiris-4",
+      "hieroglyphs": "𓇋𓐩 𓁷𓏤 𓎢 𓊩𓁹 𓅭 𓏌𓏏𓇯 𓎟 𓄏𓄏 𓀠 𓄿𓏏𓆑",
+      "transliteration": "j:nḏ ḥr =k Wsjr zꜣ Nw.t nb ꜥb.du qꜣ ꜣtf",
+      "translationUk": "Вітаю тебе, Осірісе, сину Нут, володарю двох рогів, з високою короною атеф,",
+      "translationDe": "Sei gegrüßt, Osiris, Sohn der Nut, Herr der beiden Hörner, mit hoher Atef-Krone,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3XSNEMZSXVGZBB5A5TGXLLGJCQ.xml?plain=1#L161",
+      "tlaSentenceId": "IBUBd97pIlcq0UfrrzFYj7IGaSg",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "osiris-5",
+      "hieroglyphs": "𓂋𓂝𓇋𓇋 𓈖 𓆑 𓅨𓂋𓂋𓏏𓋑 𓄫𓄣 𓅓𓂸𓏛 𓇷𓏏𓊹𓊹𓊹",
+      "transliteration": "rdi̯.y n =f wrr.t ꜣw.t-jb m-bꜣḥ Psḏ.t",
+      "translationUk": "кому дано корону веререт і радість перед Дев’яткою богів;",
+      "translationDe": "dem die Wereret-Krone und Freude in Anwesenheit der Götterneunheit gegeben wurde,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3XSNEMZSXVGZBB5A5TGXLLGJCQ.xml?plain=1#L173",
+      "tlaSentenceId": "IBUBdxQCAt6lg0i9jNWso8sKQAY",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "osiris-6",
+      "hieroglyphs": "𓂋𓂝𓈖 𓍃𓅓 𓄃𓏏𓏛 𓆑 𓅓 𓄣𓏤 𓈖 𓂋𓍿𓀀𓁐𓏥 𓊹𓊹𓊹 𓅜𓅱𓏥 𓅓𓏏𓀐𓏥",
+      "transliteration": "rdi̯.n Tm šf.yt =f m jb n rmṯ.pl nṯr.pl ꜣḫ.w.pl mwt.pl",
+      "translationUk": "чию гідність Атум вклав у серця людей, богів, духів-ах і померлих;",
+      "translationDe": "dessen Würde Atum gegeben hat in die Herzen der Menschen, Götter, Ach-Geister und Toten,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3XSNEMZSXVGZBB5A5TGXLLGJCQ.xml?plain=1#L183",
+      "tlaSentenceId": "IBUBd67NJMNWjk5bmHkb9B8b0tM",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "osiris-7",
+      "hieroglyphs": "𓂋𓂝𓇋𓇋 𓈖 𓆑 𓋾𓏏𓏛 𓅓 𓉺𓏌𓊖 𓉻 𓆣𓅱 𓅓 𓊽𓊽𓅱𓊖",
+      "transliteration": "rdi̯.y n =f ḥqꜣ.t m Jwn.w ꜥꜣ ḫpr.w m Ḏd.w",
+      "translationUk": "кому дано владу в Геліополі, великий образом у Бусірісі,",
+      "translationDe": "dem die Herrschaft in Heliopolis gegeben wurde, groß an Gestalt in Busiris,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3XSNEMZSXVGZBB5A5TGXLLGJCQ.xml?plain=1#L197",
+      "tlaSentenceId": "IBUBd4NdhNeRYkN4pbgTjRCZhv8",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "osiris-8",
+      "hieroglyphs": "𓎟 𓅾 𓅓 𓈏𓏏𓏥 𓉻 𓈖𓂋𓅱 𓅓 𓂋𓍬𓏥𓈉",
+      "transliteration": "nb snḏ m jꜣ.t.pl ꜥꜣ nr.w m Rʾ-sṯꜣ.pl",
+      "translationUk": "володар трепету на пагорбах, великий жахом у Ро-Сетау,",
+      "translationDe": "Herr der Furchtbarkeit auf den Hügeln, groß an Schrecken in Rosetau,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3XSNEMZSXVGZBB5A5TGXLLGJCQ.xml?plain=1#L210",
+      "tlaSentenceId": "IBUBd3HFe6KYFU7gruQw1u0S1gM",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "osiris-9",
+      "hieroglyphs": "𓎟 𓌂𓏤𓏥 𓅓 𓍿𓇑𓇑𓈖𓏏𓉐",
+      "transliteration": "nb sḫm.pl m Ṯnn.t",
+      "translationUk": "володар сил у святилищі Тьєненет,",
+      "translationDe": "Herr der Mächte im Tjenenet-Heiligtum,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3XSNEMZSXVGZBB5A5TGXLLGJCQ.xml?plain=1#L220",
+      "tlaSentenceId": "IBUBdQl7Tf8sykEVipSp9kzuHpM",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "osiris-10",
+      "hieroglyphs": "𓉻 𓌻𓂋𓅱𓏏 𓅓 𓁶𓏤𓇿𓈇𓏤",
+      "transliteration": "ꜥꜣ mrw.t m tp-tꜣ",
+      "translationUk": "великий любов’ю під час земного життя,",
+      "translationDe": "groß an Beliebtheit während des Erdendaseins,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3XSNEMZSXVGZBB5A5TGXLLGJCQ.xml?plain=1#L226",
+      "tlaSentenceId": "IBUBd2ZjVG3gvk6FhrVGM37wD7E",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "osiris-11",
+      "hieroglyphs": "𓎟 𓋴𓆼𓀁 𓄤 𓅓 𓉦𓏏𓉐",
+      "transliteration": "nb sḫꜣ nfr m ꜥḥ.t",
+      "translationUk": "володар доброї пам’яті в палаці,",
+      "translationDe": "Herr mit gutem Gedenken im Palast,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3XSNEMZSXVGZBB5A5TGXLLGJCQ.xml?plain=1#L233",
+      "tlaSentenceId": "IBUBdxmzG8ykmUCEpq1MRPalhrc",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "osiris-12",
+      "hieroglyphs": "𓉻 𓈍𓂝𓅱𓏛𓏥 𓅓 𓍋𓃀𓈋𓊖",
+      "transliteration": "ꜥꜣ ḫꜥ.w.pl m ꜣbḏw",
+      "translationUk": "великий появами в Абідосі,",
+      "translationDe": "groß an Erscheinungen in Abydos,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3XSNEMZSXVGZBB5A5TGXLLGJCQ.xml?plain=1#L240",
+      "tlaSentenceId": "IBUBd7MvHJvcPUWSsaavLTXtt84",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "osiris-13",
+      "hieroglyphs": "𓂋𓂝𓇋𓇋 𓈖 𓆑 … 𓅓𓂸𓏛 𓇷𓏏𓊹𓊹𓊹 𓋬𓇋",
+      "transliteration": "rdi̯.y n =f mꜣꜥ-ḫrw m-bꜣḥ Psḏ.t dmḏ.tj",
+      "translationUk": "кому дано виправдання перед зібраною Дев’яткою богів;",
+      "translationDe": "dem Rechtfertigung gegeben wurde in Anwesenheit der versammelten Götterneunheit,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3XSNEMZSXVGZBB5A5TGXLLGJCQ.xml?plain=1#L246",
+      "tlaSentenceId": "IBUBd6OovW16NU6zhI7exNSWGbA",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "osiris-14",
+      "hieroglyphs": "𓌙𓏛 𓈖 𓆑 𓄬𓏏𓏥 𓅓 … 𓉻 𓏶𓅓𓏏 𓁷𓏤𓅨𓂋",
+      "transliteration": "qmꜣ n =f šꜥ.t.pl m wsḫ.t ꜥꜣ.t jm.j.t Ḥr-wr",
+      "translationUk": "для кого вчинено побоїще у великій залі, що в Гервері;",
+      "translationDe": "dem ein Gemetzel angerichtet wurde in der großen Halle, die in Herwer ist,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3XSNEMZSXVGZBB5A5TGXLLGJCQ.xml?plain=1#L256",
+      "tlaSentenceId": "IBUBd6Wr3i90QkVqgxh0ObmRWtU",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "osiris-15",
+      "hieroglyphs": "𓈖𓂋𓂋𓅱 𓈖 𓆑 𓌂𓏤𓏥 𓉻",
+      "transliteration": "nrr.w n =f sḫm.pl ꜥꜣ.pl",
+      "translationUk": "перед ким тремтять великі сили,",
+      "translationDe": "vor dem die großen Mächte erschaudern,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3XSNEMZSXVGZBB5A5TGXLLGJCQ.xml?plain=1#L267",
+      "tlaSentenceId": "IBUBd39AgCzEJEkJhtH1rDve4eA",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "osiris-16",
+      "hieroglyphs": "𓊢𓅱 𓈖 𓆑 𓅨𓂋𓅱𓏥 𓁷𓏤 𓏏𓌳𓄿𓎅𓏪 𓋴𓈖𓏥",
+      "transliteration": "ꜥḥꜥ.w n =f wr.w.pl ḥr tmꜣ.w.pl =sn",
+      "translationUk": "заради кого вельможі встають зі своїх циновок,",
+      "translationDe": "für den sich die Großen von ihren Matten erheben,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3XSNEMZSXVGZBB5A5TGXLLGJCQ.xml?plain=1#L275",
+      "tlaSentenceId": "IBUBdwfyX1wo60wTtQHYF7nWOJM",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "osiris-17",
+      "hieroglyphs": "𓂋𓂝𓈖 𓆄𓅱 𓅾 𓆑 𓌙𓏛𓈖 𓏏𓆑𓈖𓏏𓁐 𓄃𓏏𓏛 𓆑",
+      "transliteration": "rdi̯.n Šw snḏ =f qmꜣ.n Tfn.t šf.yt =f",
+      "translationUk": "кому Шу дав його грізність, чию гідність створила Тефнут,",
+      "translationDe": "dessen Furchtbarkeit Schu gegeben hat, dessen Würde Tefnut geschaffen hat,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3XSNEMZSXVGZBB5A5TGXLLGJCQ.xml?plain=1#L284",
+      "tlaSentenceId": "IBUBd8lC5LD7BEkDpVQxtPn76Fs",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "osiris-18",
+      "hieroglyphs": "… 𓈖 𓆑 𓇋𓏏𓂋𓏏𓉐𓉐 𓅓𓎡𓋴𓅱𓀓",
+      "transliteration": "jyi̯.n n =f jtr.du m-ks.w",
+      "translationUk": "до кого обидва святилища країни приходять, схилившись.",
+      "translationDe": "zu dem die beiden Landesheiligtümer [in] Ver[beu]gung [kommen(?)].",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3XSNEMZSXVGZBB5A5TGXLLGJCQ.xml?plain=1#L294",
+      "tlaSentenceId": "IBUBd9SvrFi0S0IWuQWWBUkDhUM",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "osiris-19",
+      "hieroglyphs": "𓊪𓅮𓄿 𓊪𓅱 𓊨𓁹 𓇋𓍘𓇋𓇋 𓊹𓊹𓊹 𓌂 … 𓅓 𓊪𓏏𓇯 𓋾 𓋹𓈖𓐍𓅱",
+      "transliteration": "pꜣ pw Wsjr jty nṯr.pl sḫm ꜥꜣ m p.t ḥqꜣ ꜥnḫ.pl",
+      "translationUk": "Такий Осіріс — владика богів, великий могутній на небі, правитель живих.",
+      "translationDe": "Ein solcher ist Osiris, der Fürst der Götter, der große Mächtige am Himmel, der Herrscher der Lebenden.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3XSNEMZSXVGZBB5A5TGXLLGJCQ.xml?plain=1#L302",
+      "tlaSentenceId": "IBUBd3chKDN9QE5JkUUzEmNRpDM",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    }
+  ]
+}

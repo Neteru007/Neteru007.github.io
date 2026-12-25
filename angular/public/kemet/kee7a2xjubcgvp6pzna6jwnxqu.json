@@ -1,1 +1,93 @@
-{"slug":"kee7a2xjubcgvp6pzna6jwnxqu","group":"Боги","deity":"","glyph":"","title":"Поклоніння Упуауту (стела Сенусерта)","about":"","source":"Назва в корпусі: «〈Stele des Senweseret (Wien ÄS 198)〉»","edition":"Alexander Schütze","url":"https://github.com/simondschweitzer/aed-tei/blob/master/files/KEE7A2XJUBCGVP6PZNA6JWNXQU.xml","lines":[{"egy":"𓂧𓍯𓄿𓇼𓀢 𓄋𓊪𓏏 𓎟𓇿𓈇𓏤𓂦𓈉 𓇋𓈖 𓄙𓅱𓀁𓈖𓅷𓏏𓏤 𓄊𓋴𓂋𓏏𓊃𓈖 𓆓𓂧 𓆑","translit":"dwꜣ Wpi̯-wꜣ.t.pl nb-Tꜣ-ḏsr jn wḥm.w-n-ṯꜣ.tj S-n-wsr.t ḏd =f","uk":"Поклоніння Упуауту, володарю Таджесера, від речника візира Сенусерта, який каже:"},{"egy":"𓇋𓐩𓆓𓏌𓏛 … 𓎡 𓄋𓊪𓈐𓏥 𓂓𓃒𓊵𓏏𓊪𓏏𓏒𓏥 𓎟𓆓𓆑𓄿𓅮𓏛𓏥","translit":"j:nḏ ḥr =k Wpi̯-wꜣ.t.pl kꜣ-ḥtp.t.pl nb-ḏfꜣ.pl","uk":"Вітаю тебе, Упуауте, бику жертовних дарів, володарю наїдків,"},{"egy":"𓉻𓂝𓄿𓏛 𓅨𓂋𓂋𓏏𓋑 𓉐𓂋𓂻 𓅓 𓄡𓏏𓏤 𓊏𓊪𓂟 𓆑 𓅨𓂋𓂋𓏏𓋑","translit":"ꜥꜣ wrr.t pri̯ m ẖ.t šzp =f wrr.t","uk":"з великою короною веререт, що вийшов із материнського лона, отримавши корону веререт,"},{"egy":"𓊹 … 𓉐𓂋𓂻 𓋴𓐟𓄿𓀁","translit":"nṯr sms.w pri̯ sꜣ.w","uk":"найстарший боже, що вийшов мудрим,"},{"egy":"𓌉𓅱𓏛𓈖 𓈖 𓆑 𓅬𓃀𓀭 𓃛𓂝𓏏𓏛𓏥 𓆑","translit":"wḏ.n n =f Gb jwꜥ.wt.pl =f","uk":"якому Геб передав свою спадщину,"},{"egy":"… 𓎟𓂋𓊃𓏏𓊪","translit":"nṯr-ꜥꜣ nb-Rʾ-stꜣ.w","uk":"великий боже, володарю Ро-Сетау."},{"egy":"𓂞 𓎡 𓅱𓀀 𓅓𓅓𓂞𓇋 𓋴𓅱𓂻𓏥𓌞𓏪𓅱 𓋴𓂝𓎛𓀭𓏪 𓏶𓅓𓅱𓏪𓆱𓐍𓏏𓂻 𓎡𓀀𓏤","translit":"di̯ =k wj m-m-di̯ šms.w.pl sꜥḥ.pl jm.j.w.pl-ḫt =k","uk":"Прийми мене до числа супутників і вельмож, що за тобою."}]}
+{
+  "slug": "kee7a2xjubcgvp6pzna6jwnxqu",
+  "group": "Боги",
+  "deity": "",
+  "glyph": "",
+  "title": "Поклоніння Упуауту (стела Сенусерта)",
+  "about": "",
+  "source": "Назва в корпусі: «〈Stele des Senweseret (Wien ÄS 198)〉»",
+  "edition": "Alexander Schütze",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/KEE7A2XJUBCGVP6PZNA6JWNXQU.xml",
+  "lines": [
+    {
+      "id": "kee7a2xjubcgvp6pzna6jwnxqu-1",
+      "hieroglyphs": "𓂧𓍯𓄿𓇼𓀢 𓄋𓊪𓏏 𓎟𓇿𓈇𓏤𓂦𓈉 𓇋𓈖 𓄙𓅱𓀁𓈖𓅷𓏏𓏤 𓄊𓋴𓂋𓏏𓊃𓈖 𓆓𓂧 𓆑",
+      "transliteration": "dwꜣ Wpi̯-wꜣ.t.pl nb-Tꜣ-ḏsr jn wḥm.w-n-ṯꜣ.tj S-n-wsr.t ḏd =f",
+      "translationUk": "Поклоніння Упуауту, володарю Таджесера, від речника візира Сенусерта, який каже:",
+      "translationDe": "Anbeten des Upuaut, des Herrn von Tadjeser, durch den Sprecher des Wesirs, Senweseret, wobei er sagt:",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/KEE7A2XJUBCGVP6PZNA6JWNXQU.xml?plain=1#L138",
+      "tlaSentenceId": "IBUBd3HQMCcn6krvuK8aALQWOPA",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "kee7a2xjubcgvp6pzna6jwnxqu-2",
+      "hieroglyphs": "𓇋𓐩𓆓𓏌𓏛 … 𓎡 𓄋𓊪𓈐𓏥 𓂓𓃒𓊵𓏏𓊪𓏏𓏒𓏥 𓎟𓆓𓆑𓄿𓅮𓏛𓏥",
+      "transliteration": "j:nḏ ḥr =k Wpi̯-wꜣ.t.pl kꜣ-ḥtp.t.pl nb-ḏfꜣ.pl",
+      "translationUk": "Вітаю тебе, Упуауте, бику жертовних дарів, володарю наїдків,",
+      "translationDe": "Sei gegrüßt, Upuaut, Stier der Opfergaben, Herr der Speisen,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/KEE7A2XJUBCGVP6PZNA6JWNXQU.xml?plain=1#L150",
+      "tlaSentenceId": "IBUBd1YHXsuN5EoEuwcLq2zH2q0",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "kee7a2xjubcgvp6pzna6jwnxqu-3",
+      "hieroglyphs": "𓉻𓂝𓄿𓏛 𓅨𓂋𓂋𓏏𓋑 𓉐𓂋𓂻 𓅓 𓄡𓏏𓏤 𓊏𓊪𓂟 𓆑 𓅨𓂋𓂋𓏏𓋑",
+      "transliteration": "ꜥꜣ wrr.t pri̯ m ẖ.t šzp =f wrr.t",
+      "translationUk": "з великою короною веререт, що вийшов із материнського лона, отримавши корону веререт,",
+      "translationDe": "mit großer Wereret-Krone, der aus dem Mutterleib herausgekommen ist, indem er die Wereret-Krone empfangen hat,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/KEE7A2XJUBCGVP6PZNA6JWNXQU.xml?plain=1#L158",
+      "tlaSentenceId": "IBUBd66yEwpuxkPbr94ITdk5zWc",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "kee7a2xjubcgvp6pzna6jwnxqu-4",
+      "hieroglyphs": "𓊹 … 𓉐𓂋𓂻 𓋴𓐟𓄿𓀁",
+      "transliteration": "nṯr sms.w pri̯ sꜣ.w",
+      "translationUk": "найстарший боже, що вийшов мудрим,",
+      "translationDe": "ältester Gott, der weise herausgekommen ist,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/KEE7A2XJUBCGVP6PZNA6JWNXQU.xml?plain=1#L170",
+      "tlaSentenceId": "IBUBdWBIqtUdPkLrnBXKMm8Q3JY",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "kee7a2xjubcgvp6pzna6jwnxqu-5",
+      "hieroglyphs": "𓌉𓅱𓏛𓈖 𓈖 𓆑 𓅬𓃀𓀭 𓃛𓂝𓏏𓏛𓏥 𓆑",
+      "transliteration": "wḏ.n n =f Gb jwꜥ.wt.pl =f",
+      "translationUk": "якому Геб передав свою спадщину,",
+      "translationDe": "dem Geb sein Erbe überantwortet hat,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/KEE7A2XJUBCGVP6PZNA6JWNXQU.xml?plain=1#L176",
+      "tlaSentenceId": "IBUBd2V0Cw5n506CuAusjqhm7pg",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "kee7a2xjubcgvp6pzna6jwnxqu-6",
+      "hieroglyphs": "… 𓎟𓂋𓊃𓏏𓊪",
+      "transliteration": "nṯr-ꜥꜣ nb-Rʾ-stꜣ.w",
+      "translationUk": "великий боже, володарю Ро-Сетау.",
+      "translationDe": "großer Gott, Herr von Rosetau.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/KEE7A2XJUBCGVP6PZNA6JWNXQU.xml?plain=1#L185",
+      "tlaSentenceId": "IBUBdz4otWzPlEV4qr5u3v6j4Is",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "kee7a2xjubcgvp6pzna6jwnxqu-7",
+      "hieroglyphs": "𓂞 𓎡 𓅱𓀀 𓅓𓅓𓂞𓇋 𓋴𓅱𓂻𓏥𓌞𓏪𓅱 𓋴𓂝𓎛𓀭𓏪 𓏶𓅓𓅱𓏪𓆱𓐍𓏏𓂻 𓎡𓀀𓏤",
+      "transliteration": "di̯ =k wj m-m-di̯ šms.w.pl sꜥḥ.pl jm.j.w.pl-ḫt =k",
+      "translationUk": "Прийми мене до числа супутників і вельмож, що за тобою.",
+      "translationDe": "Mögest du mich unter die Gefolgsleute und Edlen geben, die hinter dir sind.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/KEE7A2XJUBCGVP6PZNA6JWNXQU.xml?plain=1#L189",
+      "tlaSentenceId": "IBUBdWC6fRkStk9grmKFWWUGZI8",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    }
+  ]
+}

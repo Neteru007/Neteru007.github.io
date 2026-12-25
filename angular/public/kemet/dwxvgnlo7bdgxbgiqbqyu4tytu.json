@@ -1,1 +1,94 @@
-{"slug":"dwxvgnlo7bdgxbgiqbqyu4tytu","group":"Боги","deity":"","glyph":"","title":"Молитва сироти до Амона","about":"","source":"Назва в корпусі: «Text 2: Gebet an thebanische Gottheiten»","edition":"Lutz Popko","url":"https://github.com/simondschweitzer/aed-tei/blob/master/files/DWXVGNLO7BDGXBGIQBQYU4TYTU.xml","lines":[{"egy":"𓅓𓂝𓇋𓂻 𓈖 𓀀 𓇋𓏠𓈖𓅆𓇳𓅆 … 𓄞𓂧𓏛𓀜𓎢","translit":"mj n =j Jmn-Rꜥ nsw-nṯr.pl šdi̯.kwj","uk":"Прийди до мене, Амоне-Ра, царю богів, я хочу бути врятованим!"},{"egy":"𓇋𓏌𓎡 𓍛𓏤𓀀 𓈖 𓉐𓏤 𓎢 … 𓂜𓏏𓏭𓅪 … 𓅪𓏏 𓈖 𓆑 𓇋𓏏𓆑𓀀","translit":"jnk ḥm n pr =k z jw.tj mw.t =f jw.tj n =f jt","uk":"Я служитель твого храму, людина, що не має ні матері, ні батька."},{"egy":"𓏏𓏲𓀀 𓉔𓄿𓈖𓂢𓀜𓎢 𓈖 𓂋𓈖𓀁 𓎢","translit":"tw=j hꜣ~n.kwj n rn =k","uk":"Я покладаюся на твою славу."},{"egy":"… 𓈖 𓀀 𓇋𓏠𓈖𓅆𓇳𓅆 …","translit":"mj.t n =j Jmn-Rꜥ nsw-nṯr.pl","uk":"Прийди до мене, Амоне-Ра, царю богів!"},{"egy":"𓅓𓁹 𓆼𓄿𓂝𓂻 𓀀 𓈖 𓈖𓄿𓈖 …","translit":"m-jri̯ ḫꜣꜥ =j n nꜣ-n rmṯ.pl","uk":"Не віддавай мене людям!"},{"egy":"","translit":"jwnꜣ","uk":"Не …"},{"egy":"𓇋𓏠𓈖𓅆 𓅐𓏏𓆗 𓐍𓈖𓇓𓏲𓅆 𓆗 𓏠𓈖𓍘𓏲𓅆 𓇋𓏌𓎢𓀀 𓅡𓎢𓀀 𓈖 𓇋𓏠𓈖𓅆𓈖𓇋𓊪𓏏𓉐","translit":"Jmn Mw.t Ḫns.w -Gn- Mntj.w jnk bꜣk n Jmn-n-jp.t","uk":"… Амоне, Мут, Хонсу, (богине) …, Монту: я служитель Амона Луксорського."}]}
+{
+  "slug": "dwxvgnlo7bdgxbgiqbqyu4tytu",
+  "group": "Боги",
+  "deity": "",
+  "glyph": "",
+  "title": "Молитва сироти до Амона",
+  "about": "",
+  "source": "Назва в корпусі: «Text 2: Gebet an thebanische Gottheiten»",
+  "edition": "Lutz Popko",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/DWXVGNLO7BDGXBGIQBQYU4TYTU.xml",
+  "lines": [
+    {
+      "id": "dwxvgnlo7bdgxbgiqbqyu4tytu-1",
+      "hieroglyphs": "𓅓𓂝𓇋𓂻 𓈖 𓀀 𓇋𓏠𓈖𓅆𓇳𓅆 … 𓄞𓂧𓏛𓀜𓎢",
+      "transliteration": "mj n =j Jmn-Rꜥ nsw-nṯr.pl šdi̯.kwj",
+      "translationUk": "Прийди до мене, Амоне-Ра, царю богів, я хочу бути врятованим!",
+      "translationDe": "Komm zu mir, Amunrasonther, ich will gerettet sein!",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/DWXVGNLO7BDGXBGIQBQYU4TYTU.xml?plain=1#L118",
+      "tlaSentenceId": "IBUBdwnNy8DY2EWqnxXoKPXwFrE",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "dwxvgnlo7bdgxbgiqbqyu4tytu-2",
+      "hieroglyphs": "𓇋𓏌𓎡 𓍛𓏤𓀀 𓈖 𓉐𓏤 𓎢 … 𓂜𓏏𓏭𓅪 … 𓅪𓏏 𓈖 𓆑 𓇋𓏏𓆑𓀀",
+      "transliteration": "jnk ḥm n pr =k z jw.tj mw.t =f jw.tj n =f jt",
+      "translationUk": "Я служитель твого храму, людина, що не має ні матері, ні батька.",
+      "translationDe": "Ich bin ein Diener deines Tempels, [ein Mann (?)], der keine Mutter hat und keinen Vater.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/DWXVGNLO7BDGXBGIQBQYU4TYTU.xml?plain=1#L127",
+      "tlaSentenceId": "IBUBd8zh6A0K1E3plIPQPntYMws",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "dwxvgnlo7bdgxbgiqbqyu4tytu-3",
+      "hieroglyphs": "𓏏𓏲𓀀 𓉔𓄿𓈖𓂢𓀜𓎢 𓈖 𓂋𓈖𓀁 𓎢",
+      "transliteration": "tw=j hꜣ~n.kwj n rn =k",
+      "translationUk": "Я покладаюся на твою славу.",
+      "translationDe": "Ich vertraue deinem Ruhm.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/DWXVGNLO7BDGXBGIQBQYU4TYTU.xml?plain=1#L143",
+      "tlaSentenceId": "IBUBd8YrmIbkVU00hkwu6jyVtKo",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "dwxvgnlo7bdgxbgiqbqyu4tytu-4",
+      "hieroglyphs": "… 𓈖 𓀀 𓇋𓏠𓈖𓅆𓇳𓅆 …",
+      "transliteration": "mj.t n =j Jmn-Rꜥ nsw-nṯr.pl",
+      "translationUk": "Прийди до мене, Амоне-Ра, царю богів!",
+      "translationDe": "[Komm] zu mir, Amunrasonther!",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/DWXVGNLO7BDGXBGIQBQYU4TYTU.xml?plain=1#L150",
+      "tlaSentenceId": "IBUBd61eqMZXPU30hZqkKQwrTFQ",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "dwxvgnlo7bdgxbgiqbqyu4tytu-5",
+      "hieroglyphs": "𓅓𓁹 𓆼𓄿𓂝𓂻 𓀀 𓈖 𓈖𓄿𓈖 …",
+      "transliteration": "m-jri̯ ḫꜣꜥ =j n nꜣ-n rmṯ.pl",
+      "translationUk": "Не віддавай мене людям!",
+      "translationDe": "Überlass mich nicht den Menschen!",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/DWXVGNLO7BDGXBGIQBQYU4TYTU.xml?plain=1#L158",
+      "tlaSentenceId": "IBUBd3zgx7pS8EgqpeE8NiJuYHk",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "dwxvgnlo7bdgxbgiqbqyu4tytu-6",
+      "hieroglyphs": "",
+      "transliteration": "jwnꜣ",
+      "translationUk": "Не …",
+      "translationDe": "[Nicht ---].",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/DWXVGNLO7BDGXBGIQBQYU4TYTU.xml?plain=1#L166",
+      "tlaSentenceId": "IBUBd1STWNkOqU0jlsFS4ASWeT0",
+      "glyphStatus": "missing",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "dwxvgnlo7bdgxbgiqbqyu4tytu-7",
+      "hieroglyphs": "𓇋𓏠𓈖𓅆 𓅐𓏏𓆗 𓐍𓈖𓇓𓏲𓅆 𓆗 𓏠𓈖𓍘𓏲𓅆 𓇋𓏌𓎢𓀀 𓅡𓎢𓀀 𓈖 𓇋𓏠𓈖𓅆𓈖𓇋𓊪𓏏𓉐",
+      "transliteration": "Jmn Mw.t Ḫns.w -Gn- Mntj.w jnk bꜣk n Jmn-n-jp.t",
+      "translationUk": "… Амоне, Мут, Хонсу, (богине) …, Монту: я служитель Амона Луксорського.",
+      "translationDe": "[---] Amun, Mut, Chons, (Göttin) [---], Month: Ich bin ein Diener des Amun von Luxor.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/DWXVGNLO7BDGXBGIQBQYU4TYTU.xml?plain=1#L171",
+      "tlaSentenceId": "IBUBd20rrTsmoU0EnbagsmRFbRQ",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    }
+  ]
+}

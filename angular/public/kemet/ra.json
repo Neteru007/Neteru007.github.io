@@ -1,0 +1,84 @@
+{
+  "slug": "ra",
+  "group": "",
+  "deity": "Ра",
+  "glyph": "𓇳𓅆",
+  "title": "Гімн Ра від сходу до заходу",
+  "about": "Молитва переписувача Нахт-Міна на стелі.",
+  "source": "Напис-молитва на стелі",
+  "edition": "Ingelore Hafemann",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/BZLF637B7FERPD574ELRGITDXI.xml",
+  "lines": [
+    {
+      "id": "ra-1",
+      "hieroglyphs": "… 𓂋𓂝𓁛 𓐍𓆑𓏏 𓅱𓃀𓈖𓇶 𓆑 𓂋 𓆣𓂋𓏏 𓊵𓏏𓊪 𓆑 𓐝 𓋹𓈖𓐍 𓇋𓋔 𓏞 𓈖𓆱𓐍𓏏𓂡𓈾𓀰 𓐙𓊤",
+      "transliteration": "jꜣ.w Rꜥw ḫft wbn =f r ḫpr.t ḥtp =f m ꜥnḫ jn zẖꜣ Nḫt-Mnw mꜣꜥ-ḫrw",
+      "translationUk": "Поклоніння Ра від його сходу до його заходу в житті — від переписувача Нахт-Міна, виправданого.",
+      "translationDe": "Lobpreisung 〈dem〉 Re, wenn er aufgegangen ist bis sein Untergang im Leben geschehen ist, seitens des Schreibers Nacht-Min, dem Gerechtfertigten.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/BZLF637B7FERPD574ELRGITDXI.xml?plain=1#L121",
+      "tlaSentenceId": "IBUBd74iLTJSskP5pJIPtq0oWnY",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "ra-2",
+      "hieroglyphs": "𓆓𓂧 𓆑 … 𓁷𓁛 𓎡 𓎟𓌷𓂝𓏏𓁧 𓏏𓍃𓀭 𓅓 𓊵 𓆑",
+      "transliteration": "ḏd =f j:nḏ ḥr =k nb-Mꜣꜥ.t Jtm.w m ḥtp =f",
+      "translationUk": "Він каже: «Вітання тобі, володарю Маат, Атуме, коли ти заходиш.",
+      "translationDe": "Er sagt: Gegrüßt seiest Du, Herr der Wahrheit, Atum wenn er untergeht.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/BZLF637B7FERPD574ELRGITDXI.xml?plain=1#L141",
+      "tlaSentenceId": "IBUBd6AXiW1TnUvPgKLKmXUc7cE",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "ra-3",
+      "hieroglyphs": "𓄤 𓅱𓃀𓈖𓇶 𓎡 … 𓎡 𓁷𓏤 𓊪𓊃𓂧𓐖 𓏏𓅐 𓎡 … 𓅓 𓈌𓏏𓉐 𓏏𓋁𓏏",
+      "transliteration": "nfr wbn =k pzd =k ḥr psd mw.t =k ḫꜥi̯.tj m ꜣḫ.t jꜣb.t",
+      "translationUk": "Прекрасний твій схід, бо ти сяєш на спині своєї матері (Нут), зійшовши на східному небосхилі.",
+      "translationDe": "Schön ist dein Aufgehen, denn Du leuchtest auf den Rücken deiner Mutter (=Nut), wenn Du aufgegangen bist am östlichen Horizont.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/BZLF637B7FERPD574ELRGITDXI.xml?plain=1#L155",
+      "tlaSentenceId": "IBUBd3ChctTJi0k2ops1AD75cSs",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "ra-4",
+      "hieroglyphs": "𓁹𓇋𓇋 𓋴 … 𓈖 𓁷𓏤 𓎡 𓄤𓆑𓂋",
+      "transliteration": "jry =s njnj n ḥr =k nfr",
+      "translationUk": "Нехай вона вітає твоє прекрасне обличчя.",
+      "translationDe": "Möge sie die Begrüssung deines schönen Antlitzes durchführen.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/BZLF637B7FERPD574ELRGITDXI.xml?plain=1#L171",
+      "tlaSentenceId": "IBUBdQXoopHt60Wcpi0P7A9KTuE",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "ra-5",
+      "hieroglyphs": "𓋴𓊵𓏏𓊪 𓋴 𓍛𓏤𓀭 𓎡 𓂋 𓏏𓇋𓆵𓇳𓇳 𓈖 𓌱𓅓𓂢𓂻 𓎡 𓁷𓂋𓏏𓇯 𓄣𓏤 𓎡 𓄫𓏤",
+      "transliteration": "sḥtp =s ḥm =k r tr n nmj =k ḥr.t jb =k ꜣwi̯",
+      "translationUk": "Нехай вона вдовольняє твою величність, поки ти перетинаєш небо, і серце твоє радіє.",
+      "translationDe": "Möge sie zufriedenstellen deine Majestät bis zum Zeitpunkt deines Überquerens des Himmels und dein Herz, es ist froh (darüber).",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/BZLF637B7FERPD574ELRGITDXI.xml?plain=1#L181",
+      "tlaSentenceId": "IBUBd0J5FMDgYE9MicKZO5om8Yg",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "ra-6",
+      "hieroglyphs": "𓈘𓌫 𓆣 𓐝 𓊵𓏥 𓃹𓈖𓈖 𓁛 𓐝 𓌷𓂝𓊡 𓐝𓇳𓏤𓂝 … 𓋴 𓎛𓂻 𓋴",
+      "transliteration": "mr-nḫꜣ.wj ḫpr m ḥtp.pl wnn Rꜥw m mꜣꜥ m-rʾ-ꜥ sk.tj ski̯ =s pḥ sj",
+      "translationUk": "Канал Двох Ножів спокійний, і Ра спокійний, коли пливе вечірня барка, бо вона знищує того, хто на неї нападає».",
+      "translationDe": "Der Zweimesserkanal ist in ruhigem Zustand - und Re ist (ruhig) beim Segeln der Abendbarke, denn sie vernichtet den, der sie angreift.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/BZLF637B7FERPD574ELRGITDXI.xml?plain=1#L197",
+      "tlaSentenceId": "IBUBd87CEjYa9kcWjJIu5NGIOik",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    }
+  ]
+}

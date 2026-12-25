@@ -1,1 +1,151 @@
-{"slug":"yx4iyfhqfnghlpdtqb24etp2fu","group":"Осіріс і потойбіччя","deity":"","glyph":"","title":"Заклинання преображення для Патьєнфі","about":"","source":"Назва в корпусі: «T 7: Spruch an den Grabherrn (Verklärung)»","edition":"Doris Topmann","url":"https://github.com/simondschweitzer/aed-tei/blob/master/files/YX4IYFHQFNGHLPDTQB24ETP2FU.xml","lines":[{"egy":"𓆓𓌃","translit":"ḏd-mdw","uk":"Слова, що промовляються:"},{"egy":"𓉔𓄿 𓁹𓊨𓀭 𓍛𓅃 𓍛𓋞𓏏 𓇓𓏏𓂋𓐍𓐙 𓌻𓏤 … 𓐙𓊤","translit":"hꜣ Wsr.w ḥm-Ḥr.w ḥm-nbw.t rḫ-nzw-mꜣꜥ mr.y =f Pꜣ-ṯnf.j mꜣꜥ-ḫrw","uk":"О Осірісе, служителю Гора, слуго Золотої, справжній знайомий царя, якого той любить, Патьєнфі, виправданий!"},{"egy":"… 𓐝 … 𓅓 … 𓊃 𓂋 𓇾𓏤𓈅𓊪𓈎𓆀𓊖","translit":"njs.tw =k m šms.wt nšm.t m ḏꜣ.t =s r Tꜣ-pqr","uk":"Тебе покличуть у почет барки Нешмет, коли вона пливе до Та-пекер."},{"egy":"𓂞 𓏏𓅱 𓈖 𓎡 𓎕𓎛𓆰 𓈖 𓐙𓊤 𓅓 𓊃𓆑𓐍𓍼 𓈖 𓎟𓍋𓈋𓊖","translit":"ḏi̯ =tw n =k mꜣḥ.w n mꜣꜥ-ḫrw m sfḫ n nb-Ꜣbḏ.w","uk":"Тобі дають вінок виправдання, знятий із володаря Абідоса."},{"egy":"… 𓐍𓂋 𓇋𓏠𓈖𓇳𓏤 𓎟𓎼𓏏𓇾𓇾 𓊹𓍛 𓌪 𓁶𓏥 𓊪𓎀𓈖𓆑𓏭 𓐙𓊤","translit":"jmꜣḫ.w ḫr Jmn-Rꜥw nb-ns.t-Tꜣ.du ḥm-nṯr sšmi̯ tp.pl Pꜣ-ṯnf.j mꜣꜥ-ḫrw","uk":"Шанований в Амона-Ра, володаря престолів Обох Земель, жрець, що керує служителями, Патьєнфі, виправданий!"},{"egy":"… 𓈖 𓂓𓏤 𓎡","translit":"qbḥ.w n kꜣ =k","uk":"Узливання для твого ка!"},{"egy":"𓊡𓏥 𓈖 𓆑𓈖𓂧𓏏𓂉 𓎡","translit":"ṯꜣw n fnd.t =k","uk":"Повітря для твого носа!"},{"egy":"… 𓐍𓂋 𓎡 𓅓 𓇼𓄿𓏏𓉐","translit":"snṯr ḫr =k m dwꜣ.t","uk":"Ладан у тебе в Дуаті!"},{"egy":"𓅜𓐍𓏛 𓎟 𓐝 𓇯","translit":"ꜣḫ.t nb.t m p.t","uk":"Усе прекрасне — в небі!"},{"egy":"𓂋𓅱𓂧𓌗𓏛 𓃛𓂝𓄯 𓎡","translit":"rwd jwꜥ.w =k","uk":"Твоя спадщина триває."},{"egy":"𓍿𓏏𓅱 𓂓𓏤 𓎡 𓊵𓏏𓊪 𓎡 𓁷𓏤 𓆑","translit":"twt kꜣ =k ḥtp =k ḥr =f","uk":"Твоє ка досконале, і ти ним задоволений."},{"egy":"… 𓊹𓍛 … 𓇓𓏏𓂋𓐍𓐙 𓌻𓏤 𓆑 … 𓐙𓌳𓊤","translit":"Wsr.w ḥm-nṯr jr.j-ḥꜣ.t rḫ-nzw-mꜣꜥ mr.y =f Pꜣ-ṯnf.j mꜣꜥ-ḫrw","uk":"Осіріс-жрець, той, що на чолі, справжній знайомий царя, якого той любить, Патьєнфі, виправданий!"}]}
+{
+  "slug": "yx4iyfhqfnghlpdtqb24etp2fu",
+  "group": "Осіріс і потойбіччя",
+  "deity": "",
+  "glyph": "",
+  "title": "Заклинання преображення для Патьєнфі",
+  "about": "",
+  "source": "Назва в корпусі: «T 7: Spruch an den Grabherrn (Verklärung)»",
+  "edition": "Doris Topmann",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/YX4IYFHQFNGHLPDTQB24ETP2FU.xml",
+  "lines": [
+    {
+      "id": "yx4iyfhqfnghlpdtqb24etp2fu-1",
+      "hieroglyphs": "𓆓𓌃",
+      "transliteration": "ḏd-mdw",
+      "translationUk": "Слова, що промовляються:",
+      "translationDe": "Worte sprechen:",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/YX4IYFHQFNGHLPDTQB24ETP2FU.xml?plain=1#L110",
+      "tlaSentenceId": "IBUBdQ36geYFbUIQlCXAUdhpxoI",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "yx4iyfhqfnghlpdtqb24etp2fu-2",
+      "hieroglyphs": "𓉔𓄿 𓁹𓊨𓀭 𓍛𓅃 𓍛𓋞𓏏 𓇓𓏏𓂋𓐍𓐙 𓌻𓏤 … 𓐙𓊤",
+      "transliteration": "hꜣ Wsr.w ḥm-Ḥr.w ḥm-nbw.t rḫ-nzw-mꜣꜥ mr.y =f Pꜣ-ṯnf.j mꜣꜥ-ḫrw",
+      "translationUk": "О Осірісе, служителю Гора, слуго Золотої, справжній знайомий царя, якого той любить, Патьєнфі, виправданий!",
+      "translationDe": "O Osiris Horusdiener, Diener der Goldenen, Wirklicher Königsbekannter, den er liebt, Patjenfi, Gerechtfertigter!",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/YX4IYFHQFNGHLPDTQB24ETP2FU.xml?plain=1#L114",
+      "tlaSentenceId": "IBUBd2BWEaTk1klLixwjyhSwmhs",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "yx4iyfhqfnghlpdtqb24etp2fu-3",
+      "hieroglyphs": "… 𓐝 … 𓅓 … 𓊃 𓂋 𓇾𓏤𓈅𓊪𓈎𓆀𓊖",
+      "transliteration": "njs.tw =k m šms.wt nšm.t m ḏꜣ.t =s r Tꜣ-pqr",
+      "translationUk": "Тебе покличуть у почет барки Нешмет, коли вона пливе до Та-пекер.",
+      "translationDe": "[Du wirst] im Gefolge der Neschmet-Barke bei ihrer Fahrt nach Ta-peqer gerufen.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/YX4IYFHQFNGHLPDTQB24ETP2FU.xml?plain=1#L125",
+      "tlaSentenceId": "IBUBd4eRWmSIgkuvlGmgP0nE124",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "yx4iyfhqfnghlpdtqb24etp2fu-4",
+      "hieroglyphs": "𓂞 𓏏𓅱 𓈖 𓎡 𓎕𓎛𓆰 𓈖 𓐙𓊤 𓅓 𓊃𓆑𓐍𓍼 𓈖 𓎟𓍋𓈋𓊖",
+      "transliteration": "ḏi̯ =tw n =k mꜣḥ.w n mꜣꜥ-ḫrw m sfḫ n nb-Ꜣbḏ.w",
+      "translationUk": "Тобі дають вінок виправдання, знятий із володаря Абідоса.",
+      "translationDe": "Man gibt dir den Kranz der Rechtfertigung als Abgelegtes des Herrn von Abydos.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/YX4IYFHQFNGHLPDTQB24ETP2FU.xml?plain=1#L138",
+      "tlaSentenceId": "IBUBdzpTCmbadU8TojqqPblXol8",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "yx4iyfhqfnghlpdtqb24etp2fu-5",
+      "hieroglyphs": "… 𓐍𓂋 𓇋𓏠𓈖𓇳𓏤 𓎟𓎼𓏏𓇾𓇾 𓊹𓍛 𓌪 𓁶𓏥 𓊪𓎀𓈖𓆑𓏭 𓐙𓊤",
+      "transliteration": "jmꜣḫ.w ḫr Jmn-Rꜥw nb-ns.t-Tꜣ.du ḥm-nṯr sšmi̯ tp.pl Pꜣ-ṯnf.j mꜣꜥ-ḫrw",
+      "translationUk": "Шанований в Амона-Ра, володаря престолів Обох Земель, жрець, що керує служителями, Патьєнфі, виправданий!",
+      "translationDe": "Versorgter bei Amun-Re, dem Herrn der Throne der Beiden Länder, Priester, der das Personal leitet, Patjenfi, Gerechtfertigter!",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/YX4IYFHQFNGHLPDTQB24ETP2FU.xml?plain=1#L151",
+      "tlaSentenceId": "IBUBdQjS4UTPFEPSol4eSLk01vE",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "yx4iyfhqfnghlpdtqb24etp2fu-6",
+      "hieroglyphs": "… 𓈖 𓂓𓏤 𓎡",
+      "transliteration": "qbḥ.w n kꜣ =k",
+      "translationUk": "Узливання для твого ка!",
+      "translationDe": "Trankspende für deinen Ka!",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/YX4IYFHQFNGHLPDTQB24ETP2FU.xml?plain=1#L163",
+      "tlaSentenceId": "IBUBd11YGMhYaEfPlQkl93Y6i1c",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "yx4iyfhqfnghlpdtqb24etp2fu-7",
+      "hieroglyphs": "𓊡𓏥 𓈖 𓆑𓈖𓂧𓏏𓂉 𓎡",
+      "transliteration": "ṯꜣw n fnd.t =k",
+      "translationUk": "Повітря для твого носа!",
+      "translationDe": "Luft für deine Nase!",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/YX4IYFHQFNGHLPDTQB24ETP2FU.xml?plain=1#L169",
+      "tlaSentenceId": "IBUBd9MQzEk3uEloqsW7mxibNyA",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "yx4iyfhqfnghlpdtqb24etp2fu-8",
+      "hieroglyphs": "… 𓐍𓂋 𓎡 𓅓 𓇼𓄿𓏏𓉐",
+      "transliteration": "snṯr ḫr =k m dwꜣ.t",
+      "translationUk": "Ладан у тебе в Дуаті!",
+      "translationDe": "Weihrauch bei dir in der Duat!",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/YX4IYFHQFNGHLPDTQB24ETP2FU.xml?plain=1#L175",
+      "tlaSentenceId": "IBUBdyCMglXvVUbIsDa49HwYQUI",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "yx4iyfhqfnghlpdtqb24etp2fu-9",
+      "hieroglyphs": "𓅜𓐍𓏛 𓎟 𓐝 𓇯",
+      "transliteration": "ꜣḫ.t nb.t m p.t",
+      "translationUk": "Усе прекрасне — в небі!",
+      "translationDe": "Alles Vortreffliche im Himmel!",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/YX4IYFHQFNGHLPDTQB24ETP2FU.xml?plain=1#L182",
+      "tlaSentenceId": "IBUBd9Z9CoT8xECYh1K87CWb0D8",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "yx4iyfhqfnghlpdtqb24etp2fu-10",
+      "hieroglyphs": "𓂋𓅱𓂧𓌗𓏛 𓃛𓂝𓄯 𓎡",
+      "transliteration": "rwd jwꜥ.w =k",
+      "translationUk": "Твоя спадщина триває.",
+      "translationDe": "Dein Erbe dauert.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/YX4IYFHQFNGHLPDTQB24ETP2FU.xml?plain=1#L188",
+      "tlaSentenceId": "IBUBd6dGMz6fxEe7myzjf4pPk8U",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "yx4iyfhqfnghlpdtqb24etp2fu-11",
+      "hieroglyphs": "𓍿𓏏𓅱 𓂓𓏤 𓎡 𓊵𓏏𓊪 𓎡 𓁷𓏤 𓆑",
+      "transliteration": "twt kꜣ =k ḥtp =k ḥr =f",
+      "translationUk": "Твоє ка досконале, і ти ним задоволений.",
+      "translationDe": "Dein Ka ist vollkommen, du bist mit ihm zufrieden.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/YX4IYFHQFNGHLPDTQB24ETP2FU.xml?plain=1#L194",
+      "tlaSentenceId": "IBUBdyNUOYqG1ERrqfwIJGpH82k",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "yx4iyfhqfnghlpdtqb24etp2fu-12",
+      "hieroglyphs": "… 𓊹𓍛 … 𓇓𓏏𓂋𓐍𓐙 𓌻𓏤 𓆑 … 𓐙𓌳𓊤",
+      "transliteration": "Wsr.w ḥm-nṯr jr.j-ḥꜣ.t rḫ-nzw-mꜣꜥ mr.y =f Pꜣ-ṯnf.j mꜣꜥ-ḫrw",
+      "translationUk": "Осіріс-жрець, той, що на чолі, справжній знайомий царя, якого той любить, Патьєнфі, виправданий!",
+      "translationDe": "Osiris Priester, an der Spitze Befindlicher, Wirklicher Königsbekannte, den er liebt, Patjenfi, Gerechtfertigter!",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/YX4IYFHQFNGHLPDTQB24ETP2FU.xml?plain=1#L203",
+      "tlaSentenceId": "IBUBd6Wg9zroIkikmAFntgBwYgs",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    }
+  ]
+}

@@ -1,1 +1,118 @@
-{"slug":"ohw6xlyfv5bv7attyntm6chguq","group":"Атон","deity":"","glyph":"","title":"Молитви начальника варти Маху","about":"","source":"Назва в корпусі: «Gebete»","edition":"Gunnar Sperveslage","url":"https://github.com/simondschweitzer/aed-tei/blob/master/files/OHW6XLYFV5BV7ATTYNTM6CHGUQ.xml","lines":[{"egy":"… 𓐝𓂋𓈖𓆑𓐝𓐍𓏏𓇋𓇍𓐝𓇋𓏏𓈖𓇳 𓏙 𓋹 𓆓𓏏𓇿 𓎛𓇳𓎛","translit":"Rꜥw-ḥqꜣ-ꜣḫ.tj-ḥꜥi̯-m-ꜣḫ.t M-rn=f-m-Rꜥw-jtj-jy-m-Jtn ḏi̯ ꜥnḫ ḏ.t nḥḥ","uk":"«Ра-Геках-ахті, що радіє на небосхилі в імені своєму Ра, батько, що прийшов як Атон», який дає життя навіки,"},{"egy":"𓇓𓏏𓆤𓏏 𓎟𓇿𓇿𓈅𓈅 𓇳𓄤𓆣𓇳𓏥𓌡𓈖 𓅭𓇳 𓎟𓈍𓏥 𓇋𓏏𓈖𓇳𓅜𓐍𓈖 𓉻𓊢𓐝𓇳𓏤𓆑","translit":"nzw-bjt nb-tꜣ.du Nfr-ḫpr.pl-Rꜥw-wꜥ-n-Rꜥw zꜣ-Rꜥw nb-ḫꜥ.pl Ꜣḫ-n-Jtn ꜥꜣ-m-ꜥḥꜥ.w=f","uk":"цар Верхнього і Нижнього Єгипту, володар Обох Земель Нефер-хеперу-Ра-уа-ен-Ра; син Ра, володар корон Ехнатон, великий у свій час."},{"egy":"𓇓𓈞𓅨𓂋 … 𓋹𓏏 𓆓𓏏𓇿 𓎛𓇳𓎛","translit":"ḥm.t-nzw-wr.t Nfr-nfr.pl-Jtn-Nfr.t-jy.tj ꜥnḫ.t ḏ.t nḥḥ","uk":"Велика царська дружина Нефертіті, нехай живе вона вічно."},{"egy":"… 𓅮 𓇋𓏏𓈖𓇳 𓋹","translit":"jꜣ.w n =k pꜣ Jtn ꜥnḫ","uk":"Хвала тобі, о живий Атоне!"},{"egy":"𓊃𓈖𓂉 𓇿𓏤𓈅 𓈖 𓇳𓏤𓌡𓈖 𓅮 𓊹𓀰 𓀨 𓂋𓍿𓀀𓁐𓏥 𓋴𓋹 𓇿𓇿𓈅𓈅","translit":"sn tꜣ n Wꜥ-n-Rꜥw pꜣ nṯr qd rmṯ.pl sꜥnḫ Tꜣ.du","uk":"Шана Уа-ен-Ра, богу, що творить людей і забезпечує Обидві Землі!"},{"egy":"𓂞 𓎡 𓈖 𓀀 𓈎𓂋𓊃𓏏𓀿 𓄤𓂋𓏏 𓐝𓆱𓇳𓏤𓐝 𓇋𓀗","translit":"ḏi̯ =k n =j qrs.t nfr.t m-ḫtm jꜣw","uk":"Даруй мені гарне поховання після старості."},{"egy":"𓈖 𓂓𓏤 𓈖 𓇯𓐝𓂝𓍑𓅱𓏥𓈖𓈌𓃀 …","translit":"n kꜣ n ḥr.j-mḏꜣ.w-n-Ꜣḫ.t-Jtnb Mḥ mꜣꜥ-ḫrw","uk":"Для ка начальника вартових Ахетатона Маху, виправданого."},{"egy":"… 𓅮 𓇋𓏏𓈖𓇳 𓋹 𓎟𓎛𓇳𓎛 𓆑 𓇋𓅱 𓎡 𓍘𓎛𓈖𓇲𓍿 𓂞𓈖𓁻𓍘𓇋 𓄊𓋴𓂋𓂡𓍿","translit":"jꜣ.w n =k pꜣ Jtn ꜥnḫ nb-nḥḥ =f jw =k tḥn.ṯ ꜥni̯.tj wsr.ṯ","uk":"Хвала тобі, о живий Атоне, володарю вічності, бо ти сяйливий, прекрасний і могутній!"},{"egy":"𓈘𓂋𓅱𓏏 … 𓅨𓂋𓍿 …","translit":"mrw.t =k wr.ṯ ꜥꜣi̯.tj","uk":"Любов до тебе велика й щедра."}]}
+{
+  "slug": "ohw6xlyfv5bv7attyntm6chguq",
+  "group": "Атон",
+  "deity": "",
+  "glyph": "",
+  "title": "Молитви начальника варти Маху",
+  "about": "",
+  "source": "Назва в корпусі: «Gebete»",
+  "edition": "Gunnar Sperveslage",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/OHW6XLYFV5BV7ATTYNTM6CHGUQ.xml",
+  "lines": [
+    {
+      "id": "ohw6xlyfv5bv7attyntm6chguq-1",
+      "hieroglyphs": "… 𓐝𓂋𓈖𓆑𓐝𓐍𓏏𓇋𓇍𓐝𓇋𓏏𓈖𓇳 𓏙 𓋹 𓆓𓏏𓇿 𓎛𓇳𓎛",
+      "transliteration": "Rꜥw-ḥqꜣ-ꜣḫ.tj-ḥꜥi̯-m-ꜣḫ.t M-rn=f-m-Rꜥw-jtj-jy-m-Jtn ḏi̯ ꜥnḫ ḏ.t nḥḥ",
+      "translationUk": "«Ра-Геках-ахті, що радіє на небосхилі в імені своєму Ра, батько, що прийшов як Атон», який дає життя навіки,",
+      "translationDe": "\"[Re-heqa-achti, der im] Horizont [jubelt] in seinem Namen Re, der Vater, der als Aton gekommen ist\" (=Aton), der Leben für immer und ewig gibt,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/OHW6XLYFV5BV7ATTYNTM6CHGUQ.xml?plain=1#L112",
+      "tlaSentenceId": "IBUBd1Oj4Kg6HETcthKlzSAu1VI",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "ohw6xlyfv5bv7attyntm6chguq-2",
+      "hieroglyphs": "𓇓𓏏𓆤𓏏 𓎟𓇿𓇿𓈅𓈅 𓇳𓄤𓆣𓇳𓏥𓌡𓈖 𓅭𓇳 𓎟𓈍𓏥 𓇋𓏏𓈖𓇳𓅜𓐍𓈖 𓉻𓊢𓐝𓇳𓏤𓆑",
+      "transliteration": "nzw-bjt nb-tꜣ.du Nfr-ḫpr.pl-Rꜥw-wꜥ-n-Rꜥw zꜣ-Rꜥw nb-ḫꜥ.pl Ꜣḫ-n-Jtn ꜥꜣ-m-ꜥḥꜥ.w=f",
+      "translationUk": "цар Верхнього і Нижнього Єгипту, володар Обох Земель Нефер-хеперу-Ра-уа-ен-Ра; син Ра, володар корон Ехнатон, великий у свій час.",
+      "translationDe": "Der König von Ober- und Unterägypten, Herr der Beiden Länder, Nefer-cheperu-Re-wa-en-Re; der Sohn des Re, Herr der Kronen, Echnaton, der groß in seiner Zeit ist.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/OHW6XLYFV5BV7ATTYNTM6CHGUQ.xml?plain=1#L122",
+      "tlaSentenceId": "IBUBd9mII1L0k0d0m3VsCPeUArY",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "ohw6xlyfv5bv7attyntm6chguq-3",
+      "hieroglyphs": "𓇓𓈞𓅨𓂋 … 𓋹𓏏 𓆓𓏏𓇿 𓎛𓇳𓎛",
+      "transliteration": "ḥm.t-nzw-wr.t Nfr-nfr.pl-Jtn-Nfr.t-jy.tj ꜥnḫ.t ḏ.t nḥḥ",
+      "translationUk": "Велика царська дружина Нефертіті, нехай живе вона вічно.",
+      "translationDe": "Die große königliche Gemahlin, Nofretete, sie lebe für immer und ewig",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/OHW6XLYFV5BV7ATTYNTM6CHGUQ.xml?plain=1#L131",
+      "tlaSentenceId": "IBUBd4hqNOiUrkVion6EAjQWILA",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "ohw6xlyfv5bv7attyntm6chguq-4",
+      "hieroglyphs": "… 𓅮 𓇋𓏏𓈖𓇳 𓋹",
+      "transliteration": "jꜣ.w n =k pꜣ Jtn ꜥnḫ",
+      "translationUk": "Хвала тобі, о живий Атоне!",
+      "translationDe": "[Lobpreis dir], o lebender Aton!",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/OHW6XLYFV5BV7ATTYNTM6CHGUQ.xml?plain=1#L138",
+      "tlaSentenceId": "IBUBd4W4n9llTEQOtwAVp15e6EU",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "ohw6xlyfv5bv7attyntm6chguq-5",
+      "hieroglyphs": "𓊃𓈖𓂉 𓇿𓏤𓈅 𓈖 𓇳𓏤𓌡𓈖 𓅮 𓊹𓀰 𓀨 𓂋𓍿𓀀𓁐𓏥 𓋴𓋹 𓇿𓇿𓈅𓈅",
+      "transliteration": "sn tꜣ n Wꜥ-n-Rꜥw pꜣ nṯr qd rmṯ.pl sꜥnḫ Tꜣ.du",
+      "translationUk": "Шана Уа-ен-Ра, богу, що творить людей і забезпечує Обидві Землі!",
+      "translationDe": "Huldigung dem Wa-en-Re, dem Gott, der die Menschen erschafft und die Beiden Länder versorgt!",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/OHW6XLYFV5BV7ATTYNTM6CHGUQ.xml?plain=1#L147",
+      "tlaSentenceId": "IBUBd9DpWjb0NUQItWjF84rhBE4",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "ohw6xlyfv5bv7attyntm6chguq-6",
+      "hieroglyphs": "𓂞 𓎡 𓈖 𓀀 𓈎𓂋𓊃𓏏𓀿 𓄤𓂋𓏏 𓐝𓆱𓇳𓏤𓐝 𓇋𓀗",
+      "transliteration": "ḏi̯ =k n =j qrs.t nfr.t m-ḫtm jꜣw",
+      "translationUk": "Даруй мені гарне поховання після старості.",
+      "translationDe": "Mögest du mir ein schönes Begräbnis nach dem Alter gewähren.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/OHW6XLYFV5BV7ATTYNTM6CHGUQ.xml?plain=1#L159",
+      "tlaSentenceId": "IBUBd6Yb13QDy0V1ruFf2PyBvTM",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "ohw6xlyfv5bv7attyntm6chguq-7",
+      "hieroglyphs": "𓈖 𓂓𓏤 𓈖 𓇯𓐝𓂝𓍑𓅱𓏥𓈖𓈌𓃀 …",
+      "transliteration": "n kꜣ n ḥr.j-mḏꜣ.w-n-Ꜣḫ.t-Jtnb Mḥ mꜣꜥ-ḫrw",
+      "translationUk": "Для ка начальника вартових Ахетатона Маху, виправданого.",
+      "translationDe": "Für den Ka des Obersten der Polizeitruppe von Achetaton Mahu, der Gerechtfertigte.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/OHW6XLYFV5BV7ATTYNTM6CHGUQ.xml?plain=1#L169",
+      "tlaSentenceId": "IBUBd9hBOGGIR03lrXZEhUITdKI",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "ohw6xlyfv5bv7attyntm6chguq-8",
+      "hieroglyphs": "… 𓅮 𓇋𓏏𓈖𓇳 𓋹 𓎟𓎛𓇳𓎛 𓆑 𓇋𓅱 𓎡 𓍘𓎛𓈖𓇲𓍿 𓂞𓈖𓁻𓍘𓇋 𓄊𓋴𓂋𓂡𓍿",
+      "transliteration": "jꜣ.w n =k pꜣ Jtn ꜥnḫ nb-nḥḥ =f jw =k tḥn.ṯ ꜥni̯.tj wsr.ṯ",
+      "translationUk": "Хвала тобі, о живий Атоне, володарю вічності, бо ти сяйливий, прекрасний і могутній!",
+      "translationDe": "[Lobpreis dir], o lebender Aton, Herr der Ewigkeit, denn du bist glänzend, schön und mächtig!",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/OHW6XLYFV5BV7ATTYNTM6CHGUQ.xml?plain=1#L177",
+      "tlaSentenceId": "IBUBd8MnEtkjgEGvh7QolLcKReM",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "ohw6xlyfv5bv7attyntm6chguq-9",
+      "hieroglyphs": "𓈘𓂋𓅱𓏏 … 𓅨𓂋𓍿 …",
+      "transliteration": "mrw.t =k wr.ṯ ꜥꜣi̯.tj",
+      "translationUk": "Любов до тебе велика й щедра.",
+      "translationDe": "Die Liebe zu dir ist groß und reichhaltig.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/OHW6XLYFV5BV7ATTYNTM6CHGUQ.xml?plain=1#L193",
+      "tlaSentenceId": "IBUBd7ItSKrT5UCcvlElkqlVrNs",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    }
+  ]
+}

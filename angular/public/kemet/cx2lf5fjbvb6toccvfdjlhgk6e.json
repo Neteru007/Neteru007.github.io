@@ -1,1 +1,70 @@
-{"slug":"cx2lf5fjbvb6toccvfdjlhgk6e","group":"Атон","deity":"","glyph":"","title":"Напис на одвірку: хвала Атону","about":"","source":"Назва в корпусі: «Türsturz»","edition":"Gunnar Sperveslage","url":"https://github.com/simondschweitzer/aed-tei/blob/master/files/CX2LF5FJBVB6TOCCVFDJLHGK6E.xml","lines":[{"egy":"𓇍𓏮𓀢𓏛𓏪 … 𓂓𓏤 𓎡 𓅮 𓇋𓏏𓈖𓇳 𓋹 𓎟𓎛𓇳𓎛 𓎟𓆷𓇋𓇋 … 𓋴𓌌𓇶𓇿𓇿𓈅𓈅𓅓𓄤𓄤𓄤𓆑","translit":"jꜣ.w n kꜣ =k pꜣ Jtn ꜥnḫ nb-nḥḥ nb-šꜣ.y sḫpr-rnn.t sḥḏ-tꜣ.du-m-nfr.pl=f","uk":"Хвала твоєму ка, о живий Атоне, володарю вічності, володарю долі, що даєш постати багатству й осяваєш Обидві Землі своєю красою!"},{"egy":"𓇍𓏮𓀢𓏛𓏪 𓈖 𓂓𓏤 𓎡 𓇳𓋹𓋾𓈌𓈌 𓇋𓅱 𓎡 𓈍𓂝𓍿 𓍘𓎛𓈖𓋣𓍿 𓂝𓈖𓁼𓍘𓇋 𓅱𓇳𓃀𓇳𓍿𓈖 𓂋 𓈖𓎛𓇳𓎛 𓆓𓏏𓇿","translit":"jꜣ.w n kꜣ =k Rꜥw-ḥqꜣ-ꜣḫ.tj jw =k ḫꜥi̯.ṯ tḥn.ṯ ꜥni̯.tj wbn.ṯ r nḥḥ ḏ.t","uk":"Хвала твоєму ка, о Ра-Геках-ахті: ти з’явився, блискучий, прекрасний і променистий навіки!"},{"egy":"𓏙𓊵𓏏𓊪 𓇓 𓅮 𓇳𓏤𓌡𓈖 𓋾𓈎𓄤 𓁹𓅱𓀙𓏪 𓎔𓏛𓇿𓇿𓐝𓂓𓏤𓆑 𓇓𓏏𓆤𓏏 𓇳𓄤𓆣𓇳𓏥𓌡𓈖","translit":"ḥtp-ḏi̯ nzw pꜣ Wꜥ-n-Rꜥw ḥqꜣ-nfr jri̯.w-sr.pl mḥ-tꜣ.du-m-kꜣ=f nzw-bjt Nfr-ḫpr.pl-Rꜥw-wꜥ-n-Rꜥw","uk":"Жертва, яку дає цар — Уа-ен-Ра, досконалий правитель, що творить урядовців і наповнює Обидві Землі своїм ка, цар Верхнього і Нижнього Єгипту Нефер-хеперу-Ра."},{"egy":"𓏙𓊵𓏏𓊪 𓇓 𓅮 𓉻𓐝𓊢𓂝𓇳𓏤𓆑","translit":"ḥtp-ḏi̯ nzw pꜣ ꜥꜣ-m-ꜥḥꜥ.w=f","uk":"Жертва, яку дає цар — той, що живе Маат."},{"egy":"𓂞 𓀀 𓇋𓏪𓀢 𓈖 𓁷𓏤 𓎡 𓄤 𓋴𓊵 … 𓂓𓏤 𓎡 𓇳𓏤𓎟 𓋾𓈎𓄤 𓇋𓏏𓈖𓇳𓅜𓐍𓈖 𓉻𓐝𓊢𓂝𓇳𓏤𓆑","translit":"ḏi̯ =j jꜣ.w n ḥr =k nfr sḥtp =j kꜣ =k rꜥw-nb ḥqꜣ-nfr Ꜣḫ-n-Jtn ꜥꜣ-m-ꜥḥꜥ.w=f","uk":"Я славлю твій прекрасний лик і щодня вдовольняю твоє ка, о досконалий правителю Ехнатоне, великий у свій час."}]}
+{
+  "slug": "cx2lf5fjbvb6toccvfdjlhgk6e",
+  "group": "Атон",
+  "deity": "",
+  "glyph": "",
+  "title": "Напис на одвірку: хвала Атону",
+  "about": "",
+  "source": "Назва в корпусі: «Türsturz»",
+  "edition": "Gunnar Sperveslage",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/CX2LF5FJBVB6TOCCVFDJLHGK6E.xml",
+  "lines": [
+    {
+      "id": "cx2lf5fjbvb6toccvfdjlhgk6e-1",
+      "hieroglyphs": "𓇍𓏮𓀢𓏛𓏪 … 𓂓𓏤 𓎡 𓅮 𓇋𓏏𓈖𓇳 𓋹 𓎟𓎛𓇳𓎛 𓎟𓆷𓇋𓇋 … 𓋴𓌌𓇶𓇿𓇿𓈅𓈅𓅓𓄤𓄤𓄤𓆑",
+      "transliteration": "jꜣ.w n kꜣ =k pꜣ Jtn ꜥnḫ nb-nḥḥ nb-šꜣ.y sḫpr-rnn.t sḥḏ-tꜣ.du-m-nfr.pl=f",
+      "translationUk": "Хвала твоєму ка, о живий Атоне, володарю вічності, володарю долі, що даєш постати багатству й осяваєш Обидві Землі своєю красою!",
+      "translationDe": "Lobpreis deinem Ka, o lebender Aton, Herr der Ewigkeit, Herr des Schicksals, der Reichtum entstehen lässt, der die Beiden Länder mit seiner Schönheit erleuchtet!",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/CX2LF5FJBVB6TOCCVFDJLHGK6E.xml?plain=1#L108",
+      "tlaSentenceId": "IBUBd3hGzDqj1EXQu1s2fKYDvLo",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "cx2lf5fjbvb6toccvfdjlhgk6e-2",
+      "hieroglyphs": "𓇍𓏮𓀢𓏛𓏪 𓈖 𓂓𓏤 𓎡 𓇳𓋹𓋾𓈌𓈌 𓇋𓅱 𓎡 𓈍𓂝𓍿 𓍘𓎛𓈖𓋣𓍿 𓂝𓈖𓁼𓍘𓇋 𓅱𓇳𓃀𓇳𓍿𓈖 𓂋 𓈖𓎛𓇳𓎛 𓆓𓏏𓇿",
+      "transliteration": "jꜣ.w n kꜣ =k Rꜥw-ḥqꜣ-ꜣḫ.tj jw =k ḫꜥi̯.ṯ tḥn.ṯ ꜥni̯.tj wbn.ṯ r nḥḥ ḏ.t",
+      "translationUk": "Хвала твоєму ка, о Ра-Геках-ахті: ти з’явився, блискучий, прекрасний і променистий навіки!",
+      "translationDe": "Lobpreis deinem Ka, o Ra-heqa-achti, indem du erschienen bist, glänzt, schön und strahlend bist für immer und ewig!",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/CX2LF5FJBVB6TOCCVFDJLHGK6E.xml?plain=1#L123",
+      "tlaSentenceId": "IBUBd2BJjaB2Rk9umQAnXQlbQcQ",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cx2lf5fjbvb6toccvfdjlhgk6e-3",
+      "hieroglyphs": "𓏙𓊵𓏏𓊪 𓇓 𓅮 𓇳𓏤𓌡𓈖 𓋾𓈎𓄤 𓁹𓅱𓀙𓏪 𓎔𓏛𓇿𓇿𓐝𓂓𓏤𓆑 𓇓𓏏𓆤𓏏 𓇳𓄤𓆣𓇳𓏥𓌡𓈖",
+      "transliteration": "ḥtp-ḏi̯ nzw pꜣ Wꜥ-n-Rꜥw ḥqꜣ-nfr jri̯.w-sr.pl mḥ-tꜣ.du-m-kꜣ=f nzw-bjt Nfr-ḫpr.pl-Rꜥw-wꜥ-n-Rꜥw",
+      "translationUk": "Жертва, яку дає цар — Уа-ен-Ра, досконалий правитель, що творить урядовців і наповнює Обидві Землі своїм ка, цар Верхнього і Нижнього Єгипту Нефер-хеперу-Ра.",
+      "translationDe": "Ein Opfer, das der König gibt, (nämlich) Wa-en-Re, der vollkommene Herrscher, der die Beamten erschafft, der die Beiden Länder mit seinem Ka erfüllt, der König von Ober- und Unterägypten, Nefer-cheperu-Re.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/CX2LF5FJBVB6TOCCVFDJLHGK6E.xml?plain=1#L141",
+      "tlaSentenceId": "IBUBd7cZwD71bk7EiChECqmsFfQ",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cx2lf5fjbvb6toccvfdjlhgk6e-4",
+      "hieroglyphs": "𓏙𓊵𓏏𓊪 𓇓 𓅮 𓉻𓐝𓊢𓂝𓇳𓏤𓆑",
+      "transliteration": "ḥtp-ḏi̯ nzw pꜣ ꜥꜣ-m-ꜥḥꜥ.w=f",
+      "translationUk": "Жертва, яку дає цар — той, що живе Маат.",
+      "translationDe": "Ein Opfer, das der König gibt, (nämlich) der von der Maat lebt.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/CX2LF5FJBVB6TOCCVFDJLHGK6E.xml?plain=1#L154",
+      "tlaSentenceId": "IBUBdz6YTq7zwE6FjYNKGK00KrY",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cx2lf5fjbvb6toccvfdjlhgk6e-5",
+      "hieroglyphs": "𓂞 𓀀 𓇋𓏪𓀢 𓈖 𓁷𓏤 𓎡 𓄤 𓋴𓊵 … 𓂓𓏤 𓎡 𓇳𓏤𓎟 𓋾𓈎𓄤 𓇋𓏏𓈖𓇳𓅜𓐍𓈖 𓉻𓐝𓊢𓂝𓇳𓏤𓆑",
+      "transliteration": "ḏi̯ =j jꜣ.w n ḥr =k nfr sḥtp =j kꜣ =k rꜥw-nb ḥqꜣ-nfr Ꜣḫ-n-Jtn ꜥꜣ-m-ꜥḥꜥ.w=f",
+      "translationUk": "Я славлю твій прекрасний лик і щодня вдовольняю твоє ка, о досконалий правителю Ехнатоне, великий у свій час.",
+      "translationDe": "Ich preise dein schönes Angesicht und ich stelle deinen Ka täglich zufrieden, o vollkommener Herrscher Echnaton, der groß in seiner Zeit ist.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/CX2LF5FJBVB6TOCCVFDJLHGK6E.xml?plain=1#L162",
+      "tlaSentenceId": "IBUBd4GQSTodRk4esmcMpM0lwMQ",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    }
+  ]
+}
