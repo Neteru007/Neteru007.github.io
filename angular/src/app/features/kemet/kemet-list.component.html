@@ -2,6 +2,7 @@
   <a routerLink="/" fragment="library" class="back-link">← До бібліотеки</a>
   <p class="eyebrow">Кемет омнісутри</p>
   <h1>Гімни та молитви</h1>
+  <p><a routerLink="/kemet/methodology">Методологія та джерела</a></p>
 
   <h2>Вибране за божествами</h2>
   <div class="others">
@@ -16,7 +17,8 @@
   </mat-form-field>
 
   @if (index.error()) {
-    <p role="alert">Не вдалося завантажити список. Оновіть сторінку.</p>
+    <p role="alert">{{ error() }}</p>
+    <button matButton="outlined" type="button" (click)="index.reload()">Спробувати ще раз</button>
   } @else if (index.isLoading()) {
     <p role="status">Завантажую тексти…</p>
   } @else {

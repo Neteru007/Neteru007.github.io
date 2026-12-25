@@ -2,84 +2,163 @@
   <a routerLink="/" fragment="library" class="back-link">← До бібліотеки</a>
   @if (text(); as item) {
     <article>
-      <p class="eyebrow">Кемет омнісутри · {{ label() }}</p>
+      <p class="eyebrow">Кемет омнісутри · {{ item.deity || item.group }}</p>
       <h1>{{ item.title }}</h1>
       @if (item.about) {
         <p class="about">{{ item.about }}</p>
       }
 
-      @if (!('reviewed' in item && item.reviewed)) {
+      @if (unreviewed()) {
         <p class="pending">
-          @if (('reconstructed' in item && item.reconstructed) || ('note' in item && item.note)) {
-            ☐ Ще на перевірці: український переклад і реконструкція ієрогліфів. Давній текст,
-            транслітерація й німецький переклад: праця єгиптологів.
-          } @else {
-            ☐ Ще на перевірці лише український переклад з німецької.
-            {{ hasSigns() ? 'Ієрогліфи, транслітерація' : 'Транслітерація' }} й німецький переклад:
-            праця єгиптологів.
-          }
+          🔵 Ще на перевірці: український переклад{{
+            reconstructed() ? ' і реконструкція ієрогліфів' : ''
+          }}.
         </p>
       }
 
-      @if ('note' in item && item.note) {
+      @if (item.note) {
         <p class="notice">
           {{ item.note }}
           <a [href]="item.noteUrl" target="_blank" rel="noopener">Перший рядок у TLA ↗</a>
         </p>
-      } @else if ('reconstructed' in item && item.reconstructed) {
+      } @else if (reconstructed()) {
         <p class="notice">
-          <strong>Реконструкцію ієрогліфів тут проводила Neteru у співавторстві з Claude.</strong> Текст і транслітерація взяті з академічного корпусу, але ієрогліфів для
-          цього тексту в його відкритій копії немає, тому кожне слово записано найчастішим
-          написанням з інших текстів. На пам’ятці воно могло виглядати інакше. Слова без прикладів
-          лишено латинськими знаками.
+          <strong>Реконструкцію ієрогліфів тут проводила Neteru.</strong> У відкритій копії корпусу
+          для цього тексту знаків немає, тому кожне слово записано найчастішим написанням з інших
+          текстів. На пам’ятці воно могло виглядати інакше.
         </p>
       }
 
-      @if (hasSigns()) {
-        <button
-          matButton="outlined"
-          type="button"
-          [attr.aria-pressed]="showTranslit()"
-          (click)="showTranslit.set(!showTranslit())"
-        >
-          {{ showTranslit() ? 'Сховати транслітерацію' : 'Показати транслітерацію' }}
-        </button>
-      } @else {
-        <p class="notice">
-          Для цього тексту в науковому корпусі немає ієрогліфів, тому давньоєгипетські рядки подано
-          транслітерацією (латинськими вченими знаками).
-        </p>
-      }
+      <details class="settings">
+        <summary>Налаштування читання</summary>
+        @for (option of labels; track option[0]) {
+          <label>
+            <input
+              #box
+              type="checkbox"
+              [checked]="settings()[option[0]]"
+              (change)="toggle(option[0], box.checked)"
+            />
+            {{ option[1] }}
+          </label>
+        }
+        <label>
+          Розмір ієрогліфів
+          <input
+            #size
+            type="range"
+            min="1.4"
+            max="3.6"
+            step="0.2"
+            [value]="settings().glyphSize"
+            (input)="resize(size.value)"
+          />
+        </label>
+        <div class="others">
+          <button
+            matButton="outlined"
+            type="button"
+            (click)="copy(item, item.lines, ['hieroglyphs', 'transliteration', 'translationUk'])"
+          >
+            Копіювати весь текст
+          </button>
+          <button
+            matButton="outlined"
+            type="button"
+            (click)="
+              copy(item, item.lines, ['hieroglyphs', 'transliteration', 'translationUk'], true)
+            "
+          >
+            Копіювати з джерелами
+          </button>
+        </div>
+      </details>
+      <p class="copied" role="status">{{ copied() }}</p>
 
       <ol class="verses">
-        @for (line of item.lines; track $index) {
-          <li>
-            @if (line.egy) {
-              <p class="egy hiero">{{ line.egy }}</p>
+        @for (view of verses(); track view.verse.id) {
+          <li [id]="'line-' + view.number" [class.selected]="view.number === selectedLine()">
+            <div class="head">
+              <a
+                class="number"
+                [routerLink]="['/kemet', item.slug]"
+                [queryParams]="{ line: view.number }"
+                [attr.aria-label]="'Посилання на рядок ' + view.number"
+                >{{ view.number }}</a
+              >
+              @if (settings().statuses) {
+                <span class="badge" [title]="statuses[view.verse.glyphStatus].help">
+                  <span aria-hidden="true">{{ statuses[view.verse.glyphStatus].icon }}</span>
+                  {{ statuses[view.verse.glyphStatus].label }}
+                </span>
+                @if (view.verse.reviewStatus !== 'draft') {
+                  <span class="badge">✓ Перевірено: {{ view.verse.reviewedBy }}</span>
+                }
+              }
+            </div>
+            @if (view.signs) {
+              <p class="egy hiero" [style.font-size.rem]="settings().glyphSize">{{ view.signs }}</p>
             }
-            @if (!line.egy || showTranslit()) {
-              <p class="translit">{{ line.translit }}</p>
+            @if (view.translit) {
+              <p class="translit">{{ view.translit }}</p>
             }
-            <p class="uk">{{ line.uk }}</p>
+            @if (settings().translationUk) {
+              <p class="uk">{{ view.verse.translationUk }}</p>
+            }
+            @if (settings().translationDe && view.verse.translationDe) {
+              <p class="translit" lang="de">{{ view.verse.translationDe }}</p>
+            }
+            @if (settings().notes && view.verse.editorialNotes) {
+              <p class="note">{{ view.verse.editorialNotes }}</p>
+            }
+            @if (settings().sources) {
+              <p class="note">
+                <a [href]="view.verse.sourceUrl" target="_blank" rel="noopener">Джерело рядка ↗</a>
+              </p>
+            }
+            <details class="actions">
+              <summary>Дії з рядком</summary>
+              @if (view.signs) {
+                <button type="button" (click)="copy(item, [view.verse], ['hieroglyphs'])">
+                  Копіювати ієрогліфи
+                </button>
+              }
+              <button type="button" (click)="copy(item, [view.verse], ['transliteration'])">
+                Копіювати транслітерацію
+              </button>
+              <button type="button" (click)="copy(item, [view.verse], ['translationUk'])">
+                Копіювати переклад
+              </button>
+              <a [href]="view.verse.sourceUrl" target="_blank" rel="noopener">Джерело ↗</a>
+              @if (view.verse.editorialNotes) {
+                <p class="note">{{ view.verse.editorialNotes }}</p>
+              }
+            </details>
           </li>
+        } @empty {
+          <li>За вибраними фільтрами рядків немає.</li>
         }
       </ol>
 
       <section class="source">
         <h2>Звідки текст</h2>
-        <p>{{ item.source }}. Наукова обробка: {{ item.edition }}.</p>
+        <p>Авторка проєкту, упорядниця та редакторка — Neteru.</p>
+        <p>Джерело — Thesaurus Linguae Aegyptiae / AED-TEI.</p>
         <p>
-          <a [href]="item.url" target="_blank" rel="noopener">Відкрити джерело ↗</a>
+          Український переклад підготовлено за матеріалами наукового корпусу з використанням його
+          німецького перекладу та інструментів штучного інтелекту.
         </p>
+        <p>Ієрогліфічні реконструкції позначено окремо.</p>
         <p>
-          Корпус AED / Thesaurus Linguae Aegyptiae, ліцензія
+          Ліцензія
           <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"
             >CC BY-SA 4.0</a
-          >. З єгипетської тексти переклали німецькою єгиптологи, які працювали над корпусом. Українською це
-          машинний переклад з німецької, ще не перевірений і не академічний; ліцензія та сама.
+          >.
         </p>
+        <p>{{ item.source }}. Наукова обробка: {{ item.edition }}.</p>
         <p>
-          Головна авторка й рев’юерка бібліотеки: Neteru. Помилки виправляються в міру перевірки.
+          <a [href]="item.url" target="_blank" rel="noopener">Відкрити джерело ↗</a> ·
+          <a routerLink="/kemet/methodology">Методологія та джерела</a>
         </p>
         <p>
           Це давній текст, а не слова чи запис сучасного проєкту Omnisutra. Знаки показано в рядок
@@ -93,7 +172,7 @@
       <h2>Інші тексти</h2>
       <div class="others">
         <a matButton="filled" routerLink="/kemet">Усі гімни та молитви</a>
-        @for (other of all; track other.slug) {
+        @for (other of others; track other.slug) {
           @if (other.slug !== item.slug) {
             <a matButton="outlined" [routerLink]="['/kemet', other.slug]">{{ other.deity }}</a>
           }
@@ -103,6 +182,7 @@
   } @else if (loading()) {
     <p role="status">Завантажую текст…</p>
   } @else {
-    <h1>Текст не знайдено</h1>
+    <h1>{{ error() }}</h1>
+    <button matButton="outlined" type="button" (click)="retry()">Спробувати ще раз</button>
   }
 </div>

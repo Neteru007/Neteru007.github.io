@@ -1,0 +1,69 @@
+<div class="page">
+  <a routerLink="/kemet" class="back-link">← До гімнів і молитов</a>
+  <h1>Методологія та джерела</h1>
+  <p>Авторка проєкту, упорядниця та редакторка — Neteru.</p>
+
+  <h2>Джерела</h2>
+  <p>
+    Тексти, транслітерація, ієрогліфи й німецький переклад узяті з відкритого корпусу
+    <a href="https://github.com/simondschweitzer/aed-tei" target="_blank" rel="noopener">AED-TEI</a>
+    (знімок бази
+    <a href="https://thesaurus-linguae-aegyptiae.de/" target="_blank" rel="noopener"
+      >Thesaurus Linguae Aegyptiae</a
+    >), ліцензія CC BY-SA 4.0. Це праця єгиптологів; автора наукової обробки вказано біля кожного
+    тексту. Корпус може відставати від сайту TLA.
+  </p>
+
+  <h2>Роль штучного інтелекту</h2>
+  <p>
+    Інструмент ШІ Claude допомагав відбирати тексти з корпусу, писати код, перекладати українською з
+    німецького перекладу та складати реконструкції. Під час розробки сайту використовувався також
+    Codex. Такий переклад не є академічним виданням і може містити помилки.
+  </p>
+
+  <h2>Реконструкція</h2>
+  <p>
+    Якщо для тексту в корпусі є лише транслітерація, слово записано найчастішим його написанням в
+    інших текстах. Це не напис конкретної пам’ятки: порядок знаків, детермінативи й закінчення
+    можуть відрізнятися. Справжні знаки, якщо їх знайдено, замінюють реконструкцію разом із
+    посиланням.
+  </p>
+
+  <h2>Редакторська перевірка</h2>
+  <p>
+    Рядок позначається перевіреним лише після фактичної перевірки людиною, із зазначенням імені та
+    дати. Решта рядків має статус чернетки.
+  </p>
+
+  <h2>Позначки</h2>
+  <ul class="texts">
+    @for (status of statuses; track status.label) {
+      <li>
+        {{ status.icon }} <strong>{{ status.label }}.</strong> {{ status.help }}
+      </li>
+    }
+  </ul>
+
+  <h2>Словник понять</h2>
+  <ul class="texts">
+    @for (term of glossary; track term.translit) {
+      <li>
+        @if (term.hieroglyphs) {
+          <p class="egy hiero">{{ term.hieroglyphs }}</p>
+        }
+        <strong>{{ term.uk }}</strong> (<i>{{ term.translit }}</i
+        >): {{ term.meaning }}.
+        <span>
+          {{ term.category }} · {{ term.source
+          }}{{ term.tlaLemmaId ? ' · лема TLA ' + term.tlaLemmaId : '' }}
+        </span>
+        @if (term.alternatives.length) {
+          <span> · також: {{ term.alternatives.join('; ') }}</span>
+        }
+        @if (term.notes) {
+          <span> · {{ term.notes }}</span>
+        }
+      </li>
+    }
+  </ul>
+</div>
