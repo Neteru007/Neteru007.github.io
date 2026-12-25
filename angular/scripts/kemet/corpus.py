@@ -46,6 +46,7 @@ def sentences(corpus_dir, file_id):
         key = s.get(XML_ID)
         result.append({
             'id': key,
+            'tokens': {word.get(XML_ID) for word in s.findall(NS + 'w')},
             'hieroglyphs': joined,
             'complete': bool(translit) and good == len(translit),
             'transliteration': ' '.join(translit).replace('..', '.').replace('__', '…').replace('≡', '='),

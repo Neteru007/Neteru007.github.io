@@ -22,3 +22,6 @@
   `reviewedAt`, and only after Neteru (or another person) confirmed it.
 - Before committing: `npm test && npm run build` in `angular/`, and
   `python3 scripts/kemet/audit_provenance.py <aed-tei checkout>` after changing texts.
+- Signs that differ from AED-TEI need a complete record in `scripts/kemet/confirmed_exceptions.json`,
+  added only after a person confirmed them; otherwise the line is `unverified`.
+- Terms shared with the translator are edited only in `features/egyptian/glossary.data.ts`.

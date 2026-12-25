@@ -105,4 +105,6 @@ Every line records where its signs come from (`glyphStatus`). Lines marked `reco
 
 The Ukrainian translations were prepared with an AI tool (Claude) from the German translations of the corpus; they are not an academic edition and are shared under the same licence. These are ancient texts, not the lyrics or recordings of the modern Omnisutra project.
 
-`scripts/kemet/audit_provenance.py` compares the published lines with a local corpus checkout.
+`scripts/kemet/audit_provenance.py` compares the published lines with a local corpus checkout. Signs that differ from AED-TEI are accepted only when `scripts/kemet/confirmed_exceptions.json` records exactly these signs for the same sentence and URL, with their origin and the way they were checked; a source URL alone confirms nothing. The Sekhmet-Bastet line above is the only exception so far.
+
+Terms shared by the library and the translator are kept in one place, `src/app/features/egyptian/glossary.data.ts`; the translator reads their spellings from it.
