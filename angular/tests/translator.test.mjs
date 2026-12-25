@@ -5,6 +5,7 @@ import { source, ts } from './helpers.mjs';
 const load = async (file, strip) =>
   (await source(file)).replace(strip, '').replaceAll('export ', '');
 const code =
+  (await load('features/egyptian/glossary.data.ts', /^import .*$/gm)) +
   (await load('features/translator/data/egyptian.ts', /^import .*$/gm)) +
   (await load('features/translator/translate.ts', /^import .*$/gm));
 const { translate, EGYPTIAN_WORDS } = new Function(

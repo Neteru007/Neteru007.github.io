@@ -15,17 +15,20 @@ import { KemetLibraryService } from './kemet-library.service';
 import {
   CopyPart,
   DEFAULT_SETTINGS,
+  FILTER_ORDER,
   ReaderFlag,
   ReaderSettings,
   SETTING_LABELS,
   STATUS_INFO,
   copyText,
+  countStatuses,
   parseSettings,
+  toggleFilter,
   visibleVerses,
 } from './kemet-view';
 import { kemetCards } from './kemet.cards';
 import { loadMessage } from './kemet.loader';
-import { EgyptianVerse, KemetText } from './kemet.models';
+import { EgyptianVerse, GlyphStatus, KemetText } from './kemet.models';
 
 const STORAGE_KEY = 'kemet-reader';
 
@@ -35,6 +38,26 @@ function readSettings(): ReaderSettings {
   } catch {
     return { ...DEFAULT_SETTINGS };
   }
+}
+
+/** Scrolls once the list is rendered, and again if the hieroglyph font then moves the lines. */
+function scrollToLine(line: number): () => void {
+  const stop = new AbortController();
+  const scroll = () => {
+    if (!stop.signal.aborted)
+      document.getElementById(`line-${line}`)?.scrollIntoView({ block: 'center' });
+  };
+  // The reader's own scrolling always wins.
+  for (const event of ['wheel', 'touchmove', 'keydown'])
+    addEventListener(event, () => stop.abort(), { signal: stop.signal, passive: true });
+  setTimeout(() => {
+    scroll();
+    void document.fonts.ready.then(() => {
+      scroll();
+      stop.abort();
+    });
+  });
+  return () => stop.abort();
 }
 
 @Component({
@@ -54,6 +77,7 @@ export default class KemetTextComponent {
   readonly others = kemetCards;
   readonly labels = SETTING_LABELS;
   readonly statuses = STATUS_INFO;
+  readonly filters = FILTER_ORDER;
   readonly settings = signal(readSettings());
   readonly copied = signal('');
 
@@ -66,7 +90,16 @@ export default class KemetTextComponent {
   readonly loading = computed(() => this.stored.isLoading());
   readonly text = computed(() => (this.stored.hasValue() ? this.stored.value() : undefined));
   readonly error = computed(() => (this.stored.error() ? loadMessage(this.stored.error()) : ''));
-  readonly verses = computed(() => visibleVerses(this.text()?.lines ?? [], this.settings()));
+  readonly verses = computed(() =>
+    visibleVerses(this.text()?.lines ?? [], this.settings(), this.selectedLine()),
+  );
+  readonly counts = computed(() => countStatuses(this.text()?.lines ?? []));
+  readonly filterSummary = computed(
+    () =>
+      this.settings()
+        .filter.map((status) => STATUS_INFO[status].label)
+        .join(', ') || 'Усі рядки',
+  );
   readonly unreviewed = computed(
     () => !!this.text()?.lines.some((line) => line.reviewStatus === 'draft'),
   );
@@ -84,11 +117,7 @@ export default class KemetTextComponent {
     effect((onCleanup) => {
       const line = this.selectedLine();
       if (!line || !this.text()) return;
-      // Wait until the list is rendered before scrolling to the requested line.
-      const timer = setTimeout(() =>
-        document.getElementById(`line-${line}`)?.scrollIntoView({ block: 'center' }),
-      );
-      onCleanup(() => clearTimeout(timer));
+      onCleanup(scrollToLine(line));
     });
   }
 
@@ -102,6 +131,11 @@ export default class KemetTextComponent {
 
   resize(value: string): void {
     this.save({ ...this.settings(), glyphSize: Number(value) });
+  }
+
+  filterBy(status: GlyphStatus | null): void {
+    const filter = status ? toggleFilter(this.settings().filter, status) : [];
+    this.save({ ...this.settings(), filter });
   }
 
   private save(settings: ReaderSettings): void {

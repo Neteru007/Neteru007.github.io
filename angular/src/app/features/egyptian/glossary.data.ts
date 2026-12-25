@@ -1,9 +1,26 @@
 /**
- * Shared glossary of Egyptian concepts, used by the library and checked against the translator.
+ * Shared glossary of Egyptian concepts: the single source of agreed terms. The library lists it,
+ * and the translator takes signs, transliteration and lemma from it through `agreed()`.
  * Signs are the most frequent spelling of the lemma in the AED-TEI corpus unless noted.
  * Lemma identifiers come from the AED word list; unknown values are left out, never guessed.
  */
+export type TermId =
+  | 'netjer'
+  | 'netjeru'
+  | 'heka'
+  | 'ka'
+  | 'ba'
+  | 'akh'
+  | 'maat'
+  | 'ankh'
+  | 'djed'
+  | 'was'
+  | 'ren'
+  | 'shut'
+  | 'ib';
+
 export interface GlossaryTerm {
+  id: TermId;
   translit: string;
   uk: string;
   hieroglyphs: string;
@@ -20,6 +37,7 @@ const BY_NETERU = 'Написання виправила Neteru';
 
 export const GLOSSARY: readonly GlossaryTerm[] = [
   {
+    id: 'netjer',
     translit: 'nṯr',
     uk: 'нетер',
     hieroglyphs: '𓊹',
@@ -31,6 +49,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     notes: 'Один прапорець; часто з соколом 𓊹𓅆.',
   },
   {
+    id: 'netjeru',
     translit: 'nṯr.w',
     uk: 'нетеру',
     hieroglyphs: '𓊹𓊹𓊹',
@@ -42,6 +61,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     notes: 'Прапорець пишуть тричі.',
   },
   {
+    id: 'heka',
     translit: 'ḥkꜣ',
     uk: 'Хека',
     hieroglyphs: '',
@@ -52,6 +72,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     notes: 'Знаки й ідентифікатор леми іменника ще не підтверджені.',
   },
   {
+    id: 'ka',
     translit: 'kꜣ',
     uk: 'Ка',
     hieroglyphs: '𓂓𓏤',
@@ -63,6 +84,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     notes: 'Не плутати з омонімом kꜣ «бик».',
   },
   {
+    id: 'ba',
     translit: 'bꜣ',
     uk: 'Ба',
     hieroglyphs: '𓅡𓏤𓏱',
@@ -73,6 +95,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     tlaLemmaId: '52840',
   },
   {
+    id: 'akh',
     translit: 'ꜣḫ',
     uk: 'Ах',
     hieroglyphs: '𓅜𓐍',
@@ -83,6 +106,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     tlaLemmaId: '203',
   },
   {
+    id: 'maat',
     translit: 'mꜣꜥ.t',
     uk: 'Маат',
     hieroglyphs: '𓌳𓐙𓂝𓏏𓏯𓏛',
@@ -93,6 +117,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     tlaLemmaId: '66620',
   },
   {
+    id: 'ankh',
     translit: 'ꜥnḫ',
     uk: 'Анх',
     hieroglyphs: '𓋹',
@@ -103,6 +128,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     tlaLemmaId: '38540',
   },
   {
+    id: 'djed',
     translit: 'ḏd',
     uk: 'Джед',
     hieroglyphs: '𓊽',
@@ -114,6 +140,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     notes: 'Не плутати з дієсловом ḏd «казати».',
   },
   {
+    id: 'was',
     translit: 'wꜣs',
     uk: 'Уас',
     hieroglyphs: '𓌀',
@@ -124,6 +151,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     tlaLemmaId: '43300',
   },
   {
+    id: 'ren',
     translit: 'rn',
     uk: 'Рен',
     hieroglyphs: '𓂋𓈖',
@@ -134,6 +162,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     tlaLemmaId: '94700',
   },
   {
+    id: 'shut',
     translit: 'šw.t',
     uk: 'Шут',
     hieroglyphs: '𓋼𓏏𓏤𓏱',
@@ -145,6 +174,7 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     notes: 'Є омоніми šw.t «перо» та «бік».',
   },
   {
+    id: 'ib',
     translit: 'jb',
     uk: 'Іб',
     hieroglyphs: '𓄣𓏤',
@@ -155,3 +185,11 @@ export const GLOSSARY: readonly GlossaryTerm[] = [
     tlaLemmaId: '23290',
   },
 ];
+
+/** The agreed spelling of a term, in the shape of a translator dictionary entry. */
+export function agreed(id: TermId): { tla: number; signs: string; translit: string } {
+  const term = GLOSSARY.find((item) => item.id === id);
+  if (!term?.hieroglyphs || !term.tlaLemmaId)
+    throw new Error(`Glossary term "${id}" has no confirmed spelling`);
+  return { tla: Number(term.tlaLemmaId), signs: term.hieroglyphs, translit: term.translit };
+}

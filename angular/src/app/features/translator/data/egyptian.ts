@@ -1,6 +1,8 @@
 // Generated from the AED / Thesaurus Linguae Aegyptiae word list and corpus
 // (https://github.com/simondschweitzer/aed-tei), CC BY-SA 4.0.
+// Concepts shared with the library come from the common glossary through agreed().
 // Spellings are attested in Egyptian texts; the Ukrainian matching is our own.
+import { agreed } from '../../egyptian/glossary.data';
 import { EgyptianWord } from '../translate';
 
 export const EGYPTIAN_WORDS: EgyptianWord[] = [
@@ -307,18 +309,14 @@ export const EGYPTIAN_WORDS: EgyptianWord[] = [
   { group: 'Люди', tla: 95820, forms: 'народ народу', signs: '𓂋𓐍𓇋𓇋𓏏𓅛𓀀𓁐𓏥', translit: 'rḫ.yt' },
   {
     group: 'Боги й душа',
-    tla: 90260,
+    ...agreed('netjer'),
     forms: 'бог бога богу богом боже нетер нетера нетером нетерові',
-    signs: '𓊹',
-    translit: 'nṯr',
     note: 'один прапорець, часто з соколом 𓊹𓅆',
   },
   {
     group: 'Боги й душа',
-    tla: 90260,
+    ...agreed('netjeru'),
     forms: 'нетеру нетери нетерів боги богів богам богами',
-    signs: '𓊹𓊹𓊹',
-    translit: 'nṯr.w',
     note: 'множина: прапорець пишуть тричі, часто ще 𓅆𓏫',
   },
   {
@@ -339,10 +337,8 @@ export const EGYPTIAN_WORDS: EgyptianWord[] = [
   },
   {
     group: 'Боги й душа',
-    tla: 52840,
+    ...agreed('ba'),
     forms: 'душа душі душу душею ба',
-    signs: '𓅡𓏤𓏱',
-    translit: 'bꜣ',
     note: 'душа «ба»',
   },
   {
@@ -356,26 +352,20 @@ export const EGYPTIAN_WORDS: EgyptianWord[] = [
   },
   {
     group: 'Боги й душа',
-    tla: 203,
+    ...agreed('akh'),
     forms: 'дух духа духу духом ах',
-    signs: '𓅜𓐍',
-    translit: 'ꜣḫ',
     note: 'просвітлений дух «ах»',
   },
   {
     group: 'Боги й душа',
-    tla: 162870,
+    ...agreed('ka'),
     forms: 'ка двійник',
-    signs: '𓂓𓏤',
-    translit: 'kꜣ',
     note: 'життєва сила',
   },
   {
     group: 'Боги й душа',
-    tla: 23290,
-    forms: 'серце серця серцю серцем',
-    signs: '𓄣𓏤',
-    translit: 'jb',
+    ...agreed('ib'),
+    forms: 'серце серця серцю серцем іб',
     note: 'осердя думок і почуттів',
   },
   {
@@ -396,10 +386,8 @@ export const EGYPTIAN_WORDS: EgyptianWord[] = [
   },
   {
     group: 'Боги й душа',
-    tla: 38540,
+    ...agreed('ankh'),
     forms: 'життя життю життям анх',
-    signs: '𓋹',
-    translit: 'ꜥnḫ',
   },
   {
     group: 'Боги й душа',
@@ -439,10 +427,8 @@ export const EGYPTIAN_WORDS: EgyptianWord[] = [
   },
   {
     group: 'Боги й душа',
-    tla: 66620,
-    forms: 'правда правди правду істина істини істину',
-    signs: '𓌳𓐙𓂝𓏏𓏯𓏛',
-    translit: 'mꜣꜥ.t',
+    ...agreed('maat'),
+    forms: 'правда правди правду істина істини істину маат',
   },
   {
     group: 'Боги й душа',
@@ -483,10 +469,8 @@ export const EGYPTIAN_WORDS: EgyptianWord[] = [
   },
   {
     group: 'Боги й душа',
-    tla: 94700,
-    forms: "ім'я імені іменем імена",
-    signs: '𓂋𓈖',
-    translit: 'rn',
+    ...agreed('ren'),
+    forms: "ім'я імені іменем імена рен",
   },
   {
     group: 'Боги й душа',
@@ -527,6 +511,24 @@ export const EGYPTIAN_WORDS: EgyptianWord[] = [
     signs: '𓎛𓇳𓎛',
     translit: 'nḥḥ',
     note: 'безмежний час «нехех»',
+  },
+  {
+    group: 'Боги й душа',
+    ...agreed('shut'),
+    forms: 'тінь тіні тінню шут',
+    note: 'тінь людини «шут»',
+  },
+  {
+    group: 'Боги й душа',
+    ...agreed('djed'),
+    forms: 'джед стійкість стійкості',
+    note: 'стійкість, стовп «джед»',
+  },
+  {
+    group: 'Боги й душа',
+    ...agreed('was'),
+    forms: 'уас добробут добробуту',
+    note: 'влада, добробут; скіпетр «уас»',
   },
   { group: 'Природа', tla: 93290, forms: 'сонце сонця сонцю сонцем', signs: '𓇳𓏤', translit: 'rꜥw' },
   {

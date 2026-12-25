@@ -21,11 +21,12 @@
           {{ item.note }}
           <a [href]="item.noteUrl" target="_blank" rel="noopener">Перший рядок у TLA ↗</a>
         </p>
-      } @else if (reconstructed()) {
+      }
+      @if (reconstructed()) {
         <p class="notice">
-          <strong>Реконструкцію ієрогліфів тут проводила Neteru.</strong> У відкритій копії корпусу
-          для цього тексту знаків немає, тому кожне слово записано найчастішим написанням з інших
-          текстів. На пам’ятці воно могло виглядати інакше.
+          <strong>Ієрогліфічна реконструкція.</strong> Написання відновлено за транслітерацією та
+          засвідченими варіантами відповідних слів в інших давньоєгипетських текстах. Реконструкція
+          може відрізнятися від історичного оригіналу та потребує додаткової перевірки.
         </p>
       }
 
@@ -73,6 +74,30 @@
           </button>
         </div>
       </details>
+      <details class="settings">
+        <summary>Показано: {{ filterSummary() }}</summary>
+        <p id="filter-help" class="note">Можна вибрати кілька.</p>
+        <div class="filters" role="group" aria-label="Фільтр рядків" aria-describedby="filter-help">
+          <button
+            type="button"
+            [attr.aria-pressed]="!settings().filter.length"
+            (click)="filterBy(null)"
+          >
+            Усі рядки ({{ item.lines.length }})
+          </button>
+          @for (status of filters; track status) {
+            <button
+              type="button"
+              [title]="statuses[status].help"
+              [attr.aria-pressed]="settings().filter.includes(status)"
+              (click)="filterBy(status)"
+            >
+              <span aria-hidden="true">{{ statuses[status].icon }}</span>
+              {{ statuses[status].label }} ({{ counts()[status] }})
+            </button>
+          }
+        </div>
+      </details>
       <p class="copied" role="status">{{ copied() }}</p>
 
       <ol class="verses">
@@ -96,14 +121,20 @@
                 }
               }
             </div>
+            @if (view.revealed) {
+              <p class="note">
+                Рядок показано за прямим посиланням: ваші фільтри його приховують.
+                <a [routerLink]="['/kemet', item.slug]">Сховати</a>
+              </p>
+            }
             @if (view.signs) {
               <p class="egy hiero" [style.font-size.rem]="settings().glyphSize">{{ view.signs }}</p>
             }
             @if (view.translit) {
               <p class="translit">{{ view.translit }}</p>
             }
-            @if (settings().translationUk) {
-              <p class="uk">{{ view.verse.translationUk }}</p>
+            @if (view.uk) {
+              <p class="uk">{{ view.uk }}</p>
             }
             @if (settings().translationDe && view.verse.translationDe) {
               <p class="translit" lang="de">{{ view.verse.translationDe }}</p>
@@ -136,7 +167,10 @@
             </details>
           </li>
         } @empty {
-          <li>За вибраними фільтрами рядків немає.</li>
+          <li>
+            За вибраними фільтрами рядків немає.
+            <button matButton type="button" (click)="filterBy(null)">Показати всі рядки</button>
+          </li>
         }
       </ol>
 

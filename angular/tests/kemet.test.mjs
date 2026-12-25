@@ -18,13 +18,16 @@ const kemet = await compile(
     'features/kemet/kemet.loader.ts',
     'features/kemet/kemet-view.ts',
   ],
-  'parseIndex, parseText, loadJson, KemetLoadError, parseSettings, visibleVerses, copyText, DEFAULT_SETTINGS',
+  'parseIndex, parseText, loadJson, KemetLoadError, parseSettings, visibleVerses, copyText, toggleFilter, countStatuses, FILTER_ORDER, GLYPH_STATUSES, DEFAULT_SETTINGS',
 );
-const { translate, EGYPTIAN_WORDS } = await compile(
-  ['features/translator/data/egyptian.ts', 'features/translator/translate.ts'],
-  'translate, EGYPTIAN_WORDS',
+const { translate, EGYPTIAN_WORDS, GLOSSARY, agreed } = await compile(
+  [
+    'features/egyptian/glossary.data.ts',
+    'features/translator/data/egyptian.ts',
+    'features/translator/translate.ts',
+  ],
+  'translate, EGYPTIAN_WORDS, GLOSSARY, agreed',
 );
-const { GLOSSARY } = await compile(['features/egyptian/glossary.data.ts'], 'GLOSSARY');
 
 const DIR = new URL('../public/kemet/', import.meta.url);
 const json = async (url) => JSON.parse(await readFile(url, 'utf8'));
@@ -100,16 +103,24 @@ test('netjer, netjeru, Ptah and bird keep their spellings', () => {
   assert.equal(signs('птах'), '𓅿');
 });
 
-test('the translator agrees with the glossary on shared lemmas', () => {
-  for (const [translit, word] of [
-    ['nṯr', 'нетер'],
-    ['nṯr.w', 'нетеру'],
-    ['rn', "ім'я"],
-    ['jb', 'серце'],
-    ['ꜥnḫ', 'анх'],
-  ])
-    assert.equal(signs(word), GLOSSARY.find((t) => t.translit === translit).hieroglyphs, word);
-  assert(EGYPTIAN_WORDS.length);
+test('the glossary is the only source of the terms it shares with the translator', async () => {
+  const dictionary = await source('features/translator/data/egyptian.ts');
+  assert.equal(new Set(GLOSSARY.map((term) => term.id)).size, GLOSSARY.length);
+  for (const term of GLOSSARY.filter((item) => item.hieroglyphs)) {
+    assert(dictionary.includes(`agreed('${term.id}')`), term.id);
+    assert.equal(signs(term.uk.toLowerCase()), term.hieroglyphs, term.uk);
+    // Another entry with the same lemma and transliteration would be a second source.
+    const copies = EGYPTIAN_WORDS.filter(
+      (word) => !word.plural && word.tla === +term.tlaLemmaId && word.translit === term.translit,
+    );
+    assert.equal(copies.length, 1, term.id);
+  }
+  assert.throws(() => agreed('heka'), /no confirmed spelling/);
+});
+
+test('the capital letter still tells the goddess Maat from the concept', () => {
+  assert.equal(signs('Маат'), '𓁦');
+  assert.equal(signs('маат'), GLOSSARY.find((term) => term.id === 'maat').hieroglyphs);
 });
 
 test('load failures are told apart', async () => {
@@ -135,7 +146,7 @@ test('reader filters and copied text keep the reconstruction visible', () => {
   const litany = texts.get('sekhmet');
   const attested = kemet.visibleVerses(litany.lines, {
     ...kemet.DEFAULT_SETTINGS,
-    onlyAttested: true,
+    filter: ['original', 'partial'],
   });
   assert.deepEqual(
     attested.map((v) => v.number),
@@ -150,6 +161,64 @@ test('reader filters and copied text keep the reconstruction visible', () => {
   assert.match(kemet.copyText(litany, [litany.lines[1]], ['hieroglyphs']), /реконструкцію/);
   assert.match(kemet.copyText(litany, litany.lines, ['translationUk'], true), /CC BY-SA 4\.0/);
   assert.deepEqual(kemet.parseSettings('{broken'), kemet.DEFAULT_SETTINGS);
+});
+
+test('each status has its own filter and filters combine', () => {
+  const { DEFAULT_SETTINGS, FILTER_ORDER, toggleFilter, visibleVerses } = kemet;
+  assert.deepEqual([...FILTER_ORDER].sort(), [...kemet.GLYPH_STATUSES].sort());
+  const sample = FILTER_ORDER.map((glyphStatus) => ({ ...lines[0], glyphStatus }));
+  const shown = (filter) =>
+    visibleVerses(sample, { ...DEFAULT_SETTINGS, filter }).map((v) => v.verse.glyphStatus);
+  assert.deepEqual(shown([]), FILTER_ORDER);
+  for (const status of FILTER_ORDER) assert.deepEqual(shown([status]), [status]);
+  const pair = toggleFilter(toggleFilter([], 'missing'), 'original');
+  assert.deepEqual(pair, ['original', 'missing']);
+  assert.deepEqual(shown(pair), pair);
+  assert.deepEqual(toggleFilter(pair, 'original'), ['missing']);
+  const counts = Object.values(kemet.countStatuses(lines));
+  assert.equal(
+    counts.reduce((sum, n) => sum + n),
+    lines.length,
+  );
+});
+
+test('a linked line is shown in spite of the settings, which stay unchanged', () => {
+  const settings = Object.freeze({ ...kemet.DEFAULT_SETTINGS, filter: ['original'] });
+  const litany = texts.get('sekhmet').lines;
+  const views = kemet.visibleVerses(litany, settings, 3);
+  assert.deepEqual(
+    views.map((v) => [v.number, v.revealed]),
+    [
+      [1, false],
+      [3, true],
+    ],
+  );
+  assert.equal(kemet.visibleVerses(litany, settings).length, 1);
+  assert.equal(kemet.visibleVerses(litany, settings, 999).length, 1);
+  const nothing = { ...settings, hieroglyphs: false, translationUk: false };
+  assert(kemet.visibleVerses(litany, nothing, 3)[1].uk);
+});
+
+test('saved settings are restored, checked and carried over from the old filter', () => {
+  const { parseSettings, DEFAULT_SETTINGS } = kemet;
+  const saved = { ...DEFAULT_SETTINGS, notes: true, filter: ['partial', 'missing'], glyphSize: 3 };
+  assert.deepEqual(parseSettings(JSON.stringify(saved)), saved);
+  assert.deepEqual(parseSettings('{"onlyAttested":true}').filter, ['original', 'partial']);
+  assert.deepEqual(parseSettings('{"filter":["bogus",7,"missing"]}').filter, ['missing']);
+  assert.deepEqual(parseSettings('{"filter":"missing"}').filter, []);
+});
+
+test('the reconstruction notice credits the method, not a person', async () => {
+  const page = (await source('features/kemet/kemet-text.component.html')).replace(/\s+/g, ' ');
+  assert(!/реконструкцію[^.]*Neteru/i.test(page));
+  assert(
+    page.includes(
+      '<strong>Ієрогліфічна реконструкція.</strong> Написання відновлено за транслітерацією та ' +
+        'засвідченими варіантами відповідних слів в інших давньоєгипетських текстах. ' +
+        'Реконструкція може відрізнятися від історичного оригіналу та потребує додаткової перевірки.',
+    ),
+  );
+  assert(page.includes('Авторка проєкту, упорядниця та редакторка — Neteru.'));
 });
 
 test('home page cards are in step with the index', async () => {

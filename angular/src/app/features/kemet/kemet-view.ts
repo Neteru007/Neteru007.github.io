@@ -9,12 +9,13 @@ export interface ReaderSettings {
   notes: boolean;
   sources: boolean;
   statuses: boolean;
-  onlyAttested: boolean;
   hideReconstructed: boolean;
+  /** Shown line statuses; an empty list means all lines. */
+  filter: readonly GlyphStatus[];
   glyphSize: number;
 }
 
-export type ReaderFlag = Exclude<keyof ReaderSettings, 'glyphSize'>;
+export type ReaderFlag = Exclude<keyof ReaderSettings, 'glyphSize' | 'filter'>;
 
 export const DEFAULT_SETTINGS: ReaderSettings = {
   hieroglyphs: true,
@@ -24,8 +25,8 @@ export const DEFAULT_SETTINGS: ReaderSettings = {
   notes: false,
   sources: false,
   statuses: true,
-  onlyAttested: false,
   hideReconstructed: false,
+  filter: [],
   glyphSize: 2,
 };
 
@@ -37,25 +38,53 @@ export const SETTING_LABELS: readonly [ReaderFlag, string][] = [
   ['notes', 'Редакторські примітки'],
   ['sources', 'Джерела рядків'],
   ['statuses', 'Статуси достовірності'],
-  ['onlyAttested', 'Лише засвідчені ієрогліфи'],
-  ['hideReconstructed', 'Приховати реконструкції'],
+  ['hideReconstructed', 'Приховати знаки реконструкцій'],
 ];
 
 export const STATUS_INFO: Record<GlyphStatus, { icon: string; label: string; help: string }> = {
-  original: { icon: '🟢', label: 'Засвідчені', help: 'Знаки збігаються з джерелом.' },
+  original: { icon: '🟢', label: 'Повністю засвідчені', help: 'Знаки збігаються з джерелом.' },
   partial: {
     icon: '🟡',
-    label: 'Неповні знаки',
+    label: 'Частково збережені',
     help: 'Знаки з джерела, але для частини слів їх немає.',
   },
   reconstructed: {
     icon: '🟠',
-    label: 'Реконструкція',
+    label: 'Реконструйовані',
     help: 'Знаки складено за написаннями з інших текстів.',
   },
   missing: { icon: '⚪', label: 'Лише транслітерація', help: 'У джерелі знаків немає.' },
-  unverified: { icon: '🔵', label: 'Потребує перевірки', help: 'Походження знаків не з’ясоване.' },
+  unverified: { icon: '🔵', label: 'Неперевірені', help: 'Походження знаків не з’ясоване.' },
 };
+
+/** Filter buttons in reading order; several can be combined. */
+export const FILTER_ORDER: readonly GlyphStatus[] = [
+  'original',
+  'partial',
+  'reconstructed',
+  'missing',
+  'unverified',
+];
+
+export function toggleFilter(
+  filter: readonly GlyphStatus[],
+  status: GlyphStatus,
+): readonly GlyphStatus[] {
+  return FILTER_ORDER.filter((item) => filter.includes(item) !== (item === status));
+}
+
+export function countStatuses(verses: readonly EgyptianVerse[]): Record<GlyphStatus, number> {
+  const counts = { original: 0, partial: 0, reconstructed: 0, missing: 0, unverified: 0 };
+  for (const { glyphStatus } of verses) counts[glyphStatus]++;
+  return counts;
+}
+
+function parseFilter(value: Record<string, unknown>): readonly GlyphStatus[] {
+  const filter = value['filter'];
+  if (Array.isArray(filter)) return FILTER_ORDER.filter((status) => filter.includes(status));
+  // Settings saved before the filters were split.
+  return value['onlyAttested'] === true ? ['original', 'partial'] : [];
+}
 
 export function parseSettings(stored: string | null): ReaderSettings {
   const settings = { ...DEFAULT_SETTINGS };
@@ -66,6 +95,7 @@ export function parseSettings(stored: string | null): ReaderSettings {
       const flag = (value as Record<string, unknown>)[key];
       if (typeof flag === 'boolean') settings[key] = flag;
     }
+    settings.filter = parseFilter(value as Record<string, unknown>);
     const size = (value as Record<string, unknown>)['glyphSize'];
     if (typeof size === 'number' && size >= 1.4 && size <= 3.6) settings.glyphSize = size;
   } catch {
@@ -79,28 +109,35 @@ export interface VerseView {
   verse: EgyptianVerse;
   signs: string;
   translit: string;
+  uk: string;
+  /** The filters hide this line; it is shown only because the address points to it. */
+  revealed: boolean;
 }
 
+/** `linked` is the line number from the address: it is shown whatever the settings say. */
 export function visibleVerses(
   verses: readonly EgyptianVerse[],
   settings: ReaderSettings,
+  linked = 0,
 ): VerseView[] {
-  return verses
-    .map((verse, i) => {
-      const hidden =
-        !settings.hieroglyphs ||
-        (settings.hideReconstructed && verse.glyphStatus === 'reconstructed');
-      const signs = hidden ? '' : verse.hieroglyphs;
-      // Without signs the transliteration is the only Egyptian text of the line.
-      const needsTranslit = settings.transliteration || (settings.hieroglyphs && !signs);
-      return { number: i + 1, verse, signs, translit: needsTranslit ? verse.transliteration : '' };
-    })
-    .filter(
-      ({ verse }) =>
-        !settings.onlyAttested ||
-        verse.glyphStatus === 'original' ||
-        verse.glyphStatus === 'partial',
-    );
+  const views: VerseView[] = [];
+  verses.forEach((verse, i) => {
+    const number = i + 1;
+    const passes = !settings.filter.length || settings.filter.includes(verse.glyphStatus);
+    if (!passes && number !== linked) return;
+    const hidden =
+      !settings.hieroglyphs ||
+      (settings.hideReconstructed && verse.glyphStatus === 'reconstructed');
+    const signs = hidden ? '' : verse.hieroglyphs;
+    // Without signs the transliteration is the only Egyptian text of the line.
+    const needsTranslit = settings.transliteration || (settings.hieroglyphs && !signs);
+    const translit = needsTranslit ? verse.transliteration : '';
+    // A linked line must not be empty even when every kind of text is switched off.
+    const needsUk = settings.translationUk || (number === linked && !signs && !translit);
+    const uk = needsUk ? verse.translationUk : '';
+    views.push({ number, verse, signs, translit, uk, revealed: !passes });
+  });
+  return views;
 }
 
 export type CopyPart = 'hieroglyphs' | 'transliteration' | 'translationUk';
