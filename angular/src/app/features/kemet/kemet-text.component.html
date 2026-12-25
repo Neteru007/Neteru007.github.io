@@ -8,6 +8,12 @@
         <p class="about">{{ item.about }}</p>
       }
 
+      @if (!('reviewed' in item && item.reviewed)) {
+        <p class="pending">
+          ☐ Ще на перевірці: зроблено машинним інтелектом, людина переглядає.
+        </p>
+      }
+
       @if ('note' in item && item.note) {
         <p class="notice">
           {{ item.note }}

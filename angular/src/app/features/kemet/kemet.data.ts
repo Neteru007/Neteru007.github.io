@@ -5,6 +5,8 @@ export interface KemetLine {
   uk: string;
 }
 export interface KemetText {
+  /** Set once a person has checked the whole text. */
+  reviewed?: boolean;
   reconstructed?: boolean;
   note?: string;
   noteUrl?: string;

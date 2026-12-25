@@ -19,6 +19,10 @@ h2 {
 .source {
   color: var(--muted);
 }
+.pending {
+  font-weight: 600;
+  color: var(--mat-sys-tertiary);
+}
 .verses {
   margin: 24px 0;
   padding: 0;
