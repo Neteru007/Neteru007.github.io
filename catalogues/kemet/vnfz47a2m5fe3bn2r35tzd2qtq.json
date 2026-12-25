@@ -1,1 +1,36 @@
-{"slug":"vnfz47a2m5fe3bn2r35tzd2qtq","group":"Боги","deity":"","glyph":"","title":"Хвала Хнуму (напис на пов’язці)","about":"","source":"Назва в корпусі: «[Schurz-Inschrift]»","edition":"Ingelore Hafemann","url":"https://github.com/simondschweitzer/aed-tei/blob/master/files/VNFZ47A2M5FE3BN2R35TZD2QTQ.xml","lines":[{"egy":"𓇋𓏥𓀢 𓈖 𓂓𓏤 𓎸𓃝 𓎟𓁷𓏤𓅨 𓂞 𓋹𓍑𓋴 𓂞 𓀿 𓄤𓆑𓂋 𓐝𓆱𓏏𓏤 𓀗 … 𓄂𓂝 𓉺𓇋𓇋𓀽","translit":"jꜣ.pl n kꜣ H̱nm.w nb-Ḥr-wr ḏi̯ ꜥnḫ-wḏꜣ-snb ḏi̯ qrs nfr m-ḫt jꜣw.t n ḥꜣ.tj-ꜥ Jwn.y","uk":"Хвала ка Хнума, володаря Гервера, що дає життя, благополуччя й здоров’я та гарне поховання після старості градоначальникові Юні."},{"egy":"𓁹𓈖 𓅭𓏤 𓆑 𓋴𓋹𓈖𓐍 𓂋𓏏 𓆑 𓄂𓂝","translit":"jri̯.n zꜣ =f sꜥnḫ rtn =f ḥꜣ.tj-ꜥ","uk":"Зроблено його сином, що дає жити його імені, градоначальником."}]}
+{
+  "slug": "vnfz47a2m5fe3bn2r35tzd2qtq",
+  "group": "Боги",
+  "deity": "",
+  "glyph": "",
+  "title": "Хвала Хнуму (напис на пов’язці)",
+  "about": "",
+  "source": "Назва в корпусі: «[Schurz-Inschrift]»",
+  "edition": "Ingelore Hafemann",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/VNFZ47A2M5FE3BN2R35TZD2QTQ.xml",
+  "lines": [
+    {
+      "id": "vnfz47a2m5fe3bn2r35tzd2qtq-1",
+      "hieroglyphs": "𓇋𓏥𓀢 𓈖 𓂓𓏤 𓎸𓃝 𓎟𓁷𓏤𓅨 𓂞 𓋹𓍑𓋴 𓂞 𓀿 𓄤𓆑𓂋 𓐝𓆱𓏏𓏤 𓀗 … 𓄂𓂝 𓉺𓇋𓇋𓀽",
+      "transliteration": "jꜣ.pl n kꜣ H̱nm.w nb-Ḥr-wr ḏi̯ ꜥnḫ-wḏꜣ-snb ḏi̯ qrs nfr m-ḫt jꜣw.t n ḥꜣ.tj-ꜥ Jwn.y",
+      "translationUk": "Хвала ка Хнума, володаря Гервера, що дає життя, благополуччя й здоров’я та гарне поховання після старості градоначальникові Юні.",
+      "translationDe": "Lobpreis für den Ka des Chnum, des Herrn von Her-wer, der Leben-Heil-und-Gesundheit gibt, der ein schönes Begräbnis nach dem Alter 〈für〉 den Bürgermeister Iuny gibt.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/VNFZ47A2M5FE3BN2R35TZD2QTQ.xml?plain=1#L114",
+      "tlaSentenceId": "IBUBd5jLjV7VZ02ujauZTR4SIt0",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "vnfz47a2m5fe3bn2r35tzd2qtq-2",
+      "hieroglyphs": "𓁹𓈖 𓅭𓏤 𓆑 𓋴𓋹𓈖𓐍 𓂋𓏏 𓆑 𓄂𓂝",
+      "transliteration": "jri̯.n zꜣ =f sꜥnḫ rtn =f ḥꜣ.tj-ꜥ",
+      "translationUk": "Зроблено його сином, що дає жити його імені, градоначальником.",
+      "translationDe": "Gemacht von seinem Sohn, der seinen Namen leben lässt, der Bürgermeister.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/VNFZ47A2M5FE3BN2R35TZD2QTQ.xml?plain=1#L131",
+      "tlaSentenceId": "IBUBdxO7kEOWO06QvJwCWAPoB18",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    }
+  ]
+}

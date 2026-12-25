@@ -1,1 +1,46 @@
-{"slug":"3idwegs4fndlbndwy7wguo2n3q","group":"Ра і сонце","deity":"","glyph":"","title":"Хвала Ра на заході (стела Собекхотепа)","about":"","source":"Назва в корпусі: «〈Stele des Sobekhotep (Kairo CG 20277)〉»","edition":"Alexander Schütze","url":"https://github.com/simondschweitzer/aed-tei/blob/master/files/3IDWEGS4FNDLBNDWY7WGUO2N3Q.xml","lines":[{"egy":"𓂋𓂞𓏏 𓇍𓇋𓀢 𓋔 𓂋𓂝𓇳𓏤𓀭 𓐍𓏏𓆑 𓊵𓏏𓊪 𓆑 𓅓 𓋹𓈖𓐍 𓇳𓏤𓎟 𓇋𓋔 𓅨𓂋𓇙𓎆𓏥 𓋴𓃀𓎡𓊵 𓆓𓂧 𓆑","translit":"rdi̯.t jyꜣ.w n Rꜥ ḫft ḥtp =f m ꜥnḫ rꜥ-nb jn wr-mḏ.pl-šmꜥ.w Sbk-ḥtp ḏd =f","uk":"Хвала Ра, коли він щодня заходить у житті, від великого з Десятки Верхнього Єгипту Собекхотепа, який каже:"},{"egy":"𓇋𓐩𓆓 𓁷𓏤 𓎡 𓂋𓂝𓇳𓏤𓅃𓈌𓏏𓏭 𓅓 𓉐𓂋𓏏𓏥 𓆑 𓇼𓇳 𓂋 𓄟𓊃𓏏 𓆑 𓇳𓏤𓎟","translit":"j:nḏ ḥr =k Rꜥ-Ḥr-ꜣḫ.tj m pr.t.pl =f dwꜣ.w r ms.wt =f rꜥ-nb","uk":"Вітаю тебе, Ра-Горахті, у твоїй ході від раннього ранку до вечірньої трапези щодня."},{"egy":"𓇋𓈖 𓌢𓈖𓏏 𓆑 𓋴𓋹 𓂋𓈖 𓆑 𓎟𓏏𓉐 𓄣𓏤𓇋𓂝𓈗𓁐","translit":"jn sn.t =f sꜥnḫ.t rn =f nb.t-pr Jb=j-jꜥ","uk":"Це його сестра оживляє його ім’я, господиня дому Ібія."}]}
+{
+  "slug": "3idwegs4fndlbndwy7wguo2n3q",
+  "group": "Ра і сонце",
+  "deity": "",
+  "glyph": "",
+  "title": "Хвала Ра на заході (стела Собекхотепа)",
+  "about": "",
+  "source": "Назва в корпусі: «〈Stele des Sobekhotep (Kairo CG 20277)〉»",
+  "edition": "Alexander Schütze",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3IDWEGS4FNDLBNDWY7WGUO2N3Q.xml",
+  "lines": [
+    {
+      "id": "3idwegs4fndlbndwy7wguo2n3q-1",
+      "hieroglyphs": "𓂋𓂞𓏏 𓇍𓇋𓀢 𓋔 𓂋𓂝𓇳𓏤𓀭 𓐍𓏏𓆑 𓊵𓏏𓊪 𓆑 𓅓 𓋹𓈖𓐍 𓇳𓏤𓎟 𓇋𓋔 𓅨𓂋𓇙𓎆𓏥 𓋴𓃀𓎡𓊵 𓆓𓂧 𓆑",
+      "transliteration": "rdi̯.t jyꜣ.w n Rꜥ ḫft ḥtp =f m ꜥnḫ rꜥ-nb jn wr-mḏ.pl-šmꜥ.w Sbk-ḥtp ḏd =f",
+      "translationUk": "Хвала Ра, коли він щодня заходить у житті, від великого з Десятки Верхнього Єгипту Собекхотепа, який каже:",
+      "translationDe": "Lobpreis Geben für Re, wenn er untergeht im Leben täglich, durch den Großen der Zehn von Oberägypten, Sobek-hotep, wobei er sagt:",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3IDWEGS4FNDLBNDWY7WGUO2N3Q.xml?plain=1#L122",
+      "tlaSentenceId": "IBUBdWNW3ihtVUWMhvOUC1XfPgU",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "3idwegs4fndlbndwy7wguo2n3q-2",
+      "hieroglyphs": "𓇋𓐩𓆓 𓁷𓏤 𓎡 𓂋𓂝𓇳𓏤𓅃𓈌𓏏𓏭 𓅓 𓉐𓂋𓏏𓏥 𓆑 𓇼𓇳 𓂋 𓄟𓊃𓏏 𓆑 𓇳𓏤𓎟",
+      "transliteration": "j:nḏ ḥr =k Rꜥ-Ḥr-ꜣḫ.tj m pr.t.pl =f dwꜣ.w r ms.wt =f rꜥ-nb",
+      "translationUk": "Вітаю тебе, Ра-Горахті, у твоїй ході від раннього ранку до вечірньої трапези щодня.",
+      "translationDe": "Sei gegrüßt, Re-Harachte bei seinem Auszug, vom frühen Morgen bis zu seinem Abendbrot täglich.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3IDWEGS4FNDLBNDWY7WGUO2N3Q.xml?plain=1#L142",
+      "tlaSentenceId": "IBUBdWGQOnHKI0SWt3iyEuFc7lo",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "3idwegs4fndlbndwy7wguo2n3q-3",
+      "hieroglyphs": "𓇋𓈖 𓌢𓈖𓏏 𓆑 𓋴𓋹 𓂋𓈖 𓆑 𓎟𓏏𓉐 𓄣𓏤𓇋𓂝𓈗𓁐",
+      "transliteration": "jn sn.t =f sꜥnḫ.t rn =f nb.t-pr Jb=j-jꜥ",
+      "translationUk": "Це його сестра оживляє його ім’я, господиня дому Ібія.",
+      "translationDe": "Es ist seine Schwester, die seinen Namen belebt, die Hausherrin Ib-ja.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3IDWEGS4FNDLBNDWY7WGUO2N3Q.xml?plain=1#L158",
+      "tlaSentenceId": "IBUBd5bhN5fgZkWrsHhA5hvWpIk",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    }
+  ]
+}

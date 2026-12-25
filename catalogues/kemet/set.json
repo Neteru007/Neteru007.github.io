@@ -1,0 +1,37 @@
+{
+  "slug": "set",
+  "group": "",
+  "deity": "Сет",
+  "glyph": "𓃩",
+  "title": "Привітання Сету",
+  "about": "Молитва везира Сеті зі стели «Рік 400» часів Рамсеса II.",
+  "source": "Стела «400 років» (Каїр, JdE 60539)",
+  "edition": "Silke Grallert",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/6DML3HIDRFC2HHCCLUD6TUCTPI.xml",
+  "lines": [
+    {
+      "id": "set-6",
+      "hieroglyphs": "𓇋𓐩𓏌 𓁷𓏤 𓎡 𓁣𓅆 𓅭𓏤𓏌𓏏𓁐 𓉻𓄇𓄇𓏤 𓅓 𓏲𓇋𓄿𓊛𓅆𓈖𓁨𓏤𓏪 𓐍𓂋𓀒 𓐍𓆑𓏏𓏱𓏥 𓅓 𓄂𓏏𓏤 𓏲𓇋𓄿𓊛𓈖𓂋𓂝𓇳𓏤 𓉻𓂝 𓉔𓅓𓉔𓅓𓏏 𓅓",
+      "transliteration": "j:nḏ ḥr =k Stẖ sꜣ-Nw.t ꜥꜣ-pḥ.tj m wjꜣ-n-ḥḥ.w ḫr ḫft.w m ḥꜣ.t wjꜣ-n-Rꜥw ꜥꜣ hmhm.t m",
+      "translationUk": "Вітаю тебе, Сете, сину Нут, великий силою в барці мільйонів, що повергає ворогів на носі барки Ра, з гучним бойовим кличем…",
+      "translationDe": "\"Sei gegrüßt Seth, Sohn der Nut, der mit großer Kraft in der Barke der Millionen (= von Toten), der die Feinde niederwirft am Bug der Barke des Re, der mit großem Kriegsgeschrei in? ...",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/6DML3HIDRFC2HHCCLUD6TUCTPI.xml?plain=1#L268",
+      "tlaSentenceId": "IBUBdWQ77AEtFEshhKJoxNJpW28",
+      "glyphStatus": "reconstructed",
+      "reviewStatus": "draft",
+      "editorialNotes": "Знаки складено з найчастіших написань тих самих слів в інших текстах корпусу."
+    },
+    {
+      "id": "set-7",
+      "hieroglyphs": "𓂞 𓎡 𓈖 𓀀 𓊢𓂝𓇳𓏤 𓄤𓆑𓂋 𓁷𓏤 𓌞𓋴𓂻 𓂓𓏤 𓎡 𓇋𓏲 𓀀 𓏠𓈖𓍖 𓅓",
+      "transliteration": "di =k n =j ꜥḥꜥ.w nfr ḥr šms kꜣ =k jw =j mn m",
+      "translationUk": "Даруй мені довге прекрасне життя в почті твого Ка, щоб я пробував у…",
+      "translationDe": "⸢Mögest⸣ [du m]ir eine lange Lebensdauer imGefolge deines Ka ⸢gewähren⸣, indem ich dauere in ...",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/6DML3HIDRFC2HHCCLUD6TUCTPI.xml?plain=1#L289",
+      "tlaSentenceId": "IBUBd74r0tMnwkZjvLw5iB0Ts3Q",
+      "glyphStatus": "reconstructed",
+      "reviewStatus": "draft",
+      "editorialNotes": "Знаки складено з найчастіших написань тих самих слів в інших текстах корпусу."
+    }
+  ]
+}

@@ -1,1 +1,47 @@
-{"slug":"pf4ksz75qbemnpoefex2wmfj4q","group":"Боги","deity":"","glyph":"","title":"Хвала Хнуму (напис на постаменті)","about":"","source":"Назва в корпусі: «[Sockel-Inschrift]»","edition":"Ingelore Hafemann","url":"https://github.com/simondschweitzer/aed-tei/blob/master/files/PF4KSZ75QBEMNPOEFEX2WMFJ4Q.xml","lines":[{"egy":"𓇋𓏥𓀢 𓈖 𓂓𓏤 𓎸𓃝 𓎟𓁷𓏤𓅨","translit":"jꜣ.pl n kꜣ H̱nm.w nb-Ḥr-wr","uk":"Хвала ка Хнума, володаря Гервера:"},{"egy":"𓂞 𓎡 𓈖 … 𓋹𓍑𓋴 𓇮𓁷 𓁷𓏤 𓌞𓋴𓂻 𓎡 𓈖 𓂓𓏤 𓎿𓇋𓇋 𓈖 𓎟 𓆑 𓄂𓂝𓈖𓄤𓆑𓂋𓋴𓅱𓊖𓏮 𓉺𓇋𓇋𓀽 𓌷𓂝","translit":"ḏi̯ =k n =j ꜥnḫ-wḏꜣ-snb spd-ḥr ḥr šms =k n kꜣ ḥz.y n nb =f ḥꜣ.tj-ꜥ-n-Nfr-wsy Jwn.y mꜣꜥ","uk":"даруй мені життя, благополуччя, здоров’я й увагу, коли я супроводжую тебе, — для ка хваленого своїм володарем градоначальника Неферусі Юні, праведного."},{"egy":"𓁹𓏏𓈖 𓅭𓏤 𓆑 𓋴𓋹𓈖𓐍 𓂋𓏏 𓆑 𓅷𓏏𓏤 𓐝 𓇿 𓄂𓂝𓈖𓄤𓆑𓂋𓋴𓅱𓊖𓏮 𓐝𓂝𓄑𓀽 𓄙𓋹","translit":"jri̯.t.n zꜣ =f sꜥnḫ rtn =f ṯꜣ n tꜣ ḥꜣ.tj-ꜥ-n-Nfr-wsy Mꜥḥ wḥm-ꜥnḫ","uk":"Це зробив його син, що дає жити його імені, паросток країни, градоначальник Неферусі Мах, що знову живе."}]}
+{
+  "slug": "pf4ksz75qbemnpoefex2wmfj4q",
+  "group": "Боги",
+  "deity": "",
+  "glyph": "",
+  "title": "Хвала Хнуму (напис на постаменті)",
+  "about": "",
+  "source": "Назва в корпусі: «[Sockel-Inschrift]»",
+  "edition": "Ingelore Hafemann",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/PF4KSZ75QBEMNPOEFEX2WMFJ4Q.xml",
+  "lines": [
+    {
+      "id": "pf4ksz75qbemnpoefex2wmfj4q-1",
+      "hieroglyphs": "𓇋𓏥𓀢 𓈖 𓂓𓏤 𓎸𓃝 𓎟𓁷𓏤𓅨",
+      "transliteration": "jꜣ.pl n kꜣ H̱nm.w nb-Ḥr-wr",
+      "translationUk": "Хвала ка Хнума, володаря Гервера:",
+      "translationDe": "Lobpreis für den Ka des Chnum, den Herrn von Her-wer:",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/PF4KSZ75QBEMNPOEFEX2WMFJ4Q.xml?plain=1#L114",
+      "tlaSentenceId": "IBUBdx2QWvkx9UFPph8qaQm7vp0",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "pf4ksz75qbemnpoefex2wmfj4q-2",
+      "hieroglyphs": "𓂞 𓎡 𓈖 … 𓋹𓍑𓋴 𓇮𓁷 𓁷𓏤 𓌞𓋴𓂻 𓎡 𓈖 𓂓𓏤 𓎿𓇋𓇋 𓈖 𓎟 𓆑 𓄂𓂝𓈖𓄤𓆑𓂋𓋴𓅱𓊖𓏮 𓉺𓇋𓇋𓀽 𓌷𓂝",
+      "transliteration": "ḏi̯ =k n =j ꜥnḫ-wḏꜣ-snb spd-ḥr ḥr šms =k n kꜣ ḥz.y n nb =f ḥꜣ.tj-ꜥ-n-Nfr-wsy Jwn.y mꜣꜥ",
+      "translationUk": "даруй мені життя, благополуччя, здоров’я й увагу, коли я супроводжую тебе, — для ка хваленого своїм володарем градоначальника Неферусі Юні, праведного.",
+      "translationDe": "Mögest Du mir Leben-Heil-Gesundheit geben und Aufmerksamkeit beim Dich Geleiten - für den Ka des Gelobten seines Herrn, den Bürgermeister von Neferusi Iuny, den Gerechten.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/PF4KSZ75QBEMNPOEFEX2WMFJ4Q.xml?plain=1#L122",
+      "tlaSentenceId": "IBUBd7U6b8He0ESLkmILjRj3QJU",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "pf4ksz75qbemnpoefex2wmfj4q-3",
+      "hieroglyphs": "𓁹𓏏𓈖 𓅭𓏤 𓆑 𓋴𓋹𓈖𓐍 𓂋𓏏 𓆑 𓅷𓏏𓏤 𓐝 𓇿 𓄂𓂝𓈖𓄤𓆑𓂋𓋴𓅱𓊖𓏮 𓐝𓂝𓄑𓀽 𓄙𓋹",
+      "transliteration": "jri̯.t.n zꜣ =f sꜥnḫ rtn =f ṯꜣ n tꜣ ḥꜣ.tj-ꜥ-n-Nfr-wsy Mꜥḥ wḥm-ꜥnḫ",
+      "translationUk": "Це зробив його син, що дає жити його імені, паросток країни, градоначальник Неферусі Мах, що знову живе.",
+      "translationDe": "Das was gemacht hat sein Sohn, der seinen Namen leben lässt, ein Sprößling des Landes (Ägypten), der Bürgermeister von Neferusi Mah, der wieder lebt",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/PF4KSZ75QBEMNPOEFEX2WMFJ4Q.xml?plain=1#L142",
+      "tlaSentenceId": "IBUBd9Ffp1WuCERfljklGDUCksw",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    }
+  ]
+}

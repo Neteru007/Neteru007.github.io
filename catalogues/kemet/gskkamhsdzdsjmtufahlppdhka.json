@@ -1,1 +1,49 @@
-{"slug":"gskkamhsdzdsjmtufahlppdhka","group":"Цар і боги","deity":"","glyph":"","title":"Хвала Атону й царю (Мерира)","about":"","source":"Назва в корпусі: «Lobpreis an den König»","edition":"Gunnar Sperveslage","url":"https://github.com/simondschweitzer/aed-tei/blob/master/files/GSKKAMHSDZDSJMTUFAHLPPDHKA.xml","lines":[{"egy":"𓇋𓏥𓀢 𓈖 𓎡 𓅮 𓇋𓏏𓈖𓇳 𓋹𓈖𓐍 𓋴𓌉𓆓𓇶𓇿𓏤𓈅𓎟𓐝𓅱𓃀𓈖𓇶𓆑 𓂔 𓇓 𓋹𓐝𓐙𓏏 …","translit":"jꜣ.w n =k pꜣ Jtn ꜥnḫ sḥḏ-tꜣ-nb-m-wbn=f kꜣ nzw ꜥnḫ-m-Mꜣꜥ.t Nfr-ḫpr.pl-Rꜥw-wꜥ-n-Rꜥw","uk":"Хвала тобі, о живий Атоне, що осяваєш кожну країну своїм сходом, і ка царя, що живе Маат, Нефер-хеперу-Ра-уа-ен-Ра."},{"egy":"𓂞 𓆑 𓊢 … 𓐝 𓋹 𓂋 𓆣 𓇋𓀗𓏏 𓈖 𓂞𓂞 𓆑","translit":"ḏi̯ =f ꜥḥꜥ.w ꜣw m ꜥnḫ r ḫpr jꜣw n ḏḏ =f","uk":"Нехай він дарує довгий вік у житті, доки не настане поважна старість у його милості."},{"egy":"𓈖 𓂓𓏤 𓈖 𓎿𓇋𓇋𓈖𓎟𓇿𓇿 … 𓇳𓏤𓌻𓂋𓇋𓇋𓀼 𓐙𓊤","translit":"n kꜣ n ḥz.y-n-nb-Tꜣ.du wr-mꜣ.w-n-pꜣ-Jtn-m-Pr-Jtn-m-Ꜣḫ.t-Jtn Mri̯.y-Rꜥw mꜣꜥ-ḫrw","uk":"Для ка хваленого володарем Обох Земель, найбільшого з тих, хто бачить Атона, у храмі Атона в Ахетатоні, Мерира, виправданого."}]}
+{
+  "slug": "gskkamhsdzdsjmtufahlppdhka",
+  "group": "Цар і боги",
+  "deity": "",
+  "glyph": "",
+  "title": "Хвала Атону й царю (Мерира)",
+  "about": "",
+  "source": "Назва в корпусі: «Lobpreis an den König»",
+  "edition": "Gunnar Sperveslage",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/GSKKAMHSDZDSJMTUFAHLPPDHKA.xml",
+  "lines": [
+    {
+      "id": "gskkamhsdzdsjmtufahlppdhka-1",
+      "hieroglyphs": "𓇋𓏥𓀢 𓈖 𓎡 𓅮 𓇋𓏏𓈖𓇳 𓋹𓈖𓐍 𓋴𓌉𓆓𓇶𓇿𓏤𓈅𓎟𓐝𓅱𓃀𓈖𓇶𓆑 𓂔 𓇓 𓋹𓐝𓐙𓏏 …",
+      "transliteration": "jꜣ.w n =k pꜣ Jtn ꜥnḫ sḥḏ-tꜣ-nb-m-wbn=f kꜣ nzw ꜥnḫ-m-Mꜣꜥ.t Nfr-ḫpr.pl-Rꜥw-wꜥ-n-Rꜥw",
+      "translationUk": "Хвала тобі, о живий Атоне, що осяваєш кожну країну своїм сходом, і ка царя, що живе Маат, Нефер-хеперу-Ра-уа-ен-Ра.",
+      "translationDe": "Lobpreis dir, o lebender Aton, der jedes Land bei seinem Aufgang erleuchet, und dem Ka des Königs, der von der Maat lebt, Nefer-[cheperu]-Re-[wa-en-Re].",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/GSKKAMHSDZDSJMTUFAHLPPDHKA.xml?plain=1#L112",
+      "tlaSentenceId": "IBUBdQMRfUzEr0GIqbEtc0Oh1z4",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "gskkamhsdzdsjmtufahlppdhka-2",
+      "hieroglyphs": "𓂞 𓆑 𓊢 … 𓐝 𓋹 𓂋 𓆣 𓇋𓀗𓏏 𓈖 𓂞𓂞 𓆑",
+      "transliteration": "ḏi̯ =f ꜥḥꜥ.w ꜣw m ꜥnḫ r ḫpr jꜣw n ḏḏ =f",
+      "translationUk": "Нехай він дарує довгий вік у житті, доки не настане поважна старість у його милості.",
+      "translationDe": "Möge er eine lange Zeit im Leben, bis ein hohes Alter seiner Gunst eintritt.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/GSKKAMHSDZDSJMTUFAHLPPDHKA.xml?plain=1#L126",
+      "tlaSentenceId": "IBUBd76OvRHDeUeEglXxDtyINtk",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "gskkamhsdzdsjmtufahlppdhka-3",
+      "hieroglyphs": "𓈖 𓂓𓏤 𓈖 𓎿𓇋𓇋𓈖𓎟𓇿𓇿 … 𓇳𓏤𓌻𓂋𓇋𓇋𓀼 𓐙𓊤",
+      "transliteration": "n kꜣ n ḥz.y-n-nb-Tꜣ.du wr-mꜣ.w-n-pꜣ-Jtn-m-Pr-Jtn-m-Ꜣḫ.t-Jtn Mri̯.y-Rꜥw mꜣꜥ-ḫrw",
+      "translationUk": "Для ка хваленого володарем Обох Земель, найбільшого з тих, хто бачить Атона, у храмі Атона в Ахетатоні, Мерира, виправданого.",
+      "translationDe": "Für den Ka des Gelobten des Herrn der Beiden Länder und Größten der Sehenden des Aton im Atontempel von Achetaton, Merire, des Gerechtfertigten.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/GSKKAMHSDZDSJMTUFAHLPPDHKA.xml?plain=1#L140",
+      "tlaSentenceId": "IBUBdQOFtQWs0Et6qoV4O17D7pM",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    }
+  ]
+}

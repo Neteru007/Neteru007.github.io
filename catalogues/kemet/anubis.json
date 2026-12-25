@@ -1,0 +1,49 @@
+{
+  "slug": "anubis",
+  "group": "",
+  "deity": "Анубіс",
+  "glyph": "𓃢",
+  "title": "Молитва до Анубіса",
+  "about": "Це не гімн, а жертовна молитва зі стели Нахті.",
+  "source": "Стела Нахтіікера (Чатсворт 720/12)",
+  "edition": "Alexander Schütze",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3444UCMVTFG6PFSYQ7FO5TFK5A.xml",
+  "lines": [
+    {
+      "id": "anubis-11",
+      "hieroglyphs": "𓇓𓏏𓊵𓏙 … 𓊹𓏥 𓎟𓅱𓏩 𓇾𓂦𓈉",
+      "transliteration": "ḥtp-di̯-nswt Jnp.w nṯr.pl nb.pl Tꜣ-ḏsr",
+      "translationUk": "Жертва, яку дають цар, Анубіс, боги й володарі некрополя.",
+      "translationDe": "Ein Opfer, das der König, Anubis und die Götter und Herren der Nekropole geben.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3444UCMVTFG6PFSYQ7FO5TFK5A.xml?plain=1#L214",
+      "tlaSentenceId": "IBUBd6nDvnoAVUOfhV3WsaOLGRI",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "anubis-13",
+      "hieroglyphs": "𓁹𓈖 … 𓇩𓊃𓉐 𓊪𓈖 𓂋 𓂋𓅱𓂧𓊍 … 𓇾𓂦 𓈌𓏏𓏤 𓋀𓏏𓏏 𓁷 … 𓄟𓊪𓂋𓏏𓂻 𓈖𓏏 𓊹𓏤 𓎟 𓈖𓌸𓂋𓅱𓏏 𓃹𓈖𓈖 𓅓 𓌞𓋴𓀭𓏥 𓈖 … 𓊏𓂝𓊪 𓏐 𓏊 𓇳𓎟 𓉐𓂋𓂋𓏏 𓁷 … 𓉻 𓇋𓈖 𓄪𓐍 𓐍𓂋 … 𓎟𓇯𓏤 𓈖𓆱𓐍𓏏𓇋𓇋 𓐙𓊤",
+      "transliteration": "jri̯.n =j js pn r rwd nṯr-šps Tꜣ-ḏsr ꜣḫ.t jmn.tj.t ḥr wꜥr.t-rdi̯.t-ḥtp.t mspr.t n.t nṯr nb n-mrw.t wnn m šms.pl n Jnp.w šsp tʾ ḥnq.t rꜥ-nb prr.t ḥr ḥtp ꜥꜣ jn jmꜣḫ ḫr nṯr-ꜥꜣ nb-p.t Nḫt.y mꜣꜥ-ḫrw",
+      "translationUk": "Біля сходів величного бога в некрополі західного небосхилу, куди прибуває кожен бог, збудував я цю гробницю, щоб бути в почті Анубіса й щодня отримувати хліб, пиво та все, що виходить на великий жертовний стіл, — шанований у великого бога, володаря неба, Нахті, виправданий.",
+      "translationDe": "Bei der Treppe des erhabenen Gottes (in) der Nekrople des westlichen Horizontes, (im) Bezirk Rejet-Heteput, (am) Ankunftsort jeden Gottes, habe ich dieses Grab gebaut, um im Gefolge des Anubis zu sein und um jeden Tag Brot und Bier zu empfangen und das, was herauskommt auf den großen Opfertisch, durch den Versorgten bei dem großen Gott, den Herrn des Himmels, Nachti, den Gerechtfertigten.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3444UCMVTFG6PFSYQ7FO5TFK5A.xml?plain=1#L264",
+      "tlaSentenceId": "IBUBd3UEIWSbU0cuijy1CH3BnP4",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "anubis-14",
+      "hieroglyphs": "𓇓𓏏𓏙𓊵𓏏𓊪 … 𓁶𓊪𓈋𓏤𓆑 𓏶𓅱𓏏𓊖 𓎟𓇾𓂦 …",
+      "transliteration": "ḥtp-di̯-nswt Jnp.w tp.j-ḏw=f Jm.j-wt nb-tꜣ-ḏsr ḫnt.j-zḥ-nṯr",
+      "translationUk": "Жертва, яку дають цар і Анубіс, той, що на своїй горі, Іміут, володар Таджесера, той, що перед божим покоєм.",
+      "translationDe": "Ein Opfer, das der König und Anubis, der auf seinem Hügel ist, Imiut, der Herr von Tadjeser, der vor der Gotteshalle ist, geben.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/3444UCMVTFG6PFSYQ7FO5TFK5A.xml?plain=1#L304",
+      "tlaSentenceId": "IBUBd5R0yOmWuUuUpjo4yQVWT9c",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "slug": "isis",
+  "group": "",
+  "deity": "Ісіда",
+  "glyph": "𓊨𓏏𓆇𓅆",
+  "title": "Плач Ісіди за Осірісом",
+  "about": "Уривок із «Пісень Ісіди та Нефтиди».",
+  "source": "Пісні Ісіди та Нефтиди (папірус Бремнер-Рінд)",
+  "edition": "Frank Feder",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/45APBFH7ENHZVHELL64L5XSRBY.xml",
+  "lines": [
+    {
+      "id": "isis-59",
+      "hieroglyphs": "𓇉𓄿𓁶 𓌳𓂂𓂂 𓈖𓏥 𓏲𓏏 𓏇𓇋 𓇋𓂂𓏲𓀾 𓎡 𓂉",
+      "transliteration": "ḥꜣ mꜣꜣ =n tw mjm jr.w =k ḫnt.j",
+      "translationUk": "О, якби ми могли побачити тебе в твоєму колишньому образі!",
+      "translationDe": "\"Ach, könnten wir dich (doch) in deiner früheren Gestalt sehen!\"",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/45APBFH7ENHZVHELL64L5XSRBY.xml?plain=1#L642",
+      "tlaSentenceId": "IBUBdy9kTaVif0BLlVDLYT5QVy8",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "isis-60",
+      "hieroglyphs": "𓏇𓇋 𓌻𓂋𓏲𓏏𓀁 𓀀 𓌳𓂂𓂂 𓎡",
+      "transliteration": "mj mrwti̯ =j mꜣꜣ =k",
+      "translationUk": "Як я жадаю тебе побачити!",
+      "translationDe": "\"Wie (sehr) wünsche ich, dich zu sehen!\"",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/45APBFH7ENHZVHELL64L5XSRBY.xml?plain=1#L653",
+      "tlaSentenceId": "IBUBdQV965I7wU6BpnHpXTYoEJ8",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "isis-61",
+      "hieroglyphs": "𓏌𓀀𓎡 𓌢𓇋𓏏𓁗 𓎡 𓊨𓏏𓆇𓅆 𓌻𓂋𓏲𓏏𓀁 𓄣𓏤 𓎡",
+      "transliteration": "jnk sn.t =k ꜣs.t mrw.t jb =k",
+      "translationUk": "Я твоя сестра Ісіда, кохана твого серця!",
+      "translationDe": "\"Ich bin deine Schwester Isis, die Liebe deines Herzens!\"",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/45APBFH7ENHZVHELL64L5XSRBY.xml?plain=1#L661",
+      "tlaSentenceId": "IBUBdw0OTQ4sx07muNcwrfD98hM",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "isis-62",
+      "hieroglyphs": "… 𓁷𓏤𓐠𓏤 𓌻𓂋𓏲𓏏𓀁 𓎡 𓁷𓂋𓈐𓂻𓏲𓏏",
+      "transliteration": "jw =j ḥr-sꜣ mrw.t =k ḥri̯.ṱ",
+      "translationUk": "Я тужу за твоєю любов’ю, а ти тримаєшся далеко!",
+      "translationDe": "\"〈Ich sehne mich〉 nach deiner Liebe, (aber) du hälst dich fern!\"",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/45APBFH7ENHZVHELL64L5XSRBY.xml?plain=1#L671",
+      "tlaSentenceId": "IBUBd1KsWBmzNUmbp72vDo25cW8",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "isis-63",
+      "hieroglyphs": "𓎔𓎛𓈗 𓀀 𓇾𓏤𓈇 𓊪𓈖 𓅓 𓇳𓏤 𓊪𓈖",
+      "transliteration": "mḥi̯ =j tꜣ pn m hrw pn",
+      "translationUk": "Я тривожуся за цю землю сьогодні!",
+      "translationDe": "\"Ich sorge mich um dieses Land an diesem Tage (\"heute\")!\"",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/45APBFH7ENHZVHELL64L5XSRBY.xml?plain=1#L680",
+      "tlaSentenceId": "IBUBdz0ZYaRtjkgXk3KADMOTRPg",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "isis-64",
+      "hieroglyphs": "𓃅𓂻 𓎡 𓎛𓎿𓋴𓀁 𓏲𓏏 𓇋𓅓 𓈖𓏥",
+      "transliteration": "sꜣḥ =k ḥsi̯ tw jm =n",
+      "translationUk": "Наблизься ж і прийди до нас!",
+      "translationDe": "\"Komm (doch) näher (und) begib dich zu uns!\"",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/45APBFH7ENHZVHELL64L5XSRBY.xml?plain=1#L690",
+      "tlaSentenceId": "IBUBd2d9MyjSFkD0gBczYSVpyjQ",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "isis-65",
+      "hieroglyphs": "𓃹𓈖𓂻 𓈖𓏥 𓋹𓈖𓐍𓏛 𓅓 𓎼𓄿𓐎𓅪 𓎡",
+      "transliteration": "wni̯ =n ꜥnḫ m gꜣ =k",
+      "translationUk": "Нам байдуже життя без тебе!",
+      "translationDe": "\"Das Leben ist uns gleichgültig aus Mangel an dir!\"",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/45APBFH7ENHZVHELL64L5XSRBY.xml?plain=1#L699",
+      "tlaSentenceId": "IBUBdyZZXpxImU00kiEqVcYpWLQ",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "isis-66",
+      "hieroglyphs": "𓂻𓏲 𓎡 𓅓 𓊵𓏏𓊪 𓎟𓅆 𓈖𓏥 𓌳𓂂𓂂 𓈖𓏥 𓏲𓏏",
+      "transliteration": "jwi̯ =k m ḥtp nb =n mꜣꜣ =n tw",
+      "translationUk": "Прийди з миром, наш володарю, щоб ми могли тебе побачити!",
+      "translationDe": "\"Komme (doch) in Frieden, unser Herr, (daß) wir dich (wieder)sehen können!\"",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/45APBFH7ENHZVHELL64L5XSRBY.xml?plain=1#L708",
+      "tlaSentenceId": "IBUBdwLWnzRsG0NCjRByGp5IrNw",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "isis-67",
+      "hieroglyphs": "𓇋𓀁 𓀛𓅆 𓅓𓂝𓇋𓂻 𓅓 𓊵𓏏𓊪",
+      "transliteration": "j sr mj m ḥtp",
+      "translationUk": "О владико, прийди з миром!",
+      "translationDe": "\"O Fürst, komm in Frieden!\"",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/45APBFH7ENHZVHELL64L5XSRBY.xml?plain=1#L720",
+      "tlaSentenceId": "IBUBdW7ufOoyfEQ8suWUP0A4TQ0",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    }
+  ]
+}

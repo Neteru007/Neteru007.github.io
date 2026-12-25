@@ -1,1 +1,25 @@
-{"slug":"ive6ppbq4jezxnnvrypnndvtp4","group":"Атон","deity":"","glyph":"","title":"Хвала Атону від лікаря Пенту","about":"","source":"Назва в корпусі: «rechte Seite»","edition":"Gunnar Sperveslage","url":"https://github.com/simondschweitzer/aed-tei/blob/master/files/IVE6PPBQ4JEZXNNVRYPNNDVTP4.xml","lines":[{"egy":"𓂋𓏙𓏏 𓀢 𓈖 𓅮 𓇋𓏏𓈖𓇳 𓋹𓈖𓐍 𓆑𓈖𓂉 𓇿𓏤𓈅 𓈖 𓇓𓏏 𓄤 𓇋𓋔 𓆤𓏏𓋹 𓏏𓎡𓈖𓂻𓐝𓊹𓄏𓄏𓄏 𓅨𓅨𓏥 … 𓋴𓍋𓍋𓍋 𓇓𓏟 𓇓𓌨𓁶 … 𓅨𓂋𓌢𓏌𓏥 𓇋𓏶𓂉𓏏 𓊪𓈖𓍿𓅱𓀼 𓐙𓊤","translit":"rḏi̯.t jꜣ.w n pꜣ Jtn ꜥnḫ fsn tꜣ n nzw nfr jn ḫtm.w-bjt tkn-m-ḥꜥ.w-nṯr wr-wr.pl _-tꜣ.du smr-tp.j-n-smr.pl zẖꜣ.w-nzw ẖr.j-tp-nzw bꜣk-tp.j-n-Jtn-m-tꜣ-ḥw.t-pꜣ-Jtn-m-Ꜣḫ.t-Jtn wr-swn.w jm.j-ḫnt Pnṯw mꜣꜥ-ḫrw","uk":"Хвала Атону й шана досконалому цареві від охоронця печатки царя Нижнього Єгипту, що наближається до плоті бога, найбільшого з великих … Обох Земель, першого друга серед друзів, царського писаря, царського камердинера, першого служителя Атона в храмі Атона в Ахетатоні, головного лікаря, камергера Пенту, виправданого."}]}
+{
+  "slug": "ive6ppbq4jezxnnvrypnndvtp4",
+  "group": "Атон",
+  "deity": "",
+  "glyph": "",
+  "title": "Хвала Атону від лікаря Пенту",
+  "about": "",
+  "source": "Назва в корпусі: «rechte Seite»",
+  "edition": "Gunnar Sperveslage",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/IVE6PPBQ4JEZXNNVRYPNNDVTP4.xml",
+  "lines": [
+    {
+      "id": "ive6ppbq4jezxnnvrypnndvtp4-1",
+      "hieroglyphs": "𓂋𓏙𓏏 𓀢 𓈖 𓅮 𓇋𓏏𓈖𓇳 𓋹𓈖𓐍 𓆑𓈖𓂉 𓇿𓏤𓈅 𓈖 𓇓𓏏 𓄤 𓇋𓋔 𓆤𓏏𓋹 𓏏𓎡𓈖𓂻𓐝𓊹𓄏𓄏𓄏 𓅨𓅨𓏥 … 𓋴𓍋𓍋𓍋 𓇓𓏟 𓇓𓌨𓁶 … 𓅨𓂋𓌢𓏌𓏥 𓇋𓏶𓂉𓏏 𓊪𓈖𓍿𓅱𓀼 𓐙𓊤",
+      "transliteration": "rḏi̯.t jꜣ.w n pꜣ Jtn ꜥnḫ fsn tꜣ n nzw nfr jn ḫtm.w-bjt tkn-m-ḥꜥ.w-nṯr wr-wr.pl _-tꜣ.du smr-tp.j-n-smr.pl zẖꜣ.w-nzw ẖr.j-tp-nzw bꜣk-tp.j-n-Jtn-m-tꜣ-ḥw.t-pꜣ-Jtn-m-Ꜣḫ.t-Jtn wr-swn.w jm.j-ḫnt Pnṯw mꜣꜥ-ḫrw",
+      "translationUk": "Хвала Атону й шана досконалому цареві від охоронця печатки царя Нижнього Єгипту, що наближається до плоті бога, найбільшого з великих … Обох Земель, першого друга серед друзів, царського писаря, царського камердинера, першого служителя Атона в храмі Атона в Ахетатоні, головного лікаря, камергера Пенту, виправданого.",
+      "translationDe": "Lobpreis für Aton und Huldigung für den vollkommenen König durch den Siegler des Königs von Unterägypten, der sich dem Fleisch des Gottes nähert, Größter der Großen, [...] der Beiden Länder, Erster Freund unter den Freunden, Schreiber des Königs, Kammerdiener des Königs, erster Diener des Aton im Atontempel in Achetaton, Oberarzt, Kammerherr Pentu, der Gerechtfertigte.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/IVE6PPBQ4JEZXNNVRYPNNDVTP4.xml?plain=1#L108",
+      "tlaSentenceId": "IBUBdQwTKnG9gk63sh9p09KoycU",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    }
+  ]
+}

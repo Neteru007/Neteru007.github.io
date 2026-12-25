@@ -1,1 +1,128 @@
-{"slug":"mrxst6uqk5gzlkh5bah4modo64","group":"Осіріс і потойбіччя","deity":"","glyph":"","title":"Гімн Осірісу (стела з Каїра)","about":"","source":"Назва в корпусі: «〈Stele mit Osirishymnus (Kairo CG 20498)〉»","edition":"Peter Dils","url":"https://github.com/simondschweitzer/aed-tei/blob/master/files/MRXST6UQK5GZLKH5BAH4MODO64.xml","lines":[{"egy":"𓇋𓍘𓇋𓇋 𓊹𓊹𓊹 𓏣𓏤𓏛 𓉻𓂝 𓈖 𓊪𓏏𓇯 𓋾𓈎𓏛 𓈖 … 𓈖 𓈖𓅂𓏩 𓇋𓅓","translit":"jty nṯr.pl sḫm ꜥꜣ n p.t ḥqꜣ n ꜥnḫ.pl nsw n n.tjw.pl jm","uk":"… Такий Осіріс, син Нут, владика богів, великий могутній неба, правитель живих, цар тих, хто там, у потойбіччі,"},{"egy":"𓋴𓅜𓐍𓅱𓀁 𓆼𓏤𓏥 𓅓 𓌨𓂚𓄿𓊖","translit":"sꜣḫ.w ḫꜣ.pl m H̱r-ꜥḥꜣ","uk":"кого тисячі преображають у Хері-Аха,"},{"egy":"𓎛𓂝𓂝𓅱 𓈖 𓆑 … 𓅓 𓉺𓏌𓊖","translit":"ḥꜥꜥ.w n =f ḥnmm.t m Jwnw","uk":"заради кого сонячний народ тріумфує в Геліополі,"},{"egy":"𓎟 𓍉𓏏𓄗𓏥 𓅓 𓉐𓏥 𓁷𓂋𓅱𓇯","translit":"nb stp.t.pl m pr.pl ḥr.j.w","uk":"володар м’ясних жертв у верхніх домах,"},{"egy":"𓁹𓇋𓇋 𓈖 𓆑 … 𓅓 𓉞𓏏𓂓𓊪𓏏𓎛","translit":"jri̯.y n =f ḫr.yt m Ḥw.t-kꜣ-Ptḥ","uk":"кому приносять заклані жертви в Мемфісі."},{"egy":"𓁹𓇋𓇋 𓈖 𓆑 … 𓅓𓏃𓈖𓏏 𓐍𓋉𓅓𓊖","translit":"jri̯.y n =f ḫ.t.pl-ḫꜣw m-ḫnt Ḫm","uk":"кому приносять вечірню жертву в Летополі."},{"egy":"𓌴𓁹 𓇓𓅱 𓊹𓏪 𓂞𓂞 𓋴𓈖𓏥 𓈖 𓆑 𓇋𓄿𓅱𓀢","translit":"mꜣ sw nṯr.pl ḏḏ =sn n =f jꜣw","uk":"Коли боги бачать його, вони воздають йому хвалу."},{"egy":"𓌵 𓇓𓅱 𓅜𓏥 𓈎𓌳𓌙 𓋴𓈖𓏥 𓈖 𓆑 𓎂𓇾","translit":"mꜣ sw ꜣḫ.pl qmꜣ =sn n =f zꜣ-tꜣ","uk":"Коли преображені бачать його, вони припадають для нього до землі."},{"egy":"𓈖𓉔𓊪𓏛𓈖 𓈖 𓆑 𓆈𓏏𓏥 𓅓 𓋄 𓎛𓂝𓂝 𓈖 𓆑 𓇋𓏶𓏥𓇽𓏏𓉐","translit":"nhp.n n =f ꜥšꜣ.t m Tꜣ-wr ḥꜥꜥ n =f jm.j.pl-dwꜣ.t","uk":"Після того як натовп у Тінійській окрузі оплакав його, мешканці потойбіччя вітають його радісно,"},{"egy":"𓆓𓂧𓈖 𓅭 𓎡 𓅃 𓇍𓂻𓈖 … 𓎛𓀜𓈖 … 𓈖 𓎡 𓎛𓀜𓅱𓂡𓏥","translit":"ḏd.n zꜣ =k Ḥr jy.n =j ḥwi̯.n =j n =k ḥw.pl","uk":"бо твій син Гор сказав: «Я прийшов і вразив для тебе тих, кого мав вразити»."}]}
+{
+  "slug": "mrxst6uqk5gzlkh5bah4modo64",
+  "group": "Осіріс і потойбіччя",
+  "deity": "",
+  "glyph": "",
+  "title": "Гімн Осірісу (стела з Каїра)",
+  "about": "",
+  "source": "Назва в корпусі: «〈Stele mit Osirishymnus (Kairo CG 20498)〉»",
+  "edition": "Peter Dils",
+  "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MRXST6UQK5GZLKH5BAH4MODO64.xml",
+  "lines": [
+    {
+      "id": "mrxst6uqk5gzlkh5bah4modo64-1",
+      "hieroglyphs": "𓇋𓍘𓇋𓇋 𓊹𓊹𓊹 𓏣𓏤𓏛 𓉻𓂝 𓈖 𓊪𓏏𓇯 𓋾𓈎𓏛 𓈖 … 𓈖 𓈖𓅂𓏩 𓇋𓅓",
+      "transliteration": "jty nṯr.pl sḫm ꜥꜣ n p.t ḥqꜣ n ꜥnḫ.pl nsw n n.tjw.pl jm",
+      "translationUk": "… Такий Осіріс, син Нут, владика богів, великий могутній неба, правитель живих, цар тих, хто там, у потойбіччі,",
+      "translationDe": "[... ... ... Ein solcher ist Osiris, der Sohn der Nut,] der Fürst der Götter, der große Mächtige des Himmels, der Herrscher der Lebend[en, der König] derer, die dort (im Jenseits) sind,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MRXST6UQK5GZLKH5BAH4MODO64.xml?plain=1#L123",
+      "tlaSentenceId": "IBUBd7duvFQb5U0ChoUak1QoliU",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "mrxst6uqk5gzlkh5bah4modo64-2",
+      "hieroglyphs": "𓋴𓅜𓐍𓅱𓀁 𓆼𓏤𓏥 𓅓 𓌨𓂚𓄿𓊖",
+      "transliteration": "sꜣḫ.w ḫꜣ.pl m H̱r-ꜥḥꜣ",
+      "translationUk": "кого тисячі преображають у Хері-Аха,",
+      "translationDe": "den Tausende in Alt-Kairo verklären,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MRXST6UQK5GZLKH5BAH4MODO64.xml?plain=1#L143",
+      "tlaSentenceId": "IBUBd9hRox0kKEnNmwQfyBSdEf8",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "mrxst6uqk5gzlkh5bah4modo64-3",
+      "hieroglyphs": "𓎛𓂝𓂝𓅱 𓈖 𓆑 … 𓅓 𓉺𓏌𓊖",
+      "transliteration": "ḥꜥꜥ.w n =f ḥnmm.t m Jwnw",
+      "translationUk": "заради кого сонячний народ тріумфує в Геліополі,",
+      "translationDe": "für den das Sonnenvolk in Heliopolis jubelt,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MRXST6UQK5GZLKH5BAH4MODO64.xml?plain=1#L149",
+      "tlaSentenceId": "IBUBd9MsH7xJikP0lqdfRedq28s",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "mrxst6uqk5gzlkh5bah4modo64-4",
+      "hieroglyphs": "𓎟 𓍉𓏏𓄗𓏥 𓅓 𓉐𓏥 𓁷𓂋𓅱𓇯",
+      "transliteration": "nb stp.t.pl m pr.pl ḥr.j.w",
+      "translationUk": "володар м’ясних жертв у верхніх домах,",
+      "translationDe": "Herr der Fleischopfer in den oberen Häusern,",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MRXST6UQK5GZLKH5BAH4MODO64.xml?plain=1#L158",
+      "tlaSentenceId": "IBUBd4QE8qswQExAjElzGXpCHtU",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "mrxst6uqk5gzlkh5bah4modo64-5",
+      "hieroglyphs": "𓁹𓇋𓇋 𓈖 𓆑 … 𓅓 𓉞𓏏𓂓𓊪𓏏𓎛",
+      "transliteration": "jri̯.y n =f ḫr.yt m Ḥw.t-kꜣ-Ptḥ",
+      "translationUk": "кому приносять заклані жертви в Мемфісі.",
+      "translationDe": "für den Schlachtopfer gemacht werden in Memphis.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MRXST6UQK5GZLKH5BAH4MODO64.xml?plain=1#L165",
+      "tlaSentenceId": "IBUBd3ynLiDEjEmWtLWyGKKuP8Y",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "mrxst6uqk5gzlkh5bah4modo64-6",
+      "hieroglyphs": "𓁹𓇋𓇋 𓈖 𓆑 … 𓅓𓏃𓈖𓏏 𓐍𓋉𓅓𓊖",
+      "transliteration": "jri̯.y n =f ḫ.t.pl-ḫꜣw m-ḫnt Ḫm",
+      "translationUk": "кому приносять вечірню жертву в Летополі.",
+      "translationDe": "für den das Abendopfer gemacht wird in Letopolis.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MRXST6UQK5GZLKH5BAH4MODO64.xml?plain=1#L174",
+      "tlaSentenceId": "IBUBd2D1rLNSYkuMtSWQz2jUzqM",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    },
+    {
+      "id": "mrxst6uqk5gzlkh5bah4modo64-7",
+      "hieroglyphs": "𓌴𓁹 𓇓𓅱 𓊹𓏪 𓂞𓂞 𓋴𓈖𓏥 𓈖 𓆑 𓇋𓄿𓅱𓀢",
+      "transliteration": "mꜣ sw nṯr.pl ḏḏ =sn n =f jꜣw",
+      "translationUk": "Коли боги бачать його, вони воздають йому хвалу.",
+      "translationDe": "Wenn die Götter ihn sehen, dann ist es ihm, daß sie Lobpreis spenden.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MRXST6UQK5GZLKH5BAH4MODO64.xml?plain=1#L183",
+      "tlaSentenceId": "IBUBd0QPzmQGx0SVow6QZdiF9Bw",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "mrxst6uqk5gzlkh5bah4modo64-8",
+      "hieroglyphs": "𓌵 𓇓𓅱 𓅜𓏥 𓈎𓌳𓌙 𓋴𓈖𓏥 𓈖 𓆑 𓎂𓇾",
+      "transliteration": "mꜣ sw ꜣḫ.pl qmꜣ =sn n =f zꜣ-tꜣ",
+      "translationUk": "Коли преображені бачать його, вони припадають для нього до землі.",
+      "translationDe": "Wenn die Verklärten ihn sehen, dann ist es für ihn, daß sie Schutz-der-Erde verrichten.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MRXST6UQK5GZLKH5BAH4MODO64.xml?plain=1#L194",
+      "tlaSentenceId": "IBUBd3kDXsmf3UaTm4QUUjdIawI",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "mrxst6uqk5gzlkh5bah4modo64-9",
+      "hieroglyphs": "𓈖𓉔𓊪𓏛𓈖 𓈖 𓆑 𓆈𓏏𓏥 𓅓 𓋄 𓎛𓂝𓂝 𓈖 𓆑 𓇋𓏶𓏥𓇽𓏏𓉐",
+      "transliteration": "nhp.n n =f ꜥšꜣ.t m Tꜣ-wr ḥꜥꜥ n =f jm.j.pl-dwꜣ.t",
+      "translationUk": "Після того як натовп у Тінійській окрузі оплакав його, мешканці потойбіччя вітають його радісно,",
+      "translationDe": "Nachdem die Menge im thinitischen Gau um ihn getrauert hat, jubeln ihm die Bewohner der Unterwelt zu.",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MRXST6UQK5GZLKH5BAH4MODO64.xml?plain=1#L205",
+      "tlaSentenceId": "IBUBd6hVFdYjck8MlfQx6YXNQME",
+      "glyphStatus": "original",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "mrxst6uqk5gzlkh5bah4modo64-10",
+      "hieroglyphs": "𓆓𓂧𓈖 𓅭 𓎡 𓅃 𓇍𓂻𓈖 … 𓎛𓀜𓈖 … 𓈖 𓎡 𓎛𓀜𓅱𓂡𓏥",
+      "transliteration": "ḏd.n zꜣ =k Ḥr jy.n =j ḥwi̯.n =j n =k ḥw.pl",
+      "translationUk": "бо твій син Гор сказав: «Я прийшов і вразив для тебе тих, кого мав вразити».",
+      "translationDe": "(weil) dein Sohn Horus gesagt hat: \"Ich bin gekommen und habe für dich die zu Schlagenden geschlagen.\"",
+      "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/MRXST6UQK5GZLKH5BAH4MODO64.xml?plain=1#L217",
+      "tlaSentenceId": "IBUBd0UXxhOkBUi6trz0h6Jbd8I",
+      "glyphStatus": "partial",
+      "reviewStatus": "draft",
+      "editorialNotes": "У корпусі немає знаків для частини слів або фрагментів; такі місця позначено «…»."
+    }
+  ]
+}
