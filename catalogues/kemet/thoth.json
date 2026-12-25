@@ -8,18 +8,52 @@
   "source": "Гімн Тоту (папірус Анастасі III)",
   "edition": "Peter Dils",
   "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/H6XKCOEYTVCG3IVN5DSDZ2SHRQ.xml",
+  "monument": {
+    "object": "Папірус Анастасі III, ієратичне письмо",
+    "collection": "British Museum, Лондон",
+    "inventory": "EA 10246,3 (Trismegistos 381200)",
+    "date": "XIX династія, правління Мернептаха, 3-й рік",
+    "origin": "імовірно, Саккара",
+    "passage": "Лицьовий бік, 4.12–5.5. Після рядка 14 у рукописі стоїть слово grḥ, «кінець».",
+    "references": [
+      {
+        "kind": "museum",
+        "title": "Картка і фотографія аркуша EA 10246,3, British Museum",
+        "url": "https://www.britishmuseum.org/collection/object/Y_EA10246-3"
+      },
+      {
+        "kind": "edition",
+        "title": "P. Dils, цифрове видання гімну, TLA / AED-TEI",
+        "url": "https://github.com/simondschweitzer/aed-tei/blob/master/files/H6XKCOEYTVCG3IVN5DSDZ2SHRQ.xml"
+      },
+      {
+        "kind": "literature",
+        "title": "A. H. Gardiner, Late-Egyptian Miscellanies, Bruxelles 1937, с. 20–32a"
+      },
+      {
+        "kind": "literature",
+        "title": "R. A. Caminos, Late-Egyptian Miscellanies, London 1954, с. 67–113"
+      },
+      {
+        "kind": "literature",
+        "title": "G. Möller, Hieratische Lesestücke II, табл. 32"
+      }
+    ]
+  },
   "lines": [
     {
       "id": "thoth-1",
       "hieroglyphs": "𓇋𓄿𓏲𓏭𓀢𓏛𓏥 𓏏𓏲 𓅯𓄿 𓎟 𓅯𓄿 𓉐𓏤 𓂝𓂝𓈖𓂝𓃷 𓏲𓃀𓐍𓏏 mḥw.t 𓇛𓅓𓏛 ꜣbw.t 𓉔𓂋𓏛 𓆭𓅓𓏏𓏛 𓌸𓂋𓏲𓏏𓀁 𓈖 𓁷𓏤𓎟𓀀𓁐𓏥",
-      "transliteration": "jꜣwt tw pꜣ nb pꜣ pr ꜣꜥꜥnj wbḫt mḥw.t nḏm ꜣbw.t hru̯.w jmꜣ.t mrw.tj n ḥr-nb",
+      "transliteration": "jꜣw tw pꜣ nb pꜣ pr ꜣꜥꜥnj wbḫ mḥw.t nḏm ꜣbw.t hru̯.w jmꜣ.t mrw.tj n ḥr-nb",
+      "transliterationCritical": "[…] jꜣw{t} tw pꜣ nb pꜣ pr ꜣꜥꜥnj wbḫ{t} mḥw.t nḏm ꜣbw.t hru̯.w jmꜣ.t mrw.t⟨j⟩ n ḥr-nb",
       "translationUk": "Хвала тобі, о володарю дому, павіане зі світлою гривою, милий виглядом, спокійної вдачі, улюблений усіма.",
       "translationDe": "Gepriesen seist du, oh Herr des Hauses, (oh) Pavian mit heller Mähne, mit süßer Gestalt und ruhigem Charme (oder: angenehmem Wesen), von jedermann geliebt.",
       "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/H6XKCOEYTVCG3IVN5DSDZ2SHRQ.xml?plain=1#L123",
       "tlaSentenceId": "IBUBd5T33yEsrEz7suw6SHIz5U0",
       "glyphStatus": "reconstructed",
       "reviewStatus": "draft",
-      "editorialNotes": "Знаки складено з найчастіших написань тих самих слів в інших текстах корпусу. Частину слів лишено транслітерацією."
+      "editorialNotes": "Знаки складено з найчастіших написань тих самих слів в інших текстах корпусу. Частину слів лишено транслітерацією.",
+      "criticalNotes": "Букву t у словах jꜣw{t} і wbḫ{t} видавець вважає зайвою. Лакуну перед рядком 4.12 позначено за корпусом."
     },
     {
       "id": "thoth-2",
@@ -31,19 +65,22 @@
       "tlaSentenceId": "IBUBdWLV2ib26UoQi5xZoMgXyDA",
       "glyphStatus": "reconstructed",
       "reviewStatus": "draft",
-      "editorialNotes": "Знаки складено з найчастіших написань тих самих слів в інших текстах корпусу."
+      "editorialNotes": "Знаки складено з найчастіших написань тих самих слів в інших текстах корпусу.",
+      "criticalNotes": "Матеріал shr.t точно не визначено. Словник AED подає зелений бурштин, видавець гімну — серпентин або зелену яшму зі знаком питання."
     },
     {
       "id": "thoth-3",
       "hieroglyphs": "𓋴𓏏𓄝 𓆑 𓇾𓏤𓈇 𓅓 𓄤𓄤𓄤 𓆑",
       "transliteration": "sti̯ =f tꜣ m nfr.pl =f",
+      "transliterationCritical": "⟨sti̯⟩ =f tꜣ m nfr.pl =f",
       "translationUk": "Своєю красою він осяває землю.",
       "translationDe": "Mit seiner Schönheit (d.h. als Mond) erleuchtet er die Erde.",
       "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/H6XKCOEYTVCG3IVN5DSDZ2SHRQ.xml?plain=1#L150",
       "tlaSentenceId": "IBUBdw8p6MndqkgHtlit2dQEMVE",
       "glyphStatus": "reconstructed",
       "reviewStatus": "draft",
-      "editorialNotes": "Знаки складено з найчастіших написань тих самих слів в інших текстах корпусу."
+      "editorialNotes": "Знаки складено з найчастіших написань тих самих слів в інших текстах корпусу.",
+      "criticalNotes": "Дієслово sti̯ («осявати») у виданні позначено як пропущене писарем і додане видавцем."
     },
     {
       "id": "thoth-4",
@@ -97,13 +134,15 @@
       "id": "thoth-8",
       "hieroglyphs": "𓇛𓅓𓏛𓏥 𓄣𓏤 𓈖 𓏏𓄿𓇋𓇋 𓀀 𓃭𓂋𓇋𓇋𓏏𓉐 𓇥𓂋 𓅧𓈎𓂻 𓇋𓅆 𓂋 𓋴 𓇋𓏲 𓋴𓏏 𓆣𓂋𓏏 𓇋𓏲 𓋴𓏏 𓎼𓂋𓍅𓏛 𓇥𓂋 𓂧𓎼𓄿𓋴𓂾𓂻 𓇓𓏲 𓎟 𓀀",
       "transliteration": "nḏm jb n tꜣy =j rw.yt ḏr ꜥq Jw r =s jw =st ḫpr.tj jw =st grg.tj ḏr dgꜣs sw nb =j",
+      "transliterationCritical": "nḏm jb n tꜣy =j rw.yt ḏr ꜥq Jw r =s jw =st ḫpr⟨.tj⟩ jw =st grg⟨.tj⟩ ḏr dgꜣs sw nb =j",
       "translationUk": "Радість панує в моїй брамі, відколи пес увійшов у неї; вона щаслива й міцна, відколи мій володар ступив туди.",
       "translationDe": "Fröhlichkeit/Herzensfreude gehört meinem Torgebäude, seit der (göttliche) Hund (d.h. Thoth als Hundskopfaffe?) in ihm hineingegangen ist, wobei es erfolgreich und (gut) etabliert ist, seit mein Herr (d.h. Thoth) es betreten hat.",
       "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/H6XKCOEYTVCG3IVN5DSDZ2SHRQ.xml?plain=1#L191",
       "tlaSentenceId": "IBUBd4ciQ9CMHkjwg1f09wfjApI",
       "glyphStatus": "reconstructed",
       "reviewStatus": "draft",
-      "editorialNotes": "Знаки складено з найчастіших написань тих самих слів в інших текстах корпусу."
+      "editorialNotes": "Знаки складено з найчастіших написань тих самих слів в інших текстах корпусу.",
+      "criticalNotes": "Закінчення .tj у двох словах додав видавець. Jw, «пес», — одне з імен Тота."
     },
     {
       "id": "thoth-9",
@@ -121,18 +160,21 @@
       "id": "thoth-10",
       "hieroglyphs": "𓂋𓈙𓂉𓀁 𓉔𓄿𓏲𓀀𓁐𓏥 𓀀 𓎟",
       "transliteration": "ršu̯ hꜣj =j nb",
+      "transliterationCritical": "⟨ršu̯⟩ hꜣj =j nb",
       "translationUk": "Веселіться, всі мої сусіди!",
       "translationDe": "Freut euch, ihr alle meine Angehörigen/Nachbarn!",
       "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/H6XKCOEYTVCG3IVN5DSDZ2SHRQ.xml?plain=1#L225",
       "tlaSentenceId": "IBUBd6KmKdWsNkl3vPiSEn89GiA",
       "glyphStatus": "reconstructed",
       "reviewStatus": "draft",
-      "editorialNotes": "Знаки складено з найчастіших написань тих самих слів в інших текстах корпусу."
+      "editorialNotes": "Знаки складено з найчастіших написань тих самих слів в інших текстах корпусу.",
+      "criticalNotes": "Дієслово ršu̯ («радіти») у виданні подано як додане видавцем. Слово hꜣj означає рідних або близьких; видавець допускає і «сусідів»."
     },
     {
       "id": "thoth-11",
       "hieroglyphs": "𓅓𓂝 𓎡 𓎟 𓀀 𓈖𓏏𓆑 𓁹𓏲 𓏲𓀀",
       "transliteration": "m =k nb =j ntf jri̯.w wj",
+      "transliterationCritical": "m =k nb =j ntf jri̯.w (w)j",
       "translationUk": "Погляньте, ось мій володар! Це він мене створив.",
       "translationDe": "Seht! (Das ist) mein Herr! Er ist es, der mich erschaffen hat.",
       "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/H6XKCOEYTVCG3IVN5DSDZ2SHRQ.xml?plain=1#L232",
@@ -175,7 +217,8 @@
       "tlaSentenceId": "IBUBd9tJvNM6W06ejlJWLCWzzZk",
       "glyphStatus": "reconstructed",
       "reviewStatus": "draft",
-      "editorialNotes": "Знаки складено з найчастіших написань тих самих слів в інших текстах корпусу."
+      "editorialNotes": "Знаки складено з найчастіших написань тих самих слів в інших текстах корпусу.",
+      "criticalNotes": "У єгипетському тексті стоїть лише «око». Уточнення «лихе» — тлумачення видавця."
     }
   ]
 }
