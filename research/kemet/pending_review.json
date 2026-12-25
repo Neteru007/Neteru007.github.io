@@ -1,0 +1,573 @@
+{
+  "date": "2026-12-25",
+  "notice": "Усі записи чекають на рішення Neteru. На сайті ці значення не змінено.",
+  "changes": [
+    {
+      "number": 1,
+      "textSlug": "sekhmet",
+      "lineId": "sekhmet-3",
+      "field": "translationUk",
+      "originalValue": "Вітаю тебе, Сехмет-Бастет, око Ра, володарко богів, що взяла крило, пані червоної тканини, володарко білої та червоної корон, єдина на чолі свого батька, над якою не владен жоден бог, велика чарами в барці мільйонів, неприступна з’явою в місці тиші, мати Пшкса, царська дружина Прхка, образ володарки, пані гробниць, Мут на небосхилі, Вдоволена, Мерет, що придушує заколот!",
+      "phase1Value": "Вітаю тебе, Сехмет-Бастет, ⟨око⟩ Ра, володарко богів, що взяла крило, пані червоної тканини, володарко Білої та Червоної корон, єдина на голові свого батька, над якою не владен жоден бог, Велика чарами в барці мільйонів, неприступна з’явою в місці тиші, мати Пшкса (?), царська дружина Прхка (?), образ володарки, пані гробниць, Мут на небосхилі, Вдоволена, Мерет, що придушує заколот!",
+      "reviewVerdict": "🟡 Частково погоджуюсь.",
+      "reviewValue": "Вітаю тебе, Сехмет-Бастет, ⟨Око?⟩ Ра, володарко богів, що взяла крило, пані червоної тканини, володарко Білої та Червоної корон, єдина на голові свого батька, над якою не владен жоден бог, велика чарами в барці мільйонів, велична у своїй появі в місці тиші, мати Пшкса, царська дружино Прхка, образ володарки, пані гробниць, Мут на обрії неба, Вдоволена, Мерет, що приборкує заколот!",
+      "reviewNote": "Підтримую застереження, але в пропозиції зник сумнів щодо самого відновлення. Подвійне ім’я і великі літери є редакційними рішеннями.",
+      "conclusion": "Змінюю: власний варіант",
+      "candidateValue": "Вітаю тебе, Сехмет-Бастет, ⟨Око?⟩ Ра, володарко богів, що взяла крило, пані червоної тканини, володарко Білої та Червоної корон, єдина на голові свого батька, над якою не владен жоден бог, Велика чарами в барці мільйонів, неприступна з’явою в місці тиші, мати Пшкса, царська дружино Прхка, образ володарки, пані гробниць, Мут на обрії неба, Вдоволена, Мерет, що придушує заколот!",
+      "action": "consider_change",
+      "justification": "Рев’ю слушне: у Phase 1 зник сумнів щодо «ока», тому тепер ⟨Око?⟩. Приймаю також «дружино» (кличний відмінок, як «володарко») і «на обрії неба» (ꜣḫ.t n.t p.t). «Неприступна» лишаю: так розуміє Бакес (unnahbar). «Придушує» теж лишаю: tjtj — «топтати, придушувати», «приборкує» слабше.",
+      "openQuestion": "Чи було «око» в паралельних списках; як читаються чужоземні імена. Голосних у Пшкс і Прхк джерело не дає.",
+      "alternatives": [
+        "«велична у своїй появі» замість «неприступна з’явою» (лема ḏsr 550229: священний, величний)",
+        "«велика чарами» з малої літери"
+      ],
+      "confidence": "Середня",
+      "source": {
+        "corpus": "AED-TEI 462c722",
+        "sentenceId": "IBUBd7JJ6EcqvUjAkKW3daJAs5M",
+        "xmlLines": "127–182",
+        "url": "https://github.com/simondschweitzer/aed-tei/blob/462c722e0323e05641aea2eee8cdf1e27303d939/files/MYTJUXR63ZH4FIUR4JB52RGOI4.xml#L127-L182"
+      },
+      "accessStatus": "AED-TEI прочитано; фото й факсиміле переглянуто; TLA не відкрито",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review",
+      "decisionContext": "«Око Ра» у перекладі збережено за рішенням Neteru. Відкрито решту уточнень: «на голові», «дружино», «на обрії неба», великі літери."
+    },
+    {
+      "number": 3,
+      "textSlug": "sekhmet",
+      "lineId": "sekhmet-3",
+      "field": "glyphStatus",
+      "originalValue": "original",
+      "phase1Value": "unverified",
+      "reviewVerdict": "🟢 Погоджуюсь із Claude.",
+      "reviewValue": "unverified",
+      "reviewNote": "Статус unverified доречний до звірки точного джерела Unicode. Вказати авторство Neteru й зберегти noteUrl. Узгодити також текст примітки.",
+      "conclusion": "Phase 1 підтверджено",
+      "candidateValue": "unverified",
+      "action": "consider_change",
+      "justification": "Напис статусу original на сайті обіцяє: «Знаки збігаються з джерелом». Це не підтверджено: 34 із 52 слів записано інакше, ніж я читаю на фото. Підказка unverified — «Походження знаків не з’ясоване» — теж не зовсім точна, бо походження відоме: запис Neteru за TLA. Тому потрібна примітка (нове питання N1).",
+      "openQuestion": "Який вигляд мають знаки на сторінці TLA. Посилання веде на токен №29; належність токена до речення підтверджено за XML, вигляд знаків — ні.",
+      "alternatives": [],
+      "confidence": "Висока",
+      "source": {
+        "corpus": "AED-TEI 462c722",
+        "sentenceId": "IBUBd7JJ6EcqvUjAkKW3daJAs5M",
+        "xmlLines": "127–182",
+        "url": "https://github.com/simondschweitzer/aed-tei/blob/462c722e0323e05641aea2eee8cdf1e27303d939/files/MYTJUXR63ZH4FIUR4JB52RGOI4.xml#L127-L182"
+      },
+      "accessStatus": "AED-TEI прочитано; фото й факсиміле переглянуто; TLA не відкрито",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review",
+      "decisionContext": "Ієрогліфи збережено за рішенням Neteru. Статус лишився original."
+    },
+    {
+      "number": 4,
+      "textSlug": "sekhmet",
+      "lineId": "sekhmet-4",
+      "field": "translationUk",
+      "originalValue": "Жертовні дари — у твоїй руці.",
+      "phase1Value": "Жертовні дари — у твоєму кулаці.",
+      "reviewVerdict": "🟢 Погоджуюсь із Claude.",
+      "reviewValue": "Жертовні дари — у твоєму кулаці.",
+      "reviewNote": "Прийняти точніше «кулаці». Рука передає загальну ідею, хоча втрачає образ.",
+      "conclusion": "Phase 1 підтверджено",
+      "candidateValue": "Жертовні дари — у твоєму кулаці.",
+      "action": "consider_change",
+      "justification": "ḫfꜥ (116640) — кулак або хват, у Бакеса Faust. Рев’ю згодне.",
+      "openQuestion": "Немає.",
+      "alternatives": [
+        "«Жертовні страви» — ближче до Opferspeisen"
+      ],
+      "confidence": "Висока",
+      "source": {
+        "corpus": "AED-TEI 462c722",
+        "sentenceId": "IBUBdwq8JLw1y0ljj0aJvPztyU8",
+        "xmlLines": "183–188",
+        "url": "https://github.com/simondschweitzer/aed-tei/blob/462c722e0323e05641aea2eee8cdf1e27303d939/files/MYTJUXR63ZH4FIUR4JB52RGOI4.xml#L183-L188"
+      },
+      "accessStatus": "AED-TEI прочитано; фото й факсиміле переглянуто; TLA не відкрито",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "number": 6,
+      "textSlug": "sekhmet",
+      "lineId": "sekhmet-10",
+      "field": "translationUk",
+      "originalValue": "Хвала тобі, переможнішій за богів!",
+      "phase1Value": "Хвала тобі, сильнішій за богів!",
+      "reviewVerdict": "🟣 Пропоную альтернативний варіант.",
+      "reviewValue": "Хвала тобі, що в перемогах перевершуєш богів!",
+      "reviewNote": "«Сильнішій» допустимо, однак втрачено образ перемоги. Зберегти його без незвичного ступеня порівняння.",
+      "conclusion": "Лишити поточний текст",
+      "candidateValue": "Хвала тобі, переможнішій за богів!",
+      "action": "keep_current",
+      "justification": "Свою пропозицію знімаю. «Переможнішій» точно передає siegreicher Бакеса й порівняльне r. Моє «сильнішій» втрачало образ перемоги. Варіант рев’ю гарний, але вільніший: слова «перемоги» як окремого іменника в тексті немає.",
+      "openQuestion": "Чи прийнятне для авторки незвичне «переможнішій».",
+      "alternatives": [
+        "Хвала тобі, що в перемогах перевершуєш богів! (рев’ю, літературніше)"
+      ],
+      "confidence": "Висока",
+      "source": {
+        "corpus": "AED-TEI 462c722",
+        "sentenceId": "IBUBd8TYcWyFq0uwm0qUiDRdivI",
+        "xmlLines": "253–260",
+        "url": "https://github.com/simondschweitzer/aed-tei/blob/462c722e0323e05641aea2eee8cdf1e27303d939/files/MYTJUXR63ZH4FIUR4JB52RGOI4.xml#L253-L260"
+      },
+      "accessStatus": "AED-TEI прочитано; фото й факсиміле переглянуто; TLA не відкрито",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "number": 8,
+      "textSlug": "sekhmet",
+      "lineId": "sekhmet-11",
+      "field": "translationUk",
+      "originalValue": "Вісім богів, живі душі-ба у своїх святилищах, радіють тобі, прославляючи твою велич.",
+      "phase1Value": "Вісімка богів, живі душі-ба у своїх святилищах, радіють тобі, прославляючи твою велич.",
+      "reviewVerdict": "🟣 Пропоную альтернативний варіант.",
+      "reviewValue": "Тобі радіють боги Вісімки — живі ба у своїх святилищах. Вони славлять твою велич.",
+      "reviewNote": "Розпізнання Огдоади правильне. «Душі-ба» надто звужує поняття. Перебудувати речення, щоб уникнути неузгодження «Вісімка … радіють».",
+      "conclusion": "Змінюю: власний варіант",
+      "candidateValue": "Тобі радіють боги Вісімки, живі ба у своїх святилищах, прославляючи твою велич.",
+      "action": "consider_change",
+      "justification": "Рев’ю слушно виправило узгодження: «Вісімка… радіють» — помилка моєї пропозиції. Від «душі-ба» теж відмовляюся. Одне речення замість двох, бо m jꜣ.w — «у хвалі», обставина до «радіють».",
+      "openQuestion": "Чи додавати до глосарія пояснення слова «ба».",
+      "alternatives": [
+        "Тобі радіють боги Вісімки — живі ба у своїх святилищах. Вони славлять твою велич. (рев’ю)"
+      ],
+      "confidence": "Висока",
+      "source": {
+        "corpus": "AED-TEI 462c722",
+        "sentenceId": "IBUBd5AheVTjVkPlsyCLxQx1Eis",
+        "xmlLines": "261–278",
+        "url": "https://github.com/simondschweitzer/aed-tei/blob/462c722e0323e05641aea2eee8cdf1e27303d939/files/MYTJUXR63ZH4FIUR4JB52RGOI4.xml#L261-L278"
+      },
+      "accessStatus": "AED-TEI прочитано; фото й факсиміле переглянуто; TLA не відкрито",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "number": 11,
+      "textSlug": "sekhmet",
+      "lineId": "sekhmet-13",
+      "field": "translationUk",
+      "originalValue": "Ти їхній початок, що приготувала їм місце спочинку в таємному потойбіччі.",
+      "phase1Value": "Ти їхній початок, що приготувала їм місце спочинку в таємному Дуаті.",
+      "reviewVerdict": "🟣 Пропоную альтернативний варіант.",
+      "reviewValue": "Ти — їхній початок. Ти приготувала їм місце спочинку в таємному Дуаті.",
+      "reviewNote": "Дуат доречний. Займенник «що» після слова «початок» створює двозначність, яку усуває повтор «ти».",
+      "conclusion": "Змінюю: власний варіант",
+      "candidateValue": "Ти — їхній початок, та, що приготувала їм місце спочинку в таємному Дуаті.",
+      "action": "consider_change",
+      "justification": "Рев’ю слушно помітило двозначне «що» в моєму реченні. «Та, що» знімає її й зберігає дієприкметник jri̯.",
+      "openQuestion": "Немає.",
+      "alternatives": [
+        "Ти — їхній початок. Ти приготувала їм місце спочинку в таємному Дуаті. (рев’ю)"
+      ],
+      "confidence": "Висока",
+      "source": {
+        "corpus": "AED-TEI 462c722",
+        "sentenceId": "IBUBdwgih47iaEF0rS0RxKekIeQ",
+        "xmlLines": "284–296",
+        "url": "https://github.com/simondschweitzer/aed-tei/blob/462c722e0323e05641aea2eee8cdf1e27303d939/files/MYTJUXR63ZH4FIUR4JB52RGOI4.xml#L284-L296"
+      },
+      "accessStatus": "AED-TEI прочитано; фото й факсиміле переглянуто; TLA не відкрито",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "number": 13,
+      "textSlug": "sekhmet",
+      "lineId": "sekhmet-14",
+      "field": "translationUk",
+      "originalValue": "Збережи їхні кістки цілими, щоб вони були захищені від жахіття!",
+      "phase1Value": "Збережи ⟨їхні⟩ кістки цілими, щоб вони були захищені від жахіття!",
+      "reviewVerdict": "🔴 Claude припустився помилки.",
+      "reviewValue": "Збережи (їхні) кістки цілими, щоб вони були захищені від жаху!",
+      "reviewNote": "«Їхні» контекстуально доречне. Кутові дужки в системі самого звіту хибно прирівнюють defective до omitted.",
+      "conclusion": "Змінюю: власний варіант",
+      "candidateValue": "Збережи їхні кістки цілими, щоб вони були захищені від жаху!",
+      "action": "consider_change",
+      "justification": "Моя помилка: ⟨ ⟩ означають omitted, а в XML тут defective, тобто ( ). У тексті для читання раджу «їхні» без дужок із приміткою: у Бакеса (ihre), контекст однозначний. «Жаху» точніше за «жахіття» для ḥr.w (109010, Schrecken).",
+      "openQuestion": "«Вони» може означати й кістки, й власників. Українське речення лишає це відкритим.",
+      "alternatives": [
+        "Збережи (їхні) кістки цілими, щоб вони були захищені від жаху! (рев’ю, критичний варіант)"
+      ],
+      "confidence": "Висока",
+      "source": {
+        "corpus": "AED-TEI 462c722",
+        "sentenceId": "IBUBd3l231Tf6Ef7naeJ8WJpvhQ",
+        "xmlLines": "297–305",
+        "url": "https://github.com/simondschweitzer/aed-tei/blob/462c722e0323e05641aea2eee8cdf1e27303d939/files/MYTJUXR63ZH4FIUR4JB52RGOI4.xml#L297-L305"
+      },
+      "accessStatus": "AED-TEI прочитано; фото й факсиміле переглянуто; TLA не відкрито",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "number": 16,
+      "textSlug": "thoth",
+      "lineId": "thoth-2",
+      "field": "translationUk",
+      "originalValue": "Він із каменю шерет (серпентину чи зеленої яшми) — це Тот.",
+      "phase1Value": "Він із каменю шерет (серпентину чи зеленої яшми?) — це Тот.",
+      "reviewVerdict": "🔵 Недостатньо доказів.",
+      "reviewValue": "Він із матеріалу шерет — це Тот.¹",
+      "reviewNote": "Знак питання поліпшує текст. Для вибору між конкретними мінералами доказів бракує. «Шерет» — умовне читання.",
+      "conclusion": "Доказів недостатньо",
+      "candidateValue": "Він із матеріалу шерет — це Тот.",
+      "action": "consider_change",
+      "justification": "Рев’ю слушне. Словник AED (140160) дає «зелений бурштин», тобто смолу акації; Ділс зі знаком питання пропонує серпентин або зелену яшму. Назвати мінерал у тексті не можна, варіанти треба винести у примітку.",
+      "openQuestion": "Що саме таке shr.t. Потрібні Harris, Minerals, с. 130 і Камінос 1954.",
+      "alternatives": [
+        "Лишити нинішній текст, додавши знак питання після «яшми»"
+      ],
+      "confidence": "Середня",
+      "source": {
+        "corpus": "AED-TEI 462c722",
+        "sentenceId": "IBUBdWLV2ib26UoQi5xZoMgXyDA",
+        "xmlLines": "144–149",
+        "url": "https://github.com/simondschweitzer/aed-tei/blob/462c722e0323e05641aea2eee8cdf1e27303d939/files/H6XKCOEYTVCG3IVN5DSDZ2SHRQ.xml#L144-L149"
+      },
+      "accessStatus": "AED-TEI прочитано; ієратику за фото не звірено; Gardiner, Möller і TLA недоступні",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "number": 17,
+      "textSlug": "thoth",
+      "lineId": "thoth-3",
+      "field": "translationUk",
+      "originalValue": "Своєю красою він осяває землю.",
+      "phase1Value": "Своєю красою він ⟨осяває⟩ землю.",
+      "reviewVerdict": "🟢 Погоджуюсь із Claude.",
+      "reviewValue": "Своєю красою він ⟨осяває⟩ землю.",
+      "reviewNote": "В апараті кутові дужки обґрунтовані. Для читання допустиме оригінальне речення з виноскою.",
+      "conclusion": "Phase 1 підтверджено",
+      "candidateValue": "Своєю красою він ⟨осяває⟩ землю.",
+      "action": "consider_change",
+      "justification": "omitted охоплює все слово sti̯, тому ⟨ ⟩ тут правильні. Для читання можна лишити текст без дужок із приміткою.",
+      "openQuestion": "Чи справді місця для дієслова на папірусі немає: ієратику не звірено.",
+      "alternatives": [
+        "Своєю красою він осяває землю. + примітка"
+      ],
+      "confidence": "Висока",
+      "source": {
+        "corpus": "AED-TEI 462c722",
+        "sentenceId": "IBUBdw8p6MndqkgHtlit2dQEMVE",
+        "xmlLines": "150–157",
+        "url": "https://github.com/simondschweitzer/aed-tei/blob/462c722e0323e05641aea2eee8cdf1e27303d939/files/H6XKCOEYTVCG3IVN5DSDZ2SHRQ.xml#L150-L157"
+      },
+      "accessStatus": "AED-TEI прочитано; ієратику за фото не звірено; Gardiner, Möller і TLA недоступні",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review",
+      "decisionContext": "Позначку ⟨ ⟩ видно в критичному режимі. Відкрито, чи ставити її в перекладі."
+    },
+    {
+      "number": 19,
+      "textSlug": "thoth",
+      "lineId": "thoth-8",
+      "field": "translationUk",
+      "originalValue": "Радість панує в моїй брамі, відколи пес увійшов у неї; вона щаслива й міцна, відколи мій володар ступив туди.",
+      "phase1Value": "Радість панує в моїй брамі, відколи Пес увійшов до неї: вона процвітає й добре облаштована, відколи мій володар ступив туди.",
+      "reviewVerdict": "🟡 Частково погоджуюсь.",
+      "reviewValue": "У моїй брамі панує радість, відколи до неї ввійшов Пес. У ній достаток і лад, відколи туди ступив мій володар.",
+      "reviewNote": "«Пес» як божественне ім’я обґрунтований. «Процвітає» можливе, але не єдине. Образ брами можна зберегти.",
+      "conclusion": "Змінюю: власний варіант",
+      "candidateValue": "Радість панує в моїй брамі, відколи до неї ввійшов Пес: вона процвітає й добре облаштована, відколи туди ступив мій володар.",
+      "action": "consider_change",
+      "justification": "«Пес» — божественне ім’я (21980), рев’ю згодне. «Процвітає» беру з перекладу Ділса (erfolgreich), а не з леми 858535: вона означає «переслідувати» й потребує m-sꜣ, якого тут немає. Зберігаю стан брами, бо обидва стативи жіночого роду стосуються rw.yt.",
+      "openQuestion": "Чи правильно в корпусі призначено лему 858535.",
+      "alternatives": [
+        "У моїй брамі панує радість, відколи до неї ввійшов Пес. У ній достаток і лад, відколи туди ступив мій володар. (рев’ю)"
+      ],
+      "confidence": "Середня",
+      "source": {
+        "corpus": "AED-TEI 462c722",
+        "sentenceId": "IBUBd4ciQ9CMHkjwg1f09wfjApI",
+        "xmlLines": "191–215",
+        "url": "https://github.com/simondschweitzer/aed-tei/blob/462c722e0323e05641aea2eee8cdf1e27303d939/files/H6XKCOEYTVCG3IVN5DSDZ2SHRQ.xml#L191-L215"
+      },
+      "accessStatus": "AED-TEI прочитано; ієратику за фото не звірено; Gardiner, Möller і TLA недоступні",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "number": 21,
+      "textSlug": "thoth",
+      "lineId": "thoth-10",
+      "field": "translationUk",
+      "originalValue": "Веселіться, всі мої сусіди!",
+      "phase1Value": "⟨Веселіться⟩, всі мої близькі!",
+      "reviewVerdict": "🟡 Частково погоджуюсь.",
+      "reviewValue": "Радійте, усі мої близькі!",
+      "reviewNote": "«Близькі» добра ширша назва. Залишити «сусіди» в примітці. Висновок про відсутність дієслова в рукописі надто категоричний.",
+      "conclusion": "Приймаю зауваження рев’ю",
+      "candidateValue": "Радійте, усі мої близькі!",
+      "action": "consider_change",
+      "justification": "Знімаю ⟨ ⟩ і тезу, що дієслова в рукописі немає: сама позначка supplied цього не доводить. «Близькі» лишаю в тексті, «сусіди» — у примітці, бо Ділс подає Angehörige/Nachbarn. Форма в тексті hꜣj, лема hꜣw (97480).",
+      "openQuestion": "Рев’ю посилається на коментар Ділса про написання ršw.t у 5.3. Я його не бачила: на TLA перевірка доступу, у TEI й AES цього коментаря немає.",
+      "alternatives": [
+        "Радійте, усі мої сусіди!"
+      ],
+      "confidence": "Середня",
+      "source": {
+        "corpus": "AED-TEI 462c722",
+        "sentenceId": "IBUBd6KmKdWsNkl3vPiSEn89GiA",
+        "xmlLines": "225–231",
+        "url": "https://github.com/simondschweitzer/aed-tei/blob/462c722e0323e05641aea2eee8cdf1e27303d939/files/H6XKCOEYTVCG3IVN5DSDZ2SHRQ.xml#L225-L231"
+      },
+      "accessStatus": "AED-TEI прочитано; ієратику за фото не звірено; Gardiner, Möller і TLA недоступні",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "number": 24,
+      "textSlug": "thoth",
+      "lineId": "thoth-13",
+      "field": "translationUk",
+      "originalValue": "О Тоте, ти будеш моїм героєм!",
+      "phase1Value": "О Тоте, ти станеш для мене переможцем!",
+      "reviewVerdict": "🟣 Пропоную альтернативний варіант.",
+      "reviewValue": "О Тоте, ти станеш моїм поборником!",
+      "reviewNote": "«Герой» допустимо. Походження українського слова з калькування довести неможливо. Перевагу даю природному молитовному зверненню.",
+      "conclusion": "Лишити поточний текст",
+      "candidateValue": "О Тоте, ти будеш моїм героєм!",
+      "action": "keep_current",
+      "justification": "Свою пропозицію знімаю. Ділс сам дає Helden/Besieger, тож «герой» припустиме. Тезу про «кальку» довести не можу. «Поборник» сучасною українською частіше означає прихильника ідеї, тому варіант рев’ю не точніший.",
+      "openQuestion": "Вибір між «героєм», «переможцем» і «поборником» стилістичний.",
+      "alternatives": [
+        "О Тоте, ти станеш для мене переможцем! (Phase 1)",
+        "О Тоте, ти станеш моїм поборником! (рев’ю)"
+      ],
+      "confidence": "Середня",
+      "source": {
+        "corpus": "AED-TEI 462c722",
+        "sentenceId": "IBUBd7xn83eLAkHVrXeCBeXy44M",
+        "xmlLines": "248–256",
+        "url": "https://github.com/simondschweitzer/aed-tei/blob/462c722e0323e05641aea2eee8cdf1e27303d939/files/H6XKCOEYTVCG3IVN5DSDZ2SHRQ.xml#L248-L256"
+      },
+      "accessStatus": "AED-TEI прочитано; ієратику за фото не звірено; Gardiner, Möller і TLA недоступні",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "number": 25,
+      "textSlug": "thoth",
+      "lineId": "thoth-14",
+      "field": "translationUk",
+      "originalValue": "І я не боятимуся лихого ока.",
+      "phase1Value": "І я не боятимуся ⟨лихого⟩ ока.",
+      "reviewVerdict": "🔴 Claude припустився помилки.",
+      "reviewValue": "І я не боятимуся ока.²",
+      "reviewNote": "Правильно виявлено доданий смисл. Кутові дужки хибно позначили б відновлення єгипетського слова.",
+      "conclusion": "Приймаю зауваження рев’ю",
+      "candidateValue": "І я не боятимуся ока.",
+      "action": "consider_change",
+      "justification": "Моя помилка: ⟨лихого⟩ вдавало відновлення єгипетського слова. У XML п’ять токенів, означення й supplied немає, (bösen) — пояснення Ділса. До тексту потрібна примітка: «ймовірно, йдеться про лихе око».",
+      "openQuestion": "Чи не стояло уточнення в пошкодженій частині: за XML пошкодження тут немає.",
+      "alternatives": [
+        "І я не боятимуся лихого ока. + примітка, що «лихого» — тлумачення (літературний варіант)"
+      ],
+      "confidence": "Висока",
+      "source": {
+        "corpus": "AED-TEI 462c722",
+        "sentenceId": "IBUBd9tJvNM6W06ejlJWLCWzzZk",
+        "xmlLines": "257–263",
+        "url": "https://github.com/simondschweitzer/aed-tei/blob/462c722e0323e05641aea2eee8cdf1e27303d939/files/H6XKCOEYTVCG3IVN5DSDZ2SHRQ.xml#L257-L263"
+      },
+      "accessStatus": "AED-TEI прочитано; ієратику за фото не звірено; Gardiner, Möller і TLA недоступні",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review",
+      "decisionContext": "Примітку показано в критичному режимі. Текст перекладу не змінено."
+    },
+    {
+      "number": 26,
+      "textSlug": "set",
+      "lineId": "set-6",
+      "field": "translationUk",
+      "originalValue": "Вітаю тебе, Сете, сину Нут, великий силою в барці мільйонів, що повергає ворогів на носі барки Ра, з гучним бойовим кличем…",
+      "phase1Value": "[В]ітаю тебе, Сете, сину Нут, великий силою в барці мільйонів, що повергає ворогів на носі барки Ра, з гучним бойовим кличем […]",
+      "reviewVerdict": "🟣 Пропоную альтернативний варіант.",
+      "reviewValue": "Вітаю тебе, Сете, сину Нут, великий силою в барці мільйонів, ти, що валиш ворогів на носі барки Ра, ти, чий бойовий клич гучний […].",
+      "reviewNote": "Лакуну зберегти. Українське «В» не відповідає втраченому j. Замість «повергає» природніше «валить».",
+      "conclusion": "Змінюю: власний варіант",
+      "candidateValue": "Вітаю тебе, Сете, сину Нут, великий силою в барці мільйонів, що повергаєш ворогів на носі барки Ра, з гучним бойовим кличем […].",
+      "action": "consider_change",
+      "justification": "Рев’ю слушне: «[В]ітаю» вдавало, що українська «В» відповідає втраченому j. Прибираю. «Повергаєш» лишаю: це слово сайту, воно точне й урочисте. Кінець рядка — справжня лакуна каменю.",
+      "openQuestion": "Чи належить сумнівне m до цього речення.",
+      "alternatives": [
+        "…ти, що валиш ворогів на носі барки Ра, ти, чий бойовий клич гучний […]. (рев’ю)"
+      ],
+      "confidence": "Висока",
+      "source": {
+        "corpus": "AED-TEI 462c722",
+        "sentenceId": "IBUBdWQ77AEtFEshhKJoxNJpW28",
+        "xmlLines": "268–288",
+        "url": "https://github.com/simondschweitzer/aed-tei/blob/462c722e0323e05641aea2eee8cdf1e27303d939/files/6DML3HIDRFC2HHCCLUD6TUCTPI.xml#L268-L288"
+      },
+      "accessStatus": "AED-TEI прочитано; рисунок 1902 року переглянуто; KRI II і Montet недоступні",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "number": 28,
+      "textSlug": "set",
+      "lineId": "set-7",
+      "field": "translationUk",
+      "originalValue": "Даруй мені довге прекрасне життя в почті твого Ка, щоб я пробував у…",
+      "phase1Value": "⸢Дай⸣ [ти м]ені прекрасне життя в почті твого Ка, поки я перебуваю в […]",
+      "reviewVerdict": "🟣 Пропоную альтернативний варіант.",
+      "reviewValue": "Даруй мені добрий вік у почті твого ка, доки я перебуваю в […].",
+      "reviewNote": "Скоротити подвійний епітет у буквальному варіанті. «Довге» — допустиме тлумачення доброго віку. Зберегти урочисте «даруй», не ділити українське слово літерами.",
+      "conclusion": "Змінюю: власний варіант",
+      "candidateValue": "Даруй мені добрий вік у почті твого Ка, доки я перебуваю в […].",
+      "action": "consider_change",
+      "justification": "ꜥḥꜥ.w nfr має одне означення: «добрий вік». «Довге» прийшло з перекладу Ґраллерт (lange Lebensdauer). Показника мети немає, тому «доки», а не «щоб». Літери всередині українських слів не беру в дужки. «Ка» лишаю з великої, як на сайті.",
+      "openQuestion": "Що стояло після m. Не відновлюю.",
+      "alternatives": [
+        "Даруй мені довге прекрасне життя в почті твого Ка… (поточне, як літературний варіант із приміткою)"
+      ],
+      "confidence": "Висока",
+      "source": {
+        "corpus": "AED-TEI 462c722",
+        "sentenceId": "IBUBd74r0tMnwkZjvLw5iB0Ts3Q",
+        "xmlLines": "289–306",
+        "url": "https://github.com/simondschweitzer/aed-tei/blob/462c722e0323e05641aea2eee8cdf1e27303d939/files/6DML3HIDRFC2HHCCLUD6TUCTPI.xml#L289-L306"
+      },
+      "accessStatus": "AED-TEI прочитано; рисунок 1902 року переглянуто; KRI II і Montet недоступні",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review",
+      "decisionContext": "Примітку показано в критичному режимі. Текст перекладу не змінено."
+    }
+  ],
+  "questions": [
+    {
+      "id": "N1",
+      "location": "sekhmet, note і sekhmet-3, editorialNotes",
+      "issue": "Примітка каже «справжні ієрогліфи першого рядка надала Neteru». Якщо статус стане unverified, вона йому суперечитиме.",
+      "candidateText": "Запис знаків першого рядка надала Neteru за Thesaurus Linguae Aegyptiae. Речення встановлено; точну відповідність знаків папірусу ще не звірено.",
+      "note": "noteUrl і внесок Neteru зберегти. Текст сайту потребує рішення авторки.",
+      "confidence": "Висока",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "id": "N2",
+      "location": "sekhmet, між 7 і 10",
+      "issue": "На сайті немає речень 8 і 9, пропуск не позначено.",
+      "candidateText": "В уривку пропущено речення 8–9.",
+      "note": "Пропуск уже названо у відомостях про пам’ятку. Відкритим лишається, чи ставити ремарку між рядками.",
+      "confidence": "Висока",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "id": "N3",
+      "location": "sekhmet, рубрики 1 і 2",
+      "issue": "ky rʾ та ḏd-md.t стоять перед зверненням.",
+      "candidateText": "Інший вислів. · Слова, які слід промовити:",
+      "note": "Факультативно. Для антології не обов’язкові.",
+      "confidence": "Висока",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "id": "N6",
+      "location": "thoth-1, 4, 5, поле hieroglyphs",
+      "issue": "У полі знаків чотири вставки латинкою: mḥw.t, ꜣbw.t, mꜥḫnm.t, nfr.",
+      "candidateText": "Нічого не підставляти; позначити як «знаки не встановлено»",
+      "note": "Заміна можлива лише за Gardiner або Möller.",
+      "confidence": "Висока",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "id": "N7",
+      "location": "thoth-7, translationUk",
+      "issue": "r + sꜥnḫ означає мету, а «то дарує життя» звучить як наслідок.",
+      "candidateText": "Він відкриває уста, щоб дарувати життя.",
+      "note": "У Ділса «dann um (einen) zu beleben». Дрібне уточнення.",
+      "confidence": "Середня",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "id": "N8",
+      "location": "thoth, після 14",
+      "issue": "У 5.5 стоїть grḥ, на сайті його немає.",
+      "candidateText": "Кінець.",
+      "note": "Факультативно, як завершальна рубрика. Далі в XML gap lost.",
+      "confidence": "Висока",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "id": "N9",
+      "location": "sekhmet-7, 12, 13, знаки сайту",
+      "issue": "Займенник «ти» записано групою G17-Z7-X1-B1. На фото в усіх трьох місцях n і t із жіночою постаттю.",
+      "candidateText": "Нічого не підставляти; перевірити першими",
+      "note": "Найпевніша розбіжність у реконструйованих рядках: її видно тричі.",
+      "confidence": "Середня",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "id": "N10",
+      "location": "sekhmet-9",
+      "issue": "Ім’я в токені Ḥrpgkšršb, у німецькому перекладі Ḥrpgkšršrb, із зайвим r.",
+      "candidateText": "Подавати обидва написання",
+      "note": "Не узгоджувати мовчки. Правильний варіант не встановлено. Речень 8–9 на сайті немає.",
+      "confidence": "Висока",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "id": "N11",
+      "location": "set-6, 7",
+      "issue": "Паралель у люнеті: Бадж читає там прохання про щасливе життя.",
+      "candidateText": "Окрема примітка про паралель",
+      "note": "Люнет не відновлює рядок 12. У Phase 1 це сказано, але варто не змішувати їх на сайті.",
+      "confidence": "Середня",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    },
+    {
+      "id": "N12",
+      "location": "лема 858535",
+      "issue": "Корпус призначив лему «переслідувати» (ḫpr m-sꜣ) для ḫpr у sekhmet-3 №22 і thoth-8 №14, хоча m-sꜣ там немає.",
+      "candidateText": "Лему в апараті позначити як сумнівну",
+      "note": "Імовірно, помилка призначення в даних. Перевірити в чинній версії TLA вручну.",
+      "confidence": "Середня",
+      "neteruDecision": "",
+      "neteruComment": "",
+      "reviewStatus": "pending_review"
+    }
+  ]
+}
