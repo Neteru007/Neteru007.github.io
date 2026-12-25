@@ -72,6 +72,10 @@ def audit_line(line, source, exception=None):
     status, signs = line['glyphStatus'], line['hieroglyphs']
     if line['transliteration'] != source['transliteration']:
         problems.append('transliteration differs from the corpus')
+    # The critical form is stored only where it says more than the normalised one.
+    critical = line.get('transliterationCritical', line['transliteration'])
+    if critical != source['transliterationCritical']:
+        problems.append('critical transliteration differs from the corpus')
     if status in ATTESTED:
         if exception:
             wrong = exception_mismatches(line, source, exception)

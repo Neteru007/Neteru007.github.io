@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { GLOSSARY } from '../egyptian/glossary.data';
-import { STATUS_INFO } from './kemet-view';
+import { CRITICAL_MARKS, STATUS_INFO } from './kemet-view';
 
 @Component({
   standalone: true,
@@ -12,5 +12,6 @@ import { STATUS_INFO } from './kemet-view';
 })
 export default class KemetMethodComponent {
   readonly glossary = GLOSSARY;
+  readonly marks = CRITICAL_MARKS;
   readonly statuses = Object.values(STATUS_INFO);
 }

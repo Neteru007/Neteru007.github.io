@@ -5,13 +5,14 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from xml.etree import ElementTree as ET
 from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts' / 'kemet'))
 
 import audit_provenance as audit  # noqa: E402
-from corpus import sentences  # noqa: E402
+from corpus import sentences, transliterations  # noqa: E402
 
 TEI = '<TEI xmlns="http://www.tei-c.org/ns/1.0">\n{}\n</TEI>'
 
@@ -27,6 +28,8 @@ class ProvenanceAudit(unittest.TestCase):
         self.text = audit.read_json(audit.LIBRARY / 'sekhmet.json')
         self.text['lines'] = self.text['lines'][:1]
         self.line = self.text['lines'][0]
+        # The temporary corpus is plain text; the marks have a test of their own.
+        self.line.pop('transliterationCritical')
         self.record = audit.read_json(audit.EXCEPTIONS)['exceptions'][0]
         self.write_corpus()
 
@@ -54,6 +57,24 @@ class ProvenanceAudit(unittest.TestCase):
     def change_one_sign(self):
         signs = self.line['hieroglyphs']
         self.line['hieroglyphs'] = signs[:-1] + chr(ord(signs[-1]) + 1)
+
+    def test_both_transliterations_follow_the_markup(self):
+        sentence = ET.fromstring(
+            '<s xmlns="http://www.tei-c.org/ns/1.0"><gap reason="lost"/>'
+            '<w>nt<surplus>j</surplus><supplied reason="defective">ṯ</supplied></w>'
+            '<w><supplied reason="omitted"><unclear>jr,t</unclear></supplied>-Rꜥ,w</w>'
+            '<w>=<supplied reason="lost">k</supplied></w>'
+            '<w>=<surplus>f</surplus></w><w><damage>di</damage></w></s>'
+        )
+        self.assertEqual(
+            transliterations(sentence),
+            ('ntṯ jr.t-Rꜥ.w =k di', '[…] nt{j}(ṯ) ⟨⸮jr.t?⟩-Rꜥ.w =[k] ={f} ⸢di⸣'),
+        )
+
+    def test_wrong_critical_transliteration_is_found(self):
+        self.line['transliterationCritical'] = self.line['transliteration'] + '?'
+        _, problems, _ = self.run_audit()
+        self.assertEqual(problems, ['sekhmet-3: critical transliteration differs from the corpus'])
 
     def test_confirmed_line_passes(self):
         totals, problems, _ = self.run_audit()

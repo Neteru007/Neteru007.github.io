@@ -34,7 +34,8 @@
     {
       "id": "4cj6hi33ffc3dagmlcil4frliu-3",
       "hieroglyphs": "𓁹𓏏𓈖 𓅭𓏤 𓆑 𓋴𓋹𓈖𓐍 𓂋𓏏 𓆑 𓅷𓏏𓏤 𓐝 𓅨𓊖 𓐝 𓄂𓂝 𓐝𓂝𓄑𓀀 𓌷𓂝",
-      "transliteration": "jri̯.t.n zꜣ =f sꜥnḫ rtn =f ṯꜣ m Ḥr-wr m ḥꜣ.tj-ꜥ Mꜥḥ mꜣꜥ",
+      "transliteration": "jri̯.t.n zꜣ =f sꜥnḫ rn =f ṯꜣ m Ḥr-wr m ḥꜣ.tj-ꜥ Mꜥḥ mꜣꜥ",
+      "transliterationCritical": "jri̯.t.n zꜣ =f sꜥnḫ r{t}⟨n⟩ =f ṯꜣ m ⟨Ḥr⟩-wr m ḥꜣ.tj-ꜥ Mꜥḥ mꜣꜥ",
       "translationUk": "Це зробив його син, що дає жити його імені, паросток Гервера, градоначальник Мах, праведний.",
       "translationDe": "Das was sein Sohn gemacht hat, der seinen Namen leben lässt, der Sprößling von Her-wer, der Bürgermeister Mah, der Gerechte.",
       "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/4CJ6HI33FFC3DAGMLCIL4FRLIU.xml?plain=1#L153",

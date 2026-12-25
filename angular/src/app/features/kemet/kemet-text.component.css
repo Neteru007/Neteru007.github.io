@@ -157,3 +157,48 @@ h2 {
   border: 1px solid var(--line);
   border-radius: 6px;
 }
+.modes {
+  margin: 8px 0;
+  padding: 4px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.modes .note {
+  display: block;
+}
+.marks {
+  margin: 8px 0 0;
+  font-size: 0.85rem;
+}
+.marks div {
+  display: flex;
+  gap: 12px;
+  padding: 2px 0;
+}
+.marks dt {
+  flex: 0 0 3rem;
+}
+.marks dd,
+.monument dd {
+  margin: 0;
+}
+.monument {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+.monument h3 {
+  margin: 16px 0 0;
+  font-size: 1rem;
+}
+.monument dt {
+  margin-top: 8px;
+  color: var(--muted);
+}
+.monument ul {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+.monument li {
+  margin-bottom: 6px;
+  overflow-wrap: anywhere;
+}

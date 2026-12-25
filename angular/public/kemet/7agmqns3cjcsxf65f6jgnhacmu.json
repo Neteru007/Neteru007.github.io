@@ -23,7 +23,8 @@
     {
       "id": "7agmqns3cjcsxf65f6jgnhacmu-2",
       "hieroglyphs": "𓅮𓄿 𓇳𓏤 𓉻𓏛 𓈖 𓇿𓈅𓏤 𓎟𓏏 𓂞 𓎡 𓃹𓈖𓏛 𓀀 𓐝𓁶𓊪 … 𓀙𓅱𓀀 𓎡 𓆈𓏥 𓐍𓏏𓏛𓏥 𓀀 𓂋 𓈗 𓋴𓉻𓂝𓏛 𓎡 𓅱 𓐝𓂺𓏛 𓍲𓇋𓇋𓏏𓏥 𓂋 𓂋𓇳𓏤 𓌷𓏥𓏲 𓄤𓄤𓄤𓄤 𓎡 𓆓𓏏𓇿𓀔",
-      "transliteration": "pꜣ Rꜥw ꜥꜣ n tꜣ nb.t ḏi̯ =k wn =j m tp n.j.pl sr.w =k ꜥšꜣ jḫ.t.pl =j r mw sꜥꜣi̯ =k wj m-bꜣḥ šny.tpl r rꜥw-nb mꜣꜣ.w nfr.pl =k ḏ.t",
+      "transliteration": "pꜣ Rꜥw ꜥꜣ n tꜣ nb ḏi̯ =k wn =j m tp n.j.pl sr.w =k ꜥšꜣ jḫ.t.pl =j r mw sꜥꜣi̯ =k wj m-bꜣḥ šny.tpl r rꜥw-nb mꜣꜣ.w nfr.pl =k ḏ.t",
+      "transliterationCritical": "pꜣ Rꜥw ꜥꜣ n tꜣ nb{.t} ḏi̯ =k wn =j m tp n(.j).pl sr.w =k ꜥšꜣ jḫ.t.pl =j r mw sꜥꜣi̯ =k wj m-bꜣḥ šny.tpl r rꜥw-(⸮nb?) mꜣꜣ.w nfr.pl =k ḏ.t",
       "translationUk": "О великий Ра кожної країни, даруй, щоб я був на чолі твоїх високих урядовців і багатий на добра, багатший за воду, і піднеси мене перед двором щодня, коли споглядають твою красу, вічно.",
       "translationDe": "(Oh) großer Re jedes Landes - mögste du veranlassen, daß ich an der Spitze deiner hohen Beamten bin und reich an meinen Besitztümern, reicher als Wasser und 〈mögest Du〉 mich groß machen vor dem Hofstaat an jedem(?) Tag, wenn deine Schönheit erblickt wird (?), ewiglich.",
       "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/7AGMQNS3CJCSXF65F6JGNHACMU.xml?plain=1#L128",
@@ -36,6 +37,7 @@
       "id": "7agmqns3cjcsxf65f6jgnhacmu-3",
       "hieroglyphs": "𓂋𓏤 𓐝𓂋𓍛𓊹𓀀𓏪 𓇯𓇋𓎛𓅱𓉐𓏮𓁶𓊪 𓈖 𓂓𓏤 𓆑 𓇓𓏞 𓐝 𓌷𓂝𓏛 𓈘 𓆑 𓅷𓏏𓏤 𓐝 𓅨 𓉻 𓐝 𓊖𓏏𓏤 𓆑 𓌻𓂋𓏏 𓆑 𓄤𓆑𓂋",
       "transliteration": "rʾ jm.j-rʾ-ḥm-nṯr.pl ḥr.j-jḥ.w-tp.j n kꜣ =f zẖꜣ-nswt m mꜣꜥ mri̯ =f ṯꜣ m Ḥr-wr ꜥꜣi̯ m nʾ.t =f mrw.t =f nfr",
+      "transliterationCritical": "[…] rʾ (j)m(.j)-rʾ-ḥm-nṯr.pl ḥr.j-jḥ.w-tp.j n kꜣ =f zẖꜣ-nswt m mꜣꜥ mri̯ =f ṯꜣ m ⟨Ḥr⟩-wr ꜥꜣi̯ m nʾ.t =f mr(w).t =f nfr",
       "translationUk": "… начальник жерців і перший начальник стайні, для його ка: царський писар, праведний, якого цар любить, паросток Гервера, великий у своєму місті, чия любов досконала.",
       "translationDe": "... Vorsteher der Priester und erster Stallvorsteher für(?) seinen Ka, der Königliche Schreiber, ein Gerechter und den er(der König) liebt, der Sprößling aus Her-wer, der groß in seiner Stadt ist und dessen Beliebtheit vollkommen ist.",
       "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/7AGMQNS3CJCSXF65F6JGNHACMU.xml?plain=1#L163",
@@ -46,7 +48,8 @@
     {
       "id": "7agmqns3cjcsxf65f6jgnhacmu-4",
       "hieroglyphs": "𓁹𓏏𓈖 𓅭𓏤 𓆑 𓂝𓋹𓈖𓐍 𓂋𓏏 𓆑 𓄂𓂝𓄤𓆑𓂋𓋴𓅱𓊖𓏮 𓐝𓂝𓄑𓏛𓀽 𓄙𓋹",
-      "transliteration": "jri̯.t.n zꜣ =f sꜥnḫ rtn =f ḥꜣ.tj-ꜥ-n-Nfr-wsy Mꜥḥ wḥm-ꜥnḫ",
+      "transliteration": "jri̯.t.n zꜣ =f sꜥnḫ rn =f ḥꜣ.tj-ꜥ-n-Nfr-wsy Mꜥḥ wḥm-ꜥnḫ",
+      "transliterationCritical": "jri̯.t.n zꜣ =f sꜥnḫ r{t}⟨n⟩ =f ḥꜣ.tj-ꜥ-⟨n⟩-Nfr-wsy Mꜥḥ wḥm-ꜥnḫ",
       "translationUk": "Це виготовив його син, що дає жити його імені, градоначальник Неферусі Мах, що знову живе.",
       "translationDe": "Das, was gefertigt hat sein Sohn, der seinen Namen leben lässt, der Bürgermeister von Neferusi Mah, der wieder lebt.",
       "sourceUrl": "https://github.com/simondschweitzer/aed-tei/blob/master/files/7AGMQNS3CJCSXF65F6JGNHACMU.xml?plain=1#L187",

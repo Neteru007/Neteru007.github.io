@@ -13,13 +13,18 @@ import { Title } from '@angular/platform-browser';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { KemetLibraryService } from './kemet-library.service';
 import {
+  CRITICAL_MARKS,
   CopyPart,
   DEFAULT_SETTINGS,
   FILTER_ORDER,
+  MODE_INFO,
+  REFERENCE_LABELS,
   ReaderFlag,
   ReaderSettings,
   SETTING_LABELS,
   STATUS_INFO,
+  TRANSLITERATION_MODES,
+  TransliterationMode,
   copyText,
   countStatuses,
   parseSettings,
@@ -78,6 +83,10 @@ export default class KemetTextComponent {
   readonly labels = SETTING_LABELS;
   readonly statuses = STATUS_INFO;
   readonly filters = FILTER_ORDER;
+  readonly modes = TRANSLITERATION_MODES;
+  readonly modeInfo = MODE_INFO;
+  readonly marks = CRITICAL_MARKS;
+  readonly referenceLabels = REFERENCE_LABELS;
   readonly settings = signal(readSettings());
   readonly copied = signal('');
 
@@ -129,6 +138,11 @@ export default class KemetTextComponent {
     this.save({ ...this.settings(), [flag]: value });
   }
 
+  /** Choosing a mode is a request to see the transliteration, so it is switched on too. */
+  chooseMode(transliterationMode: TransliterationMode): void {
+    this.save({ ...this.settings(), transliterationMode, transliteration: true });
+  }
+
   resize(value: string): void {
     this.save({ ...this.settings(), glyphSize: Number(value) });
   }
@@ -154,7 +168,9 @@ export default class KemetTextComponent {
     withSources = false,
   ): Promise<void> {
     try {
-      await navigator.clipboard.writeText(copyText(text, verses, parts, withSources));
+      await navigator.clipboard.writeText(
+        copyText(text, verses, parts, withSources, this.settings().transliterationMode),
+      );
       this.copied.set('Скопійовано.');
     } catch {
       this.copied.set('Не вдалося скопіювати.');
