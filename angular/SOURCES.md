@@ -95,7 +95,7 @@ Hieroglyph font: Noto Sans Egyptian Hieroglyphs, SIL Open Font License 1.1 (`pub
 
 ## Direction and review
 
-Omnis 3 (GitHub Neteru007) is the main author: she directs the work, reviews it and corrects mistakes. Claude works as her agent and writes code and translations. Corrections from her review include the spellings of netjer and netjeru in the translator, and the title (litany of Sekhmet-Bastet) and the original hieroglyphs of its first line, which she found on thesaurus-linguae-aegyptiae.de.
+Neteru (GitHub Neteru007) is the main author: she directs the work, reviews it and corrects mistakes. Claude works as her agent and writes code and translations. Corrections from her review include the spellings of netjer and netjeru in the translator, and the title (litany of Sekhmet-Bastet) and the original hieroglyphs of its first line, which she found on thesaurus-linguae-aegyptiae.de.
 
 ## Kemet texts in the library
 
