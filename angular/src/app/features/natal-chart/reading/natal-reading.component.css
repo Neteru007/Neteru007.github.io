@@ -1,0 +1,11 @@
+:host {
+  display: block;
+  margin-top: 32px;
+}
+.quote {
+  font-style: italic;
+}
+h4 {
+  margin: 20px 0 8px;
+  font-size: 19px;
+}

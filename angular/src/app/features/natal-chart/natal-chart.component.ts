@@ -7,6 +7,7 @@ import {
   signal,
 } from '@angular/core';
 import { FormsModule } from '@angular/forms';
+import { RouterLink } from '@angular/router';
 import { MatAutocompleteModule } from '@angular/material/autocomplete';
 import { MatButtonModule } from '@angular/material/button';
 import { MatFormFieldModule } from '@angular/material/form-field';
@@ -15,6 +16,10 @@ import { CityOption, CityService, presetCities } from '../planetary-calendar/cit
 import { fetchAstroContent } from './astroapi-content';
 import { Aspect, Chart, calculate, isTimeZone } from './natal-engine';
 import { BODY_SYMBOLS, SIGNS, degreeText, signOf } from './symbols';
+import { BirthMapComponent } from './birth-map/birth-map.component';
+import type { Birth } from './domain/entries';
+import { NatalForecastComponent } from './forecast/natal-forecast.component';
+import { NatalReadingComponent } from './reading/natal-reading.component';
 import NatalWheelComponent from './wheel/wheel.component';
 
 import DateFieldComponent from '../../shared/date-field/date-field.component';
@@ -23,13 +28,17 @@ import DateFieldComponent from '../../shared/date-field/date-field.component';
   selector: 'mg-natal-chart',
   standalone: true,
   imports: [
+    BirthMapComponent,
     DateFieldComponent,
     FormsModule,
     MatAutocompleteModule,
     MatButtonModule,
     MatFormFieldModule,
     MatInputModule,
+    NatalForecastComponent,
+    NatalReadingComponent,
     NatalWheelComponent,
+    RouterLink,
   ],
   templateUrl: './natal-chart.component.html',
   styleUrl: './natal-chart.component.css',
@@ -61,6 +70,9 @@ export default class NatalChartComponent {
   readonly error = signal('');
   readonly busy = signal(false);
   readonly chart = signal<Chart | null>(null);
+  /** The data the chart was made from; the form may be edited afterwards. */
+  readonly birth = signal<Birth | null>(null);
+  readonly place = signal({ lat: presetCities[0].lat, lon: presetCities[0].lon });
 
   readonly symbols = BODY_SYMBOLS;
   readonly signs = SIGNS;
@@ -137,6 +149,7 @@ export default class NatalChartComponent {
     this.input.timezone = city.tz;
     this.input.latitude = city.lat;
     this.input.longitude = city.lon;
+    this.place.set({ lat: city.lat, lon: city.lon });
   }
   /** Coordinates typed by hand replace whatever was in the city field. */
   typeCoordinates() {
@@ -182,7 +195,9 @@ export default class NatalChartComponent {
     }
     this.busy.set(true);
     try {
-      this.chart.set(await calculate({ date, time, timezone, latitude, longitude }));
+      const chart = await calculate({ date, time, timezone, latitude, longitude });
+      this.birth.set({ date, time, timezone, place: this.cityText() });
+      this.chart.set(chart);
       setTimeout(() =>
         document.querySelector('.natal-report')?.scrollIntoView({ behavior: 'smooth' }),
       );

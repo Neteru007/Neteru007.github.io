@@ -1,0 +1,89 @@
+@let page = guide();
+<nav class="breadcrumb" aria-label="Хлібні крихти">
+  <a routerLink="/">Головна</a> / <span aria-current="page">{{ page.heading }}</span>
+</nav>
+<p class="eyebrow">Символи · Практика · Самопізнання</p>
+<h1>{{ page.heading }}</h1>
+<p class="intro">{{ page.intro }}</p>
+@if (page.action && page.href) {
+  @if (externalAction()) {
+    <a class="btn btn-primary" [href]="page.href" target="_blank" rel="noopener noreferrer"
+      >{{ page.action }} ↗</a
+    >
+  } @else {
+    <a class="btn btn-primary" [routerLink]="url(page.href)">{{ page.action }}</a>
+  }
+}
+@for (section of sections(); track section.heading) {
+  <section class="content-section">
+    <h2>{{ section.heading }}</h2>
+    @for (paragraph of section.paragraphs; track $index) {
+      <p>{{ paragraph }}</p>
+    }
+    @if (section.steps.length) {
+      <ol>
+        @for (step of section.steps; track $index) {
+          <li>{{ step }}</li>
+        }
+      </ol>
+    }
+    @if (section.links.length) {
+      <p class="links">
+        @for (link of section.links; track link.href) {
+          <a [routerLink]="url(link.href)">{{ link.label }}</a>
+        }
+      </p>
+    }
+  </section>
+}
+@if (page.contacts) {
+  <section class="content-section" aria-label="Зв’язатися зі мною">
+    <h2>Обговорімо ваш запит</h2>
+    <p>
+      Напишіть у WhatsApp або перейдіть до моєї публікації в Instagram. Деталі роботи узгодимо
+      особисто.
+    </p>
+    <div class="actions">
+      <a
+        class="btn btn-primary"
+        [href]="contacts.whatsapp"
+        target="_blank"
+        rel="noopener noreferrer"
+        >Написати у WhatsApp ↗</a
+      >
+      <a
+        class="btn btn-outline-primary"
+        [href]="contacts.instagram"
+        target="_blank"
+        rel="noopener noreferrer"
+        >Відкрити Instagram ↗</a
+      >
+    </div>
+  </section>
+}
+@if (page.faqs?.length) {
+  <section class="content-section">
+    <p class="eyebrow">Запитання та відповіді</p>
+    <h2>Перед початком</h2>
+    @for (faq of page.faqs; track faq[0]) {
+      <details>
+        <summary>{{ faq[0] }}</summary>
+        <p>{{ faq[1] }}</p>
+      </details>
+    }
+  </section>
+}
+@if (page.note) {
+  <p class="small note">{{ page.note }}</p>
+}
+<aside>
+  <h2>Інші напрями</h2>
+  <ul>
+    @for (other of related(); track other.slug) {
+      <li>
+        <a [routerLink]="'/' + other.slug">{{ other.heading }}</a>
+      </li>
+    }
+  </ul>
+  <a routerLink="/" fragment="library">Бібліотека символів і традицій →</a>
+</aside>

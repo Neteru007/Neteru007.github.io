@@ -1,0 +1,31 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 18px;
+  margin: 30px 0;
+}
+.card {
+  display: block;
+  padding: 25px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--panel);
+}
+.card:hover,
+.card:focus-visible {
+  border-color: var(--red);
+}
+.symbol {
+  font-size: 42px;
+  line-height: 1;
+  color: var(--red);
+}
+.card h2 {
+  font-size: 26px;
+  margin: 12px 0;
+  color: var(--red);
+}
+.card p {
+  margin: 0;
+  color: var(--muted);
+}

@@ -1,0 +1,58 @@
+:host {
+  display: block;
+}
+.intro {
+  font-size: 18px;
+}
+.content-section > p,
+.content-section > ol,
+.content-section > details {
+  max-width: 790px;
+}
+.content-section .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+.content-section .links a {
+  font-size: 15px;
+  color: var(--red);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.content-section .actions a {
+  font-size: 16px;
+  text-decoration: none;
+}
+details {
+  border-bottom: 1px solid var(--line);
+  padding: 16px 0;
+}
+summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+details p {
+  margin: 12px 0 0;
+  color: var(--muted);
+}
+.note {
+  margin-top: 30px;
+}
+aside {
+  margin-top: 45px;
+  padding: 30px;
+  background: var(--panel);
+  border-radius: 8px;
+}
+aside h2 {
+  margin-top: 0;
+}
+aside a {
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

@@ -51,7 +51,7 @@ export default class DemonologyQuizComponent {
     const path = this.router.serializeUrl(
       this.router.createUrlTree(['/demonology/badge', state.badge.badge_id]),
     );
-    return new URL('/#' + path, location.origin).href;
+    return new URL(path + '/', location.origin).href;
   });
 
   constructor() {

@@ -1,0 +1,17 @@
+@import 'leaflet/dist/leaflet.css';
+
+mg-birth-map .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+mg-birth-map .map {
+  height: 320px;
+  border-radius: 12px;
+  overflow: hidden;
+  /* Keeps the map's own layers under menus and dialogs. */
+  isolation: isolate;
+}
+mg-birth-map .small {
+  margin: 8px 0;
+}

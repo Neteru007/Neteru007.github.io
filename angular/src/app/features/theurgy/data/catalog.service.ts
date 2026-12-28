@@ -18,7 +18,8 @@ export class CatalogService {
             throw new Error('Invalid catalogue data');
           return value;
         }),
-        shareReplay({ bufferSize: 1, refCount: true }),
+        // The router stops listening after the first value, and the page then reads the same data.
+        shareReplay({ bufferSize: 1, refCount: false }),
       );
     this.requests.set(kind, request);
     return request;

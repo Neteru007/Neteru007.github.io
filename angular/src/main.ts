@@ -1,24 +1,17 @@
 import { bootstrapApplication } from '@angular/platform-browser';
-import { provideHttpClient } from '@angular/common/http';
-import { provideRouter, withHashLocation, withInMemoryScrolling } from '@angular/router';
 import { AppComponent } from './app/app.component';
-import { routes } from './app/app.routes';
-import { prepareLocation } from './app/core/routing/prepare-location';
+import { appConfig } from './app/app.config';
+import { entryRedirect } from './app/core/routing/entry-redirect';
+
 async function start() {
-  await prepareLocation();
-  await bootstrapApplication(AppComponent, {
-    providers: [
-      provideHttpClient(),
-      provideRouter(
-        routes,
-        withHashLocation(),
-        withInMemoryScrolling({ scrollPositionRestoration: 'enabled', anchorScrolling: 'enabled' }),
-      ),
-    ],
-  });
+  const target = await entryRedirect(location);
+  if (target) location.replace(target);
+  else await bootstrapApplication(AppComponent, appConfig);
 }
 void start().catch((error) => {
   console.error('Application bootstrap failed', error);
   const host = document.querySelector('mg-root');
-  if (host) host.textContent = 'Не вдалося завантажити сайт. Оновіть сторінку.';
+  // A prerendered page stays readable without the application; only an empty one needs a message.
+  if (host && !host.hasChildNodes())
+    host.textContent = 'Не вдалося завантажити сайт. Оновіть сторінку.';
 });

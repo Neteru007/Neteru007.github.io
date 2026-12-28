@@ -81,26 +81,22 @@
     узгодимо особисто.
   </p>
   <div class="service-links">
-    <a href="/poslugy/"
+    <a routerLink="/poslugy"
       ><h3>Теургія</h3>
       <p>Індивідуальні звернення щодо теургії та пов’язаної з нею практики.</p>
       <span>Дізнатися більше →</span></a
     >
-    <a href="/poslugy/"
+    <a routerLink="/poslugy"
       ><h3>Магічна практика</h3>
       <p>Обговорення вашого запиту з різних напрямів магії та можливого формату роботи.</p>
       <span>Обговорити запит →</span></a
     >
   </div>
   <div class="actions">
-    <a class="btn" href="https://wa.me/380634916141" target="_blank" rel="noopener noreferrer"
+    <a class="btn" [href]="contacts.whatsapp" target="_blank" rel="noopener noreferrer"
       >Написати у WhatsApp ↗</a
     >
-    <a
-      class="textlink"
-      href="https://www.instagram.com/p/C6WlzbIMAxP/"
-      target="_blank"
-      rel="noopener noreferrer"
+    <a class="textlink" [href]="contacts.instagram" target="_blank" rel="noopener noreferrer"
       >Відкрити Instagram ↗</a
     >
   </div>
@@ -113,28 +109,28 @@
     без реєстрації.
   </p>
   <div class="service-links">
-    <a href="/tarot-online/"
+    <a routerLink="/tarot-online"
       ><h3>Таро онлайн</h3>
       <p>Три карти на минуле, теперішнє й майбутнє, українські тлумачення та поради.</p>
       <span>Як зробити розклад →</span></a
     >
-    <a href="/runy-online/"
+    <a routerLink="/runy-online"
       ><h3>Руна дня</h3>
       <p>Витягніть символ та відкрийте довідник 24 рун Старшого Футарку.</p>
       <span>Значення рун та практика →</span></a
     >
-    <a href="/dyzain-liudyny/"
+    <a routerLink="/dyzain-liudyny"
       ><h3>Дизайн людини</h3>
       <p>Бодіграф за даними народження, пояснення українською та звіт для друку.</p>
       <span>Як розрахувати карту →</span></a
     >
   </div>
   <p>
-    <a href="/demonolohiia/">Демонологія: 72 духи Ars Goetia</a> ·
-    <a href="/anhelolohiia/">Ангели: 72 імені та печаті</a> ·
-    <a href="/mahiia-ta-praktyky/">Біла й чорна магія: навігатор практик</a>
+    <a routerLink="/demonolohiia">Демонологія: 72 духи Ars Goetia</a> ·
+    <a routerLink="/anhelolohiia">Ангели: 72 імені та печаті</a> ·
+    <a routerLink="/mahiia-ta-praktyky">Біла й чорна магія: навігатор практик</a>
   </p>
-  <a class="textlink" href="/magichni-poslugy/">Усі магічні онлайн-сервіси →</a>
+  <a class="textlink" routerLink="/magichni-poslugy">Усі магічні онлайн-сервіси →</a>
 </section>
 <section aria-labelledby="kyiv-guide-title">
   <div class="eyebrow">Neteru Theurgy · Знайомство з практикою</div>
@@ -143,7 +139,7 @@
     Почніть із розкладу Таро, руни дня або бібліотеки. Наш гід пояснює, які інструменти доступні
     онлайн і чим самостійна практика відрізняється від особистої консультації.
   </p>
-  <a class="textlink" href="/vidma-kyiv/">Відьма Київ — прочитати гід →</a>
+  <a class="textlink" routerLink="/vidma-kyiv">Відьма Київ — прочитати гід →</a>
 </section>
 <mg-library />
 <section id="start" class="start">
@@ -244,7 +240,7 @@
       Таро та руни: читати матеріали, порівнювати джерела й формувати власне розуміння символів і
       традицій.
     </p>
-    <a class="textlink" href="/pro-mene/">Більше про мене та Neteru Theurgy →</a>
+    <a class="textlink" routerLink="/pro-mene">Більше про мене та Neteru Theurgy →</a>
   </div>
 </section>
 <section class="faq" id="faq">
@@ -275,7 +271,7 @@
 </section>
 <p class="muted credits">
   Сайт для Neteru створено в співавторстві зі штучним інтелектом: Codex і Claude. Вони були
-  асистентами, щоб спростити роботу та швидше опрацьовувати й переробляти великі обсяги
-  інформації. Основну роботу, задум, керування та рев’ю, виконує людина. Перевірку на сайті
-  виконують люди. Те, що ще на огляді, позначене.
+  асистентами, щоб спростити роботу та швидше опрацьовувати й переробляти великі обсяги інформації.
+  Основну роботу, задум, керування та рев’ю, виконує людина. Перевірку на сайті виконують люди. Те,
+  що ще на огляді, позначене.
 </p>

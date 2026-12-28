@@ -26,12 +26,12 @@ No missing historical portraits or universally official enns have been invented.
 
 ## Enochian section
 
-`/#/enochian` uses the user-supplied scan of Gerald & Betty Schueler, *The Enochian Workbook: A Complete Guide to Angelic Magic*. The 19 English calls are from lesson 17, printed pp. 115–120; usage associations follow pp. 120–125. Ukrainian annotations are editorial summaries, not translations of the Enochian language. Five PNGs in `public/artwork/enochian/` reproduce figures 1–5, printed pp. 9–13 (PDF pp. 27–31), directly from the supplied scan. The Golden Dawn interpretation is identified separately from the original Dee/Kelley material.
+`/enochian` uses the user-supplied scan of Gerald & Betty Schueler, *The Enochian Workbook: A Complete Guide to Angelic Magic*. The 19 English calls are from lesson 17, printed pp. 115–120; usage associations follow pp. 120–125. Ukrainian annotations are editorial summaries, not translations of the Enochian language. Five PNGs in `public/artwork/enochian/` reproduce figures 1–5, printed pp. 9–13 (PDF pp. 27–31), directly from the supplied scan. The Golden Dawn interpretation is identified separately from the original Dee/Kelley material.
 
 
 ## Ars Notoria section
 
-`/#/ars-notoria` provides an editorial Ukrainian introduction, seven liberal arts, four prayer incipits with explanatory paraphrases and manuscript figures. It distinguishes manuscripts from Robert Turner's 1657 print and identifies the appended Ars Brevis material. Not a complete ritual edition.
+`/ars-notoria` provides an editorial Ukrainian introduction, seven liberal arts, four prayer incipits with explanatory paraphrases and manuscript figures. It distinguishes manuscripts from Robert Turner's 1657 print and identifies the appended Ars Brevis material. Not a complete ritual edition.
 
 - British Library Sloane MS 1712, catalogue: https://searcharchives.bl.uk/catalog/040-002114063 (13th century; exact folios in the cards).
 - British Library Harley MS 181: https://searcharchives.bl.uk/catalog/040-002046009 (second half of 16th century).
@@ -45,7 +45,7 @@ Image license: https://creativecommons.org/licenses/by-sa/4.0/ . Attribution and
 
 ## Rune guide
 
-`/#/divination/runes` combines the existing one-rune draw with a 24-rune guide, search, three positional aett groups, historical background and original reflective readings. The same page is linked from Theurgy. No claim is made that the modern interpretive prompts reproduce a documented Viking divination method.
+`/divination/runes` combines the existing one-rune draw with a 24-rune guide, search, three positional aett groups, historical background and original reflective readings. The same page is linked from Theurgy. No claim is made that the modern interpretive prompts reproduce a documented Viking divination method.
 
 - National Museum of Denmark, writing-system background: https://natmus.dk/historisk-viden/temaer/runer/hvad-er-runer/
 - Elder/Younger rows: https://natmus.dk/historisk-viden/temaer/runer/runer-i-jernalderen/
@@ -59,7 +59,7 @@ Rune guide symbols join the existing deck by symbol, keeping draw names and refl
 
 ## Seven Arts detail pages (uploaded book)
 
-`/#/ars-notoria/{grammar,logic,rhetoric,arithmetic,geometry,music,astronomy}` use the user-supplied *Ars Notoria: The Grimoire of Rapid Learning by Magic with the Golden Flowers of Apollonius of Tyana*, Vol. I — Version A, Robert Turner translation, edited and introduced by Stephen Skinner & Daniel Clark, Golden Hoard Press, 2019. The two supplied files, `ArsNotoria.pdf` and `ArsNotoria 2.pdf`, are byte-identical (SHA-256 2bfad979962f0429156f0c5d1c4aa6d912ae2359b4b4a9e3c8b983903b029c1a), so both identify one edition, not independent sources.
+`/ars-notoria/{grammar,logic,rhetoric,arithmetic,geometry,music,astronomy}` use the user-supplied *Ars Notoria: The Grimoire of Rapid Learning by Magic with the Golden Flowers of Apollonius of Tyana*, Vol. I — Version A, Robert Turner translation, edited and introduced by Stephen Skinner & Daniel Clark, Golden Hoard Press, 2019. The two supplied files, `ArsNotoria.pdf` and `ArsNotoria 2.pdf`, are byte-identical (SHA-256 2bfad979962f0429156f0c5d1c4aa6d912ae2359b4b4a9e3c8b983903b029c1a), so both identify one edition, not independent sources.
 
 Ukrainian subject descriptions, context, prayers summaries and notae explanations are original paraphrases. Modern learning exercises are explicitly editorial additions. Each detail page records printed and PDF references. General curriculum: printed pp. 13–14 (PDF 19–20); notae discussion: 87–92 (PDF 93–98); practical context/gaps: 117–126 (PDF 123–132); subject text: 194–208 (PDF 200–214). Music's incomplete procedural coverage and astronomy's attribution conflicts are preserved, rather than filled with invented rituals.
 

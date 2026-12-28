@@ -1,0 +1,14 @@
+<div class="actions">
+  <button matButton="tonal" type="button" [attr.aria-expanded]="open()" (click)="toggle()">
+    {{ open() ? 'Закрити карту' : 'Обрати на карті' }}
+  </button>
+  <button matButton="tonal" type="button" (click)="locate()">Моє місцезнаходження</button>
+</div>
+@if (open()) {
+  <p class="small">
+    Натисніть на населений пункт. Координати точки надсилаються до OpenStreetMap, щоб дізнатися її
+    назву.
+  </p>
+  <div #map class="map" role="application" aria-label="Карта вибору місця народження"></div>
+}
+<p class="small" role="status">{{ status() }}</p>

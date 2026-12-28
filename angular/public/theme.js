@@ -2,11 +2,8 @@
 (function () {
   try {
     var theme = localStorage.getItem('site-theme');
-    if (theme !== 'dark' && theme !== 'light') return;
-    var root = document.documentElement;
-    // The application switches classes; static pages need the color scheme itself.
-    if (root.hasAttribute('data-app')) root.classList.add('theme-' + theme);
-    else root.style.colorScheme = theme;
+    if (theme === 'dark' || theme === 'light')
+      document.documentElement.classList.add('theme-' + theme);
   } catch (e) {
     // Storage is blocked: the system setting applies.
   }
