@@ -9,7 +9,6 @@ import {
 } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { MatButtonModule } from '@angular/material/button';
-import { Title } from '@angular/platform-browser';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { KemetLibraryService } from './kemet-library.service';
 import {
@@ -77,7 +76,6 @@ export default class KemetTextComponent {
   private readonly params = toSignal(this.route.paramMap);
   private readonly query = toSignal(this.route.queryParamMap);
   private readonly library = inject(KemetLibraryService);
-  private readonly title = inject(Title);
 
   readonly others = kemetCards;
   readonly labels = SETTING_LABELS;
@@ -117,12 +115,6 @@ export default class KemetTextComponent {
   );
 
   constructor() {
-    effect(() =>
-      this.title.setTitle(
-        (this.text()?.title || (this.loading() ? 'Завантаження' : 'Текст не знайдено')) +
-          ' — magic_gallery',
-      ),
-    );
     effect((onCleanup) => {
       const line = this.selectedLine();
       if (!line || !this.text()) return;

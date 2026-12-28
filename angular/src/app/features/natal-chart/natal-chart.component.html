@@ -1,5 +1,5 @@
 <section class="natal">
-  <p class="eyebrow">Астрологія · Натальна карта</p>
+  <p class="eyebrow"><a routerLink="/occult-astrology">Астрологія</a> · Натальна карта</p>
   <h1>Натальна карта</h1>
   <p>Підготовка розрахунку за Swiss Ephemeris і системою домів Плацидуса.</p>
   <p class="small">
@@ -36,6 +36,7 @@
     @if (cityError()) {
       <p class="wide error" role="alert">{{ cityError() }}</p>
     }
+    <mg-birth-map class="wide" [center]="place()" (picked)="pickCity($event)" />
     <details class="wide">
       <summary>Координати та часовий пояс</summary>
       <div class="coordinates">
@@ -175,6 +176,10 @@
           }
         </tbody>
       </table>
+      @if (birth(); as data) {
+        <mg-natal-reading [chart]="result" [birth]="data" />
+        <mg-natal-forecast [chart]="result" [birth]="data" />
+      }
       <button class="btn btn-outline-primary screen-only" type="button" (click)="print()">
         Зберегти як PDF / друк
       </button>

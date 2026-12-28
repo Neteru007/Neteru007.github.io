@@ -1,6 +1,6 @@
 # magic_gallery forum
 
-Frontend source: `angular/src/app/features/forum/`, shared authentication in `angular/src/app/core/auth/`, and public configuration in `angular/src/app/core/config/public-config.ts`. The site root `index.html` is the sole HTML entry point; the forum is the `/#/forum` Angular route. Hosted with GitHub Pages. Supabase project: `xvisvzpxxmidkvvemltu` (Frankfurt). The browser contains only the publishable API key; it is safe for public use with the deployed row-level security policies.
+Frontend source: `angular/src/app/features/forum/`, shared authentication in `angular/src/app/core/auth/`, and public configuration in `angular/src/app/core/config/public-config.ts`. The forum is the `/forum/` Angular route. Hosted with GitHub Pages. Supabase project: `xvisvzpxxmidkvvemltu` (Frankfurt). The browser contains only the publishable API key; it is safe for public use with the deployed row-level security policies.
 
 ## Remaining owner setup
 
@@ -16,7 +16,7 @@ User content is rendered through Angular text interpolation, never injected as H
 
 ## Validation
 
-The component refactor adds strict Angular/TypeScript compilation, deterministic hash-route and auth-callback ordering tests, architecture checks, and public read checks. It does not modify the database schema or admin membership. Full browser email/login/moderation verification was not available during this refactor.
+The component refactor adds strict Angular/TypeScript compilation, deterministic address and auth-callback ordering tests, architecture checks, and public read checks. It does not modify the database schema or admin membership. Full browser email/login/moderation verification was not available during this refactor.
 
 Previous setup verification:
 

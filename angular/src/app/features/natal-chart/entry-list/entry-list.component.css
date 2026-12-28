@@ -1,0 +1,12 @@
+section {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+  break-inside: avoid;
+}
+h4 {
+  margin: 0 0 8px;
+  font-size: 19px;
+}
+p {
+  margin: 0 0 8px;
+}

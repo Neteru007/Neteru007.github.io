@@ -1,0 +1,11 @@
+@for (entry of entries(); track $index) {
+  <section>
+    <h4>{{ entry.title }}</h4>
+    @if (entry.note) {
+      <p class="small">{{ entry.note }}</p>
+    }
+    @for (paragraph of entry.paragraphs; track $index) {
+      <p>{{ paragraph }}</p>
+    }
+  </section>
+}

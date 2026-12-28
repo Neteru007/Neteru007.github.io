@@ -1,0 +1,40 @@
+<h3>Прогноз майбутнього</h3>
+<div class="controls screen-only">
+  <mat-form-field appearance="outline">
+    <mat-label>Метод</mat-label>
+    <mat-select [value]="method()" (selectionChange)="method.set($event.value)">
+      @for (item of methods; track item.id) {
+        <mat-option [value]="item.id">{{ item.label }}</mat-option>
+      }
+    </mat-select>
+  </mat-form-field>
+  @if (method() === 'daily') {
+    <mg-date-field label="Дата прогнозу" [(value)]="day" />
+  } @else {
+    <mat-form-field appearance="outline">
+      <mat-label>Рік прогнозу</mat-label>
+      <input
+        matInput
+        type="number"
+        min="1800"
+        max="2200"
+        [value]="year()"
+        (input)="year.set($any($event.target).valueAsNumber)"
+      />
+    </mat-form-field>
+  }
+  <button matButton="filled" type="button" (click)="run()">Розрахувати прогноз</button>
+</div>
+@if (error()) {
+  <p role="alert" class="alert alert-danger">{{ error() }}</p>
+}
+<div role="status">
+  @if (entries().length) {
+    <p class="small">Розрахунок завершено.</p>
+  }
+</div>
+<mg-entry-list [entries]="entries()" />
+<p class="small">
+  Це традиційні астрологічні інтерпретації, а не науково доведені передбачення. Обчислення прогнозу:
+  Astronomy Engine.
+</p>

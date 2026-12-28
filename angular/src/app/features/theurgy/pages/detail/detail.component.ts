@@ -1,6 +1,5 @@
-import { ChangeDetectionStrategy, Component, effect, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
-import { Title } from '@angular/platform-browser';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { catchError, combineLatest, map, of, startWith, Subject, switchMap } from 'rxjs';
 import { CatalogService } from '../../data/catalog.service';
@@ -23,7 +22,6 @@ type PageState =
 export default class DetailComponent {
   private readonly route = inject(ActivatedRoute);
   private readonly catalog = inject(CatalogService);
-  private readonly title = inject(Title);
   readonly kind = this.route.snapshot.data['kind'] as CatalogKind;
   readonly catalogPath = this.kind === 'demons' ? '/demonology' : '/angelology';
   readonly retry = new Subject<void>();
@@ -48,11 +46,4 @@ export default class DetailComponent {
     ),
     { initialValue: { status: 'loading' } as PageState },
   );
-  constructor() {
-    effect(() => {
-      const state = this.state();
-      if (state.status === 'ready') this.title.setTitle(state.entry.name + ' — magic_gallery');
-      else if (state.status === 'missing') this.title.setTitle('Запис не знайдено — magic_gallery');
-    });
-  }
 }

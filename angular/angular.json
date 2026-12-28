@@ -1,7 +1,7 @@
 {
   "version": 1,
   "projects": {
-    "catalogues": {
+    "site": {
       "projectType": "application",
       "root": "",
       "sourceRoot": "src",
@@ -12,12 +12,21 @@
             "browser": "src/main.ts",
             "index": "src/index.html",
             "tsConfig": "tsconfig.app.json",
-            "outputPath": "dist/catalogues",
+            "outputPath": "dist/site",
             "baseHref": "/",
             "assets": [
               {
                 "glob": "**/*",
-                "input": "public"
+                "input": "static"
+              },
+              {
+                "glob": "**/*",
+                "input": "public",
+                "output": "catalogues"
+              },
+              {
+                "glob": "swisseph.wasm",
+                "input": "node_modules/@swisseph/browser/dist"
               }
             ],
             "styles": [
@@ -25,7 +34,6 @@
               "src/styles/material-theme.scss",
               "src/styles.css"
             ],
-            "deployUrl": "/catalogues/",
             "stylePreprocessorOptions": {
               "sass": {
                 "silenceDeprecations": [
@@ -35,7 +43,10 @@
                   "if-function"
                 ]
               }
-            }
+            },
+            "server": "src/main.server.ts",
+            "outputMode": "static",
+            "allowedCommonJsDependencies": ["leaflet"]
           },
           "configurations": {
             "production": {
@@ -52,13 +63,27 @@
               "budgets": [
                 {
                   "type": "initial",
-                  "maximumWarning": "400kB",
+                  "maximumWarning": "480kB",
                   "maximumError": "600kB"
                 }
               ]
+            },
+            "development": {
+              "optimization": false,
+              "sourceMap": true,
+              "extractLicenses": false
             }
           },
           "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "configurations": {
+            "development": {
+              "buildTarget": "site:build:development"
+            }
+          },
+          "defaultConfiguration": "development"
         }
       }
     }

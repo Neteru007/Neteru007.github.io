@@ -2,6 +2,7 @@ import {
   ChangeDetectionStrategy,
   Component,
   DestroyRef,
+  afterNextRender,
   computed,
   inject,
   signal,
@@ -51,6 +52,7 @@ import DateFieldComponent from '../../shared/date-field/date-field.component';
 export default class PlanetaryCalendarComponent {
   private readonly cities = inject(CityService);
 
+  readonly ready = signal(false);
   readonly location = signal(presetCities[0]);
   readonly cityText = signal(presetCities[0].name);
   readonly cityOptions = signal<CityOption[]>([]);
@@ -96,7 +98,13 @@ export default class PlanetaryCalendarComponent {
   private request: AbortController | undefined;
 
   constructor() {
-    const clock = setInterval(() => this.now.set(new Date()), 15000);
+    let clock: ReturnType<typeof setInterval> | undefined;
+    // The page is prerendered long before it is opened, so "now" exists only in the browser.
+    afterNextRender(() => {
+      this.showNow();
+      this.ready.set(true);
+      clock = setInterval(() => this.now.set(new Date()), 15000);
+    });
     inject(DestroyRef).onDestroy(() => {
       clearInterval(clock);
       clearTimeout(this.timer);

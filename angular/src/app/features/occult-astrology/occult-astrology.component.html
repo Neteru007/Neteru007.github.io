@@ -1,0 +1,21 @@
+<nav class="breadcrumb" aria-label="Хлібні крихти">
+  <a routerLink="/">Головна</a> / <span aria-current="page">Астрологія окультна</span>
+</nav>
+<h1>Астрологія окультна</h1>
+<p class="intro">
+  Інструменти для дослідження астрологічних циклів, натальних положень планет і системи Дизайну
+  людини. Обери потрібний калькулятор.
+</p>
+<div class="grid">
+  @for (item of calculators; track item.path) {
+    <a class="card" [routerLink]="item.path">
+      <span class="symbol" aria-hidden="true">{{ item.symbol }}</span>
+      <h2>{{ item.title }}</h2>
+      <p>{{ item.text }}</p>
+    </a>
+  }
+</div>
+<p class="small">
+  Астрологія та Дизайн людини — езотеричні системи, їхні прогностичні твердження не мають наукового
+  підтвердження.
+</p>
